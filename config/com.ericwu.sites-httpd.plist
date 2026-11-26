@@ -11,6 +11,7 @@
     <string>0.0.0.0:80</string>
     <string>-t</string>
     <string>/Users/mac/Sites/public</string>
+    <string>/Users/mac/Sites/public/router.php</string>
   </array>
   <key>RunAtLoad</key>
   <true/>
