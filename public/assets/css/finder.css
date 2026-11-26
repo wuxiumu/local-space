@@ -1,16 +1,16 @@
-/* Finder 风格文件管理样式（大屏适配） */
+/* Finder 风格文件管理样式（100% 大屏铺满） */
 .finder-body {
   min-height: 100vh;
-  display: flex; align-items: center; justify-content: center;
-  padding: 24px;
+  display: flex; align-items: stretch; justify-content: stretch;
+  padding: 0;
 }
 .window {
-  width: min(1440px, 100%);
-  height: min(860px, calc(100vh - 48px));
+  width: 100vw;
+  height: 100vh;
   background: var(--c-card);
-  border: 1px solid var(--c-border);
-  border-radius: 14px;
-  box-shadow: var(--shadow);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
   display: flex; flex-direction: column;
   overflow: hidden;
 }

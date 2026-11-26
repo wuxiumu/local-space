@@ -12,6 +12,10 @@
     toastTimer = setTimeout(() => t.classList.remove('show'), 1800);
   }
 
+  function setUpProgress(text) {
+    $('upProgress').textContent = text;
+  }
+
   /* ---------- 弹窗 ---------- */
   function openModal({ title, body, okText = '确定', onOk }) {
     const backdrop = $('modalBackdrop');
@@ -247,14 +251,52 @@
     $('btnNewFile').onclick = () => openCreate('file');
     $('btnNewFolder').onclick = () => openCreate('folder');
     $('btnUpload').onclick = () => $('fileInput').click();
-    $('fileInput').onchange = async (e) => {
-      const f = e.target.files[0];
-      if (!f) return;
-      const r = await API.upload(state.dir, f);
-      showToast(r.msg);
-      e.target.value = '';
-      load(state.dir);
-    };
+
+    // Resumable.js 分块上传：大文件 + 断点续传
+    if (typeof Resumable === 'function') {
+      const r = new Resumable({
+        target: '/api/upload.php',
+        chunkSize: 4 * 1024 * 1024, // 4MB/块
+        simultaneousUploads: 3,
+        testChunks: true,           // 已传分块自动跳过（断点续传）
+        fileParameterName: 'file',
+        generateUniqueIdentifier: (file) =>
+          file.size + '-' + file.name.replace(/[^\w\-.]+/g, '_'),
+      });
+      r.assignBrowse($('fileInput'));
+
+      r.on('fileAdded', (file) => { setUpProgress('上传 ' + file.fileName + ' 0%'); r.upload(); });
+      r.on('fileProgress', (file) => {
+        setUpProgress('上传 ' + file.fileName + ' ' + Math.floor(file.progress() * 100) + '%');
+      });
+      r.on('fileSuccess', async (file) => {
+        setUpProgress('合并 ' + file.fileName + ' …');
+        const j = await API.mergeChunk({
+          resumableIdentifier: file.uniqueIdentifier,
+          dir: state.dir,
+          name: file.fileName,
+        });
+        setUpProgress('');
+        showToast(j.msg || (j.ok ? '上传完成' : '上传失败'));
+        load(state.dir);
+      });
+      r.on('fileError', (file, msg) => {
+        setUpProgress('');
+        showToast('上传失败：' + file.fileName + ' ' + msg);
+      });
+    } else {
+      // 兜底：Resumable 未加载时退回普通上传
+      $('fileInput').onchange = async (e) => {
+        const f = e.target.files[0];
+        if (!f) return;
+        setUpProgress('上传 ' + f.name + ' …');
+        const r = await API.upload(state.dir, f);
+        setUpProgress('');
+        showToast(r.msg);
+        e.target.value = '';
+        load(state.dir);
+      };
+    }
     $('btnView').onclick = () => {
       state.view = state.view === 'grid' ? 'list' : 'grid';
       renderItems();

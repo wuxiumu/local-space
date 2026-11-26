@@ -60,3 +60,14 @@ a:hover { text-decoration: underline; }
   font-size: 13px; opacity: 0; pointer-events: none; transition: opacity .25s; z-index: 200;
 }
 .toast.show { opacity: .95; }
+
+/* 加载耗时角标 */
+.load-badge {
+  position: fixed; top: 10px; right: 12px; z-index: 300;
+  background: rgba(31,41,51,.82); color: #fff;
+  padding: 4px 10px; border-radius: 999px; font-size: 11px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  opacity: .9;
+}
+/* 上传进度 */
+.up-progress { font-size: 12px; color: var(--c-primary); font-weight: 600; }

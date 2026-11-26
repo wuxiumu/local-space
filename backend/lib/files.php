@@ -40,6 +40,7 @@ function f_list(string $dir): array {
     $items = [];
     foreach (scandir($abs) as $e) {
         if ($e === '.' || $e === '..') continue;
+        if ($e[0] === '.') continue; // 隐藏点文件/点目录（如 .chunks）
         $p = $abs . '/' . $e;
         $items[] = [
             'name'    => $e,

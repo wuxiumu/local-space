@@ -7,12 +7,25 @@
   <key>ProgramArguments</key>
   <array>
     <string>/opt/homebrew/bin/php</string>
+    <string>-d</string>
+    <string>upload_max_filesize=1G</string>
+    <string>-d</string>
+    <string>post_max_size=1G</string>
+    <string>-d</string>
+    <string>memory_limit=512M</string>
+    <string>-d</string>
+    <string>max_execution_time=0</string>
     <string>-S</string>
     <string>0.0.0.0:80</string>
     <string>-t</string>
     <string>/Users/mac/Sites/public</string>
     <string>/Users/mac/Sites/public/router.php</string>
   </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PHP_CLI_SERVER_WORKERS</key>
+    <string>8</string>
+  </dict>
   <key>RunAtLoad</key>
   <true/>
   <key>KeepAlive</key>
