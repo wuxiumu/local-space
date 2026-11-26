@@ -1,0 +1,36 @@
+/* 首页（纯 HTML 介绍页）样式 */
+.home-body {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+}
+.card {
+  background: var(--c-card); border: 1px solid var(--c-border); border-radius: 16px;
+  box-shadow: var(--shadow);
+  max-width: 680px; width: calc(100% - 32px); padding: 40px;
+}
+.card h1 { margin: 0 0 12px; font-size: 28px; letter-spacing: .5px; }
+.sub { color: var(--c-sub); font-size: 15px; line-height: 1.8; }
+.badge {
+  display: inline-block; margin-bottom: 18px; padding: 5px 12px;
+  background: #e8f3ff; color: var(--c-primary); border-radius: 999px;
+  font-size: 13px; font-weight: 600;
+}
+.info {
+  margin: 24px 0; padding: 16px 18px; border-radius: var(--radius);
+  background: #f8fafc; border: 1px solid var(--c-border); font-size: 14px;
+}
+.url-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.url-line a.url { color: var(--c-primary); font-weight: 700; font-size: 16px; word-break: break-all; }
+.qr-box {
+  display: none; margin: 12px 0 4px; padding: 14px; background: #fff;
+  border: 1px solid #d8e0ea; border-radius: var(--radius); text-align: center;
+}
+.qr-box canvas, .qr-box img { display: inline-block; }
+.qr-box .cap { margin-top: 8px; color: var(--c-sub); font-size: 12px; word-break: break-all; }
+.btn-primary {
+  display: inline-block; margin-top: 8px; padding: 12px 22px;
+  background: var(--c-primary); color: #fff; text-decoration: none;
+  border-radius: 8px; font-weight: 600;
+}
+.btn-primary:hover { background: var(--c-primary-dark); text-decoration: none; }
+footer { margin-top: 28px; color: #94a3b8; font-size: 12px; }

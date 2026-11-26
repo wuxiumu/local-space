@@ -25,7 +25,7 @@ curl -I http://127.0.0.1/
 访问：
 
 - 网站首页：`http://<IP>/`
-- 文件管理：`http://<IP>/files.php`
+- 文件管理：`http://<IP>/finder.html`
 
 ### 卸载 / 停用
 

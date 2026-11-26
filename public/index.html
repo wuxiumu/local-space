@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>艾瑞克·吴的麦克电脑空间</title>
+<link rel="stylesheet" href="/assets/css/common.css">
+<link rel="stylesheet" href="/assets/css/home.css">
+</head>
+<body class="home-body">
+  <div class="card">
+    <span class="badge">局域网服务 · 端口 80</span>
+    <h1>这是艾瑞克·吴的麦克电脑空间</h1>
+    <p class="sub">
+      支持内部网络网站浏览，支持文件的 CRUD（创建、读取、更新、删除）。<br>
+      同一个 Wi-Fi / 局域网内的 Mac 和 Windows 设备都可以直接访问。
+    </p>
+
+    <div class="info">
+      <div class="url-line">
+        <span>当前访问地址：</span>
+        <a class="url" id="siteUrl" href="#">加载中…</a>
+      </div>
+      <div class="url-line">
+        <button class="mini" id="btnCopy" type="button">📋 复制</button>
+        <button class="mini" id="btnShare" type="button">📤 分享</button>
+        <button class="mini" id="btnQr" type="button">🔳 二维码</button>
+      </div>
+      <div class="qr-box" id="qrBox">
+        <div id="qrcode"></div>
+        <div class="cap" id="qrCap"></div>
+      </div>
+    </div>
+
+    <a class="btn-primary" href="/finder.html">点击进入文件管理（Finder 风格） →</a>
+
+    <footer>
+      SMB 文件共享：<code id="smbUrl">smb://…/Sites</code> · 配置说明见 <a href="https://github.com/" target="_blank" rel="noopener" style="display:none"></a>README.md
+    </footer>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="/assets/js/api.js"></script>
+  <script src="/assets/js/home.js"></script>
+</body>
+</html>

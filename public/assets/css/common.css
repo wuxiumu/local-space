@@ -1,0 +1,62 @@
+/* 公共样式：变量、按钮、弹窗、toast */
+:root {
+  color-scheme: light;
+  --c-bg: #f5f7fa;
+  --c-card: #ffffff;
+  --c-border: #e3e8ef;
+  --c-text: #1f2933;
+  --c-sub: #5b6b7b;
+  --c-primary: #1d6fc4;
+  --c-primary-dark: #155a9e;
+  --c-danger: #d64545;
+  --radius: 10px;
+  --shadow: 0 8px 30px rgba(31,41,51,.08);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--c-bg); color: var(--c-text); }
+
+button {
+  padding: 8px 14px; background: var(--c-primary); color: #fff;
+  border: 0; border-radius: 8px; cursor: pointer; font-size: 14px;
+}
+button:hover { background: var(--c-primary-dark); }
+button:active { transform: translateY(1px); }
+button.mini {
+  padding: 4px 10px; font-size: 12px; border-radius: 6px;
+  background: #fff; color: #334155; border: 1px solid #d8e0ea;
+}
+button.mini:hover { background: #eef2f7; }
+button.ghost { background: #eef2f7; color: #334155; }
+button.danger { background: var(--c-danger); }
+a { color: var(--c-primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.modal-backdrop {
+  position: fixed; inset: 0; background: rgba(15,23,42,.45);
+  display: flex; align-items: center; justify-content: center; z-index: 100;
+}
+.modal-backdrop[hidden] { display: none; }
+.modal {
+  background: var(--c-card); border-radius: 14px; box-shadow: var(--shadow);
+  min-width: 320px; max-width: min(720px, calc(100vw - 40px));
+  padding: 22px 24px; max-height: 84vh; overflow: auto;
+}
+.modal h3 { margin: 0 0 14px; font-size: 17px; }
+.modal input[type="text"] {
+  width: 100%; padding: 9px 12px; border: 1px solid #d8e0ea;
+  border-radius: 8px; font-size: 14px;
+}
+.modal textarea {
+  width: 100%; height: 46vh; padding: 12px; border: 1px solid #d8e0ea;
+  border-radius: 8px; font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace;
+  resize: vertical;
+}
+.modal .actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 16px; }
+
+.toast {
+  position: fixed; left: 50%; bottom: 32px; transform: translateX(-50%);
+  background: #1f2933; color: #fff; padding: 9px 18px; border-radius: 999px;
+  font-size: 13px; opacity: 0; pointer-events: none; transition: opacity .25s; z-index: 200;
+}
+.toast.show { opacity: .95; }

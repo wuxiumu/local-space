@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文件管理 · 艾瑞克·吴的麦克电脑空间</title>
+<link rel="stylesheet" href="/assets/css/common.css">
+<link rel="stylesheet" href="/assets/css/finder.css">
+</head>
+<body class="finder-body">
+  <div class="window">
+    <!-- 标题栏 -->
+    <div class="titlebar">
+      <div class="traffic"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+      <div class="title" id="windowTitle">storage</div>
+    </div>
+
+    <!-- 工具栏 -->
+    <div class="toolbar">
+      <button class="mini" id="btnBack" type="button" title="返回上级">‹ 返回</button>
+      <nav class="crumbs" id="crumbs"></nav>
+      <div class="spacer"></div>
+      <button class="mini" id="btnNewFolder" type="button">📁 新建文件夹</button>
+      <button class="mini" id="btnNewFile" type="button">📄 新建文件</button>
+      <button class="mini" id="btnUpload" type="button">⬆ 上传</button>
+      <input type="file" id="fileInput" hidden>
+      <button class="mini" id="btnView" type="button">◫ 视图</button>
+    </div>
+
+    <!-- 主体 -->
+    <div class="main">
+      <aside class="sidebar">
+        <div class="sec">个人收藏</div>
+        <ul>
+          <li class="active" data-dir="">🗂 storage</li>
+        </ul>
+        <div class="sec">位置</div>
+        <ul>
+          <li onclick="location.href='/'">🏠 首页</li>
+        </ul>
+      </aside>
+      <section class="content grid" id="content"></section>
+    </div>
+
+    <!-- 状态栏 -->
+    <div class="statusbar">
+      <span id="count"></span>
+      <span id="selInfo"></span>
+    </div>
+  </div>
+
+  <!-- 操作菜单 -->
+  <div class="menu" id="ctxMenu"></div>
+
+  <!-- 弹窗 -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" id="modal"></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/assets/js/api.js"></script>
+  <script src="/assets/js/finder.js"></script>
+</body>
+</html>
