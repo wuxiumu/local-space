@@ -176,22 +176,74 @@
     }
   }
 
+  function cmMode(name) {
+    const ext = (name.split('.').pop() || '').toLowerCase();
+    const map = {
+      php: { mode: 'application/x-httpd-php', requires: 'php' },
+      js: { mode: 'javascript', requires: 'javascript' },
+      json: { mode: 'application/json', requires: 'javascript' },
+      css: { mode: 'css', requires: 'css' },
+      html: { mode: 'htmlmixed', requires: 'htmlmixed' },
+      htm: { mode: 'htmlmixed', requires: 'htmlmixed' },
+      xml: { mode: 'xml', requires: 'xml' },
+      svg: { mode: 'xml', requires: 'xml' },
+      md: { mode: 'markdown', requires: 'markdown' },
+      markdown: { mode: 'markdown', requires: 'markdown' },
+      sh: { mode: 'shell', requires: 'shell' },
+      bash: { mode: 'shell', requires: 'shell' },
+      conf: { mode: 'shell', requires: 'shell' },
+      py: { mode: 'python', requires: 'python' },
+      yml: { mode: 'yaml', requires: 'yaml' },
+      yaml: { mode: 'yaml', requires: 'yaml' },
+      c: { mode: 'text/x-csrc', requires: 'clike' },
+      h: { mode: 'text/x-csrc', requires: 'clike' },
+      java: { mode: 'text/x-java', requires: 'clike' },
+      go: { mode: 'text/x-go', requires: 'go' },
+    };
+    const m = map[ext];
+    if (m && CodeMirror.modes[m.requires]) return m.mode;
+    return 'text/plain';
+  }
+
   async function openEditor(item) {
     const res = await API.get('read', { dir: state.dir, file: item.name });
     if (!res.ok) { showToast(res.msg); return; }
+
+    const wrap = document.createElement('div');
     const ta = document.createElement('textarea');
     ta.value = res.content;
+    wrap.appendChild(ta);
+
     openModal({
       title: '编辑：' + item.name,
-      body: ta,
+      body: wrap,
       okText: '保存',
       onOk: async () => {
-        const r = await API.post('save', { dir: state.dir, file: item.name, content: ta.value });
+        const r = await API.post('save', { dir: state.dir, file: item.name, content: editor.getValue() });
         showToast(r.msg);
         if (!r.ok) return true;
         load(state.dir);
       },
     });
+
+    // 弹窗已插入 DOM，再初始化 CodeMirror
+    let editor;
+    if (typeof CodeMirror === 'function') {
+      editor = CodeMirror.fromTextArea(ta, {
+        lineNumbers: true,
+        mode: cmMode(item.name),
+        indentUnit: 4,
+        smartIndent: true,
+        lineWrapping: false,
+        matchBrackets: true,
+        autoCloseBrackets: true,
+        styleActiveLine: true,
+        inputStyle: 'contenteditable',
+      });
+      editor.setSize('100%', '56vh');
+    } else {
+      editor = { getValue: () => ta.value };
+    }
   }
 
   function openCreate(kind) {

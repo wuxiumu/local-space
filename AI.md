@@ -15,7 +15,7 @@ Sites/
 │   ├── index.html   # 纯 HTML 介绍页（无 PHP，数据通过 API 拉取）
 │   ├── finder.html  # Finder 风格文件管理页
 │   ├── api/         # 薄接口层：file.php / ip.php / upload.php（分块上传），只做转发，不写业务
-│   ├── assets/      # 前端静态资源：css / js / vendor（第三方库本地化，不用 CDN）
+│   ├── assets/      # 前端静态资源：css / js / vendor（qrcodejs、resumablejs、CodeMirror 均本地化，不用 CDN）
 │   └── router.php   # PHP 内置服务器路由：未知路径一律 404
 ├── backend/         # 业务逻辑（Web 根之外，HTTP 不可直达）
 │   ├── bootstrap.php        # 常量 + json_out + 模块加载

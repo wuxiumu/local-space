@@ -120,3 +120,24 @@
   .sidebar { display: none; }
   .content.grid { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
 }
+
+/* 代码编辑器（CodeMirror，Apple 风格微调） */
+.CodeMirror {
+  height: 56vh;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px; line-height: 1.6;
+  border: 1px solid #d8e0ea; border-radius: 10px;
+  background: #fbfcfe;
+}
+.CodeMirror-gutters { background: #f2f4f7; border-right: 1px solid #e3e8ef; }
+.CodeMirror-linenumber { color: #9aa7b4; }
+.CodeMirror-activeline-background { background: #eef5fd; }
+.CodeMirror-cursor { border-left-color: #1d6fc4; }
+.cm-s-default .cm-keyword { color: #ad3da4; }
+.cm-s-default .cm-string { color: #d12f1b; }
+.cm-s-default .cm-number { color: #164bc5; }
+.cm-s-default .cm-comment { color: #8a97a5; }
+.cm-s-default .cm-tag { color: #0b7a53; }
+.cm-s-default .cm-attribute { color: #9c5bb0; }
+.cm-s-default .cm-def { color: #316dca; }
+.CodeMirror { min-width: 100%; }
