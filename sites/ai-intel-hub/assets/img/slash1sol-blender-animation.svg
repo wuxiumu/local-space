@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="Brief 到 Scene 到 Render 到 Ship：一晚动画工作室流水线">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f1a"/>
+      <stop offset="1" stop-color="#141b2e"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="0.5" stop-color="#9d6bff"/>
+      <stop offset="1" stop-color="#37d4b0"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <!-- 透视网格地面 -->
+  <g stroke="#2a3a5f" stroke-width="1" opacity="0.7">
+    <line x1="0" y1="405" x2="300" y2="235"/>
+    <line x1="90" y1="405" x2="330" y2="235"/>
+    <line x1="200" y1="405" x2="360" y2="235"/>
+    <line x1="330" y1="405" x2="390" y2="235"/>
+    <line x1="470" y1="405" x2="420" y2="235"/>
+    <line x1="620" y1="405" x2="450" y2="235"/>
+    <line x1="720" y1="380" x2="480" y2="235"/>
+    <line x1="0" y1="360" x2="720" y2="360"/>
+    <line x1="60" y1="320" x2="660" y2="320"/>
+    <line x1="140" y1="285" x2="580" y2="285"/>
+    <line x1="210" y1="258" x2="510" y2="258"/>
+  </g>
+  <!-- 线框立方体（3D 场景隐喻） -->
+  <g fill="none" stroke="#4f8cff" stroke-width="1.6" opacity="0.9">
+    <polygon points="120,90 190,60 260,90 190,120"/>
+    <polygon points="120,90 120,170 190,200 190,120"/>
+    <polygon points="260,90 260,170 190,200 190,120"/>
+    <line x1="120" y1="170" x2="190" y2="140" stroke-dasharray="4 4" opacity="0.5"/>
+    <line x1="260" y1="170" x2="190" y2="140" stroke-dasharray="4 4" opacity="0.5"/>
+    <line x1="190" y1="60" x2="190" y2="140" stroke-dasharray="4 4" opacity="0.5"/>
+  </g>
+  <!-- 线框角色胶囊（角色隐喻） -->
+  <g fill="none" stroke="#9d6bff" stroke-width="1.6" opacity="0.9">
+    <circle cx="330" cy="85" r="20"/>
+    <path d="M310 112 L310 168 M350 112 L350 168 M310 112 Q330 100 350 112 M310 168 Q330 180 350 168 M330 112 L330 168 M310 140 L350 140"/>
+    <ellipse cx="330" cy="182" rx="34" ry="8" stroke-dasharray="4 4" opacity="0.5"/>
+  </g>
+  <!-- 渲染框（取景器隐喻） -->
+  <g fill="none" stroke="#37d4b0" stroke-width="1.6" opacity="0.9">
+    <path d="M420 70 L420 52 L448 52 M520 52 L548 52 L548 70 M548 138 L548 156 L520 156 M448 156 L420 156 L420 138"/>
+    <polygon points="462,80 508,104 462,128" stroke="#37d4b0"/>
+  </g>
+  <!-- 流水线标题 -->
+  <text x="44" y="252" fill="#e8ecf7" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="17" letter-spacing="4">ONE-EVENING ANIMATION STUDIO</text>
+  <g font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="600">
+    <text x="44" y="312" fill="#4f8cff">Brief</text>
+    <path d="M128 304 L158 304 M150 297 L158 304 L150 311" stroke="url(#edge)" stroke-width="2" fill="none"/>
+    <text x="176" y="312" fill="#7f7dff">Scene</text>
+    <path d="M272 304 L302 304 M294 297 L302 304 L294 311" stroke="url(#edge)" stroke-width="2" fill="none"/>
+    <text x="320" y="312" fill="#b48aff">Render</text>
+    <path d="M432 304 L462 304 M454 297 L462 304 L454 311" stroke="url(#edge)" stroke-width="2" fill="none"/>
+    <text x="480" y="312" fill="#37d4b0">Ship</text>
+  </g>
+  <text x="44" y="346" fill="#8fa0c4" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="15" letter-spacing="1">Claude 干 Blender 的活，你只写 brief</text>
+  <text x="676" y="374" text-anchor="end" fill="#54648a" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="13" letter-spacing="2">@slash1sol</text>
+</svg>

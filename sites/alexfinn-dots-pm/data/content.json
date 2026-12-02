@@ -1,0 +1,194 @@
+{
+  "hero": {
+    "kicker": "提示词与Agent工作流",
+    "title": "别把 ChatGPT Dots 当助理，把它当「项目经理」",
+    "subtitle": "ChatGPT 的强项是 harness 本身：一个 Dot 同时开工、盯梢、验收多个项目线程，你不再当中间人。",
+    "cover": "img/cover.svg",
+    "cover_alt": "深色拓扑图：一个 Dot 中枢节点连线多个工作线程与 Space 看板，标题 Project Manager, not Assistant"
+  },
+  "blocks": [
+    {
+      "id": "takeaways",
+      "type": "cards",
+      "kicker": "先读这里",
+      "title": "这篇的核心",
+      "cards": [
+        {
+          "title": "定位转换",
+          "desc": "别拿 Dots 订餐答题——「模型和 harness 好到只用来订晚餐太浪费」，让它去项目管理其他线程和工具。",
+          "tags": [
+            "理念"
+          ]
+        },
+        {
+          "title": "运转循环",
+          "desc": "给线程一个目标（做个游戏/商业方案/演示稿）→ Dot 按目标管理线程 → 每步先测试 → 把进展汇总进 ChatGPT Space。",
+          "tags": [
+            "玩法"
+          ]
+        },
+        {
+          "title": "规模复制",
+          "desc": "多项目多线程同时跑，Multitask 是强项，产出远超单点个人助理。",
+          "tags": [
+            "扩展"
+          ]
+        },
+        {
+          "title": "现成工具",
+          "desc": "作者把这套「项目管理预期」打包成 skill 开源：https://github.com/finna/project-manager-skill。",
+          "tags": [
+            "资源"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "type": "cards",
+      "kicker": "值得抄下来",
+      "title": "金句",
+      "cards": [
+        {
+          "quote": "The strength of ChatGPT is its harness. The desktop app is excellent and has an outrageous amount of tools",
+          "title": "强项是调度外壳",
+          "desc": "「ChatGPT 的强项是它的 harness。」一句话点破：比模型参数更重要的是围绕模型的工具体系与调度层。",
+          "tags": [
+            "核心论点"
+          ]
+        },
+        {
+          "quote": "You DO NOT want to be using this as just a personal assistant. The model and harness are too good to be just booking you dinner reservations.",
+          "title": "别用来订晚餐",
+          "desc": "「模型和 harness 好到只用来订晚餐，太浪费。」用订餐这种低难度任务去用顶级调度层，等于雇总监端盘子。",
+          "tags": [
+            "定位"
+          ]
+        },
+        {
+          "quote": "If you set the right expectations for project management, you can get a tremendous amount of work done at once.",
+          "title": "预期对了产量翻倍",
+          "desc": "「给项目管理设好预期，一次能干成惊人的量。」关键词是 expectations——同一个 agent，岗位说明书不同，产出差一个数量级。",
+          "tags": [
+            "方法"
+          ]
+        },
+        {
+          "quote": "You can have it work on other projects for you continuously, loop over apps you're building, keep an eye on progress of other work, and just do a ton of things at once",
+          "title": "一次盯住一堆事",
+          "desc": "「让它持续替你推进其他项目、轮巡你在做的应用、盯进度，一口气干很多事。」这是把 AI 从问答机改造成常驻项目经理的画像。",
+          "tags": [
+            "场景"
+          ]
+        },
+        {
+          "quote": "But if you take advantage of it's strengths the right way, you can be wildly productive",
+          "title": "差异不在功能在用法",
+          "desc": "「用对其强项，产量会高得离谱。」承接前文「Dots 功能并不比别人多」——护城河从来是工作流设计，不是工具本身。",
+          "tags": [
+            "结论"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1",
+      "type": "richtext",
+      "origin": "original",
+      "paragraphs": [
+        "Figured out how to make ChatGPT Dots an outrageously powerful agent:",
+        "Use it as a project manager, not an assistant (skill linked below)",
+        "The strength of ChatGPT is its harness. The desktop app is excellent and has an outrageous amount of tools",
+        "So if you use your Dot to project manage other threads/tools, it can get a lot more done than other personal assistants that you just ask to make you reservations",
+        "You can have it work on other projects for you continuously, loop over apps you're building, keep an eye on progress of other work, and just do a ton of things at once",
+        "You DO NOT want to be using this as just a personal assistant. The model and harness are too good to be just booking you dinner reservations.",
+        "Here is how I have it act as more of a project manager: have it start and keep an eye on other ChatGPT threads",
+        "Give it a goal for that thread (build an awesome video game, create this business idea for me, build this presentation)",
+        "Then have it manage that thread, working towards that goal step by step",
+        "As it goes along, have it test every step then update a ChatGPT Space with information on that thread",
+        "Then, do this with multiple projects and threads. It's really good at multitasking.",
+        "If you set the right expectations for project management, you can get a tremendous amount of work done at once.",
+        "Way more than you could with just a basic personal agent like Muse",
+        "I built a project management skill you can give your Dot that sets all the expectations I mentioned above. You can check it out here: https://github.com/finna/project-manager-skill",
+        "Does Dots have wildly different features than other agents? No",
+        "But if you take advantage of it's strengths the right way, you can be wildly productive"
+      ]
+    },
+    {
+      "id": "interp-harness",
+      "type": "richtext",
+      "origin": "interpret",
+      "kicker": "解读一",
+      "title": "harness > 模型：一个观点的拆解",
+      "paragraphs": [
+        "作者自己先把悬念拆了：「Does Dots have wildly different features than other agents? No.」——Dots 的功能并不比别的 agent 多，真正的差异全在用法：把一个 Dot 放成「管理其他线程的线程」，其余线程专心干活。",
+        "这套结构在国内 AI 内容圈并不陌生。对照 khazix 的「中台」思路：一个负责多线程调度的中枢，加一组埋头执行的工作线程——Alex Finn 讲的本质上是同一件事，只是一个做成公司级中台，一个做成个人版；架构相同，规模不同。",
+        "所以值得抄的不是「Dots 很强」这个结论，而是那句岗位设计：给中枢模型的从来不是「回答我」，而是「目标 + 派活 + 验收 + 汇报」四件事。模型会换代，这个分工框架不会过期。"
+      ]
+    },
+    {
+      "id": "interp-pm-loop",
+      "type": "steps",
+      "origin": "interpret",
+      "kicker": "解读二",
+      "title": "PM 心智的具体机制",
+      "steps": [
+        {
+          "title": "定目标线程",
+          "desc": "让 Dot 为每个项目开一个线程，只给一个明确目标：做个小游戏、跑通一个商业方案、产出一份演示稿。没有目标的线程等于没人管的实习生。"
+        },
+        {
+          "title": "逐步验收",
+          "desc": "Dot 替你看管这条线程，按目标一步步推进，关键是每走一步先测试再放行。"
+        },
+        {
+          "title": "写回 Space",
+          "desc": "把每条线程的进展沉淀进一个 ChatGPT Space，形成你随时可查的看板——你只看结果，不再逐条线程当二传手。"
+        },
+        {
+          "title": "多项目并行",
+          "desc": "同一套循环复制到多个项目和线程，让 harness 的 multitasking 长处吃满，一次推进一堆事。"
+        }
+      ],
+      "tip_label": "关键点",
+      "tip": "整套机制的枢纽是「每步先测试」：没有逐步验收，多线程并行只是把一条线的跑偏放大成多条线的返工。"
+    },
+    {
+      "id": "interp-risk",
+      "type": "richtext",
+      "origin": "interpret",
+      "kicker": "解读三",
+      "title": "适用边界与风险",
+      "bullets": [
+        "产品还在快速变动期：Dots 的功能入口随 OpenAI 改版经常挪位置，作者那套 skill 依赖的正是这些入口，今天搭好的循环明天可能要重写。",
+        "并行有真金白银的成本：每个工作线程都在各自消耗 token 与额度，中枢还要反复测试、汇报，额度吃紧的套餐可能撑不起「多项目同时跑」。",
+        "利益相关要留意：作者在推自己的 project-manager-skill 和配套课程，「way more than Muse」属于带立场的主观对比——并行的实际收益，最好拿自己的项目测一遍再下结论。"
+      ]
+    },
+    {
+      "id": "checklist",
+      "type": "checklist",
+      "origin": "interpret",
+      "kicker": "照原推做一次",
+      "title": "今日清单",
+      "items": [
+        "给 Dots（或你最熟的 agent）建一个「管理其他线程」的 skill 或提示词，写清它的职责是派活、验收、汇报，而不是一问一答",
+        "挑一个进行中的项目，用三句话写出它的目标，丢给一个新线程照目标推进",
+        "在那条线程上加一条规矩：每完成一步先测试、给出结果，才允许进入下一步",
+        "建一个专属 Space 当看板，把这条线程今天的进展写回去",
+        "再复制开第二条项目线程并行跑一天，数一数额度消耗，掂量「多项目并行」的真实成本"
+      ]
+    },
+    {
+      "id": "source",
+      "type": "source",
+      "kicker": "出处",
+      "title": "来源与声明"
+    },
+    {
+      "id": "more",
+      "type": "feedback",
+      "title": "这篇有用吗"
+    }
+  ]
+}

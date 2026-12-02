@@ -1,0 +1,26 @@
+{
+  "kind": "x_note_tweet",
+  "url": "https://x.com/better_christal/status/2070398151824134368",
+  "title": "",
+  "published": "2026-06-26 14:46 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "Christal.Z",
+    "handle": "better_christal",
+    "url": "https://x.com/better_christal",
+    "verified": false,
+    "bio": "📍 分享AI搞钱信息差 + 实战落地路径\n🧠 专注帮普通人用AI赚第一桶金\n🉑 提供：内容系统搭建 · 副业闭环设计 · 增长咨询\n🔥 置顶帖 38万阅读：《中国人Reddit赚钱指南》",
+    "followers": 11564
+  },
+  "stats": {
+    "views": 2647,
+    "likes": 14,
+    "retweets": 4,
+    "replies": 4,
+    "bookmarks": 21,
+    "quotes": 1
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

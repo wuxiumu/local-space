@@ -1,0 +1,26 @@
+{
+  "kind": "x_note_tweet",
+  "url": "https://x.com/rionaifantasy/status/2078048123423957052",
+  "title": "",
+  "published": "2026-07-17 17:24 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "Rion Wu",
+    "handle": "rionaifantasy",
+    "url": "https://x.com/rionaifantasy",
+    "verified": false,
+    "bio": "00后 qs30 硕士 \n| 正在用AI＆Web3＆自媒体杠杆，重启人生   \n|  开源项目：微信个人情报库  |   AI自动化与产品构建 /3D建模/ AI工具测评与教学 /  企业级Skill定制 | 合作微信: a668899universe｜邮箱：rionwu98@gmail.com",
+    "followers": 19172
+  },
+  "stats": {
+    "views": 569092,
+    "likes": 397,
+    "retweets": 83,
+    "replies": 112,
+    "bookmarks": 810,
+    "quotes": 14
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "原清单将本条标记为「不相关」，本站仅作留档式整理。此为含推广/合作属性的帖子，所有数字与说法未经独立核实。本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

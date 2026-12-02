@@ -1,0 +1,51 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 与 content.json 的 title 长达 43 字，浏览器标签和搜索结果会被截断",
+        "evidence": "site.json \"title\": \"可灵/即梦实测第 1 期：一条 30 秒成片账面 2-5 美元，真实成本翻 3-5 倍\"；data/content.json hero.title 同",
+        "fix": "将标题精简至 28 字以内，保留核心信息「可灵/即梦实测」「真实成本翻 3-5 倍」"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon、theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 内仅有 charset、viewport、title、description、stylesheet",
+        "fix": "在 <head> 中补全 Open Graph meta、favicon link（指向已有 cover.svg）及 theme-color"
+      },
+      {
+        "problem": "site.js 同步加载阻塞页面渲染",
+        "evidence": "views/layout.php 倒数第 3 行 <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"title\": \"可灵/即梦实测第 1 期：一条 30 秒成片账面 2-5 美元，真实成本翻 3-5 倍\"",
+        "replace": "\"title\": \"可灵/即梦实测：30秒成片真实成本翻3-5倍\""
+      },
+      {
+        "file": "data/content.json",
+        "find": "\"title\": \"可灵/即梦实测第 1 期：一条 30 秒成片账面 2-5 美元，真实成本翻 3-5 倍\"",
+        "replace": "\"title\": \"可灵/即梦实测：30秒成片真实成本翻3-5倍\""
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#1a1a1a\">\n<link rel=\"icon\" href=\"<?= h(proto_res($site, 'img/cover.svg')) ?>\" type=\"image/svg+xml\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      }
+    ],
+    "site_meta": {
+      "title": "可灵/即梦实测：30秒成片真实成本翻3-5倍",
+      "why": "原标题 43 字超出浏览器标签与搜索引擎展示上限，精简后保留站点名与核心结论"
+    }
+  }
+}

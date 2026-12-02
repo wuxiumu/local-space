@@ -1,0 +1,58 @@
+/* 迭代记录页（框架默认视图）样式：颜色取站点 layout 的主题变量，没定义就用默认值 */
+.pc {
+  --pc-ink: var(--ink, #2a2420);
+  --pc-muted: var(--muted, #6f655c);
+  --pc-line: var(--line, #e9dfd1);
+  --pc-paper: var(--paper, #fffdf9);
+  --pc-accent: var(--accent, #b8432c);
+  --pc-radius: var(--radius, 16px);
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+  color: var(--pc-ink);
+}
+.pc-head { margin-bottom: 28px; }
+.pc-kicker { margin: 0 0 6px; font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--pc-accent); }
+.pc-title { margin: 0 0 8px; font-size: clamp(24px, 4vw, 32px); line-height: 1.25; }
+.pc-meta { margin: 0 0 14px; font-size: 14px; color: var(--pc-muted); }
+.pc-meta b { color: var(--pc-accent); }
+.pc-back { font-size: 14px; color: var(--pc-accent); text-decoration: none; }
+.pc-back:hover { text-decoration: underline; }
+.pc-empty { padding: 28px; border: 1px dashed var(--pc-line); border-radius: var(--pc-radius); color: var(--pc-muted); }
+
+.pc-timeline { list-style: none; margin: 0 0 36px; padding: 0 0 0 22px; border-left: 2px solid var(--pc-line); }
+.pc-entry { position: relative; padding: 18px 22px; margin-bottom: 16px; background: var(--pc-paper); border: 1px solid var(--pc-line); border-radius: var(--pc-radius); }
+.pc-entry::before {
+  content: ""; position: absolute; left: -30px; top: 26px; width: 12px; height: 12px;
+  border-radius: 50%; background: var(--pc-accent); border: 2px solid var(--pc-paper);
+}
+.pc-entry-head { display: flex; gap: 10px; align-items: center; margin-bottom: 6px; font-size: 13px; }
+.pc-version { padding: 2px 8px; border-radius: 999px; background: var(--pc-accent); color: #fff; font-weight: 700; font-variant-numeric: tabular-nums; }
+.pc-date { color: var(--pc-muted); font-variant-numeric: tabular-nums; }
+.pc-entry-title { margin: 0 0 10px; font-size: 20px; line-height: 1.35; }
+.pc-sec h3 { margin: 12px 0 4px; font-size: 14px; color: var(--pc-muted); font-weight: 700; }
+.pc-sec p { margin: 0 0 6px; line-height: 1.7; }
+.pc-sec ul { margin: 0; padding-left: 20px; list-style: disc; line-height: 1.7; }
+.pc code { padding: 1px 5px; border-radius: 4px; background: rgba(0,0,0,.05); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; }
+.pc a { color: var(--pc-accent); }
+
+.pc-form { padding: 22px 24px; background: var(--pc-paper); border: 1px solid var(--pc-line); border-radius: var(--pc-radius); }
+.pc-form h2 { margin: 0 0 6px; font-size: 18px; }
+.pc-hint { margin: 0 0 14px; font-size: 13px; color: var(--pc-muted); line-height: 1.6; }
+.pc-form label { display: block; margin-bottom: 12px; font-size: 13px; font-weight: 600; color: var(--pc-muted); }
+.pc-form input, .pc-form textarea {
+  display: block; width: 100%; margin-top: 5px; padding: 9px 12px;
+  font: 15px/1.5 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--pc-ink); background: #fff; border: 1px solid var(--pc-line); border-radius: 10px;
+  resize: vertical;
+}
+.pc-form input:focus, .pc-form textarea:focus { outline: 2px solid var(--pc-accent); outline-offset: 1px; border-color: transparent; }
+.pc-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.pc-form button {
+  padding: 9px 18px; border: 0; border-radius: 10px; background: var(--pc-accent); color: #fff;
+  font-size: 14px; font-weight: 600; cursor: pointer;
+}
+.pc-form button:disabled { opacity: .6; cursor: default; }
+.pc-msg { font-size: 13px; color: var(--pc-muted); }
+.pc-msg.is-ok { color: #2f8a4e; }
+.pc-msg.is-err { color: #c0392b; }

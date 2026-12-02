@@ -1,0 +1,28 @@
+{
+    "id": "fokki-amplify-output",
+    "title": "AI 三种人：使用者省时间，操盘手放大产出",
+    "desc": "Fokki 的分类框架：Skipper 收入 $0，User 赚 $200–500，Operator 做到 $1K–10K+——差别不在工具，在把 AI 当单次工具还是当复利系统。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_article",
+        "url": "https://x.com/0x_fokki/status/2051618423973507281",
+        "author": "@0x_fokki",
+        "published": "2026-05-05 19:02 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

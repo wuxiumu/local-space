@@ -1,0 +1,28 @@
+{
+    "id": "ai-intel-hub",
+    "title": "AI 情报站 · X 站合集（自动收录）",
+    "desc": "实时扫描 X 来源原型站的合集导航：标题与分组数字随各站上线自动变化，无需手动维护。",
+    "type": "hub",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "",
+        "url": "",
+        "author": "",
+        "published": "",
+        "fetched": ""
+    }
+}

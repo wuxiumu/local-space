@@ -1,0 +1,50 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json desc 结尾缺少句号，作为搜索摘要展示不完整",
+        "evidence": "site.json \"desc\" 字段末尾：\"…成本账与八个坑\"（无标点）",
+        "fix": "在 desc 末尾补上中文句号。"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 和 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 内仅有 charset、viewport、title、description 和两个 CSS link",
+        "fix": "在 description meta 后追加 og:type、og:title、og:description、favicon link 和 theme-color meta，值取自 $site 变量。"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染，且文件首行注释误写为「穿搭衣影解读站」与本站无关",
+        "evidence": "views/layout.php 底部 <script src=\"...\"></script>；assets/js/site.js 第1行 // 穿搭衣影解读站交互",
+        "fix": "给 script 标签加 defer 属性；修正 site.js 首行注释。"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"desc\": \"老杨 @yhslgg X 长文解读：外星人对话科普视频带货全套实操——养号、豆包三步出稿、分镜与提示词指令、LibTV 角色绑定、剪映拼片、成本账与八个坑\",",
+        "replace": "\"desc\": \"老杨 @yhslgg X 长文解读：外星人对话科普视频带货全套实操——养号、豆包三步出稿、分镜与提示词指令、LibTV 角色绑定、剪映拼片、成本账与八个坑。\","
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\" type=\"text/css\">\n<meta name=\"theme-color\" content=\"#0b1d16\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      },
+      {
+        "file": "assets/js/site.js",
+        "find": "// 穿搭衣影解读站交互：复制提示词 / 对比滑块 / 图片放大 / 验收清单 / 点赞与留言 / 导航高亮",
+        "replace": "// 外星人科普带货站交互：复制提示词 / 对比滑块 / 图片放大 / 验收清单 / 点赞与留言 / 导航高亮"
+      }
+    ],
+    "site_meta": {
+      "desc": "老杨 @yhslgg X 长文解读：外星人对话科普视频带货全套实操——养号、豆包三步出稿、分镜与提示词指令、LibTV 角色绑定、剪映拼片、成本账与八个坑。",
+      "why": "原 desc 结尾无标点，搜索摘要观感差，补上句号。"
+    }
+  }
+}

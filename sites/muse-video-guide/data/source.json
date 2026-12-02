@@ -1,0 +1,25 @@
+{
+  "kind": "x-article",
+  "url": "https://x.com/Kainative/status/2127584703163056352",
+  "title": "一张对标图 + 一段广告词，让 Muse 直接出带货视频",
+  "author": {
+    "name": "大宇",
+    "handle": "Kainative",
+    "url": "https://x.com/Kainative",
+    "avatar": "img/avatar.jpg",
+    "verified": true
+  },
+  "published_at": "2026-12-01 10:04 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "scripts/fetch_link.sh → api.fxtwitter.com",
+  "stats": {
+    "views": 10015,
+    "likes": 105,
+    "bookmarks": 115,
+    "retweets": 10,
+    "replies": 10,
+    "quotes": 2
+  },
+  "stats_note": "抓取时点快照，会随时间变化",
+  "license_note": "本站是学习用途的结构化重排：正文按原文改写为可交互版块，提示词与命令均摘自原文；文字与配图版权归原作者 @Kainative 所有，原文以 x.com 上的版本为准。"
+}

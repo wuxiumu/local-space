@@ -1,0 +1,50 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 desc 结尾缺少句号，作为搜索摘要展示不完整",
+        "evidence": "site.json \"desc\" 字段末尾：\"附全部开源资源\"",
+        "fix": "在 desc 末尾补上中文句号。"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、favicon 和 theme-color，导致社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 中仅有 title 和 description meta，无 link[rel=icon] 及任何 og: 标签",
+        "fix": "在 description 后追加 favicon（指向已有 CSS 目录避免新增文件）、theme-color 以及基于 $site 变量的 og:type/title/description。"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染，且注释残留其他站点名称",
+        "evidence": "views/layout.php 底部 <script src=\"...\"></script>；assets/js/site.js 首行注释 \"穿搭衣影解读站交互\"",
+        "fix": "给 script 标签加 defer 属性；修正 site.js 首行注释为当前站点描述。"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"desc\": \"oil-oil @I_am_oil_oil X 长文解读：年更 300 期的视频工作流——选题打分闭环、写稿不念稿、Oil Studio 后台剪辑、封面分发，附全部开源资源\",",
+        "replace": "\"desc\": \"oil-oil @I_am_oil_oil X 长文解读：年更 300 期的视频工作流——选题打分闭环、写稿不念稿、Oil Studio 后台剪辑、封面分发，附全部开源资源。\","
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/css/favicon.svg') ?>\" type=\"image/svg+xml\">\n<meta name=\"theme-color\" content=\"#f26d21\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      },
+      {
+        "file": "assets/js/site.js",
+        "find": "// 穿搭衣影解读站交互：复制提示词 / 对比滑块 / 图片放大 / 验收清单 / 点赞与留言 / 导航高亮",
+        "replace": "// AI Agent + 4 Skill 日更视频工作流：导航高亮 / 点赞与留言等交互"
+      }
+    ],
+    "site_meta": {
+      "desc": "oil-oil @I_am_oil_oil X 长文解读：年更 300 期的视频工作流——选题打分闭环、写稿不念稿、Oil Studio 后台剪辑、封面分发，附全部开源资源。",
+      "why": "原 desc 结尾缺句号，搜索引擎截取摘要时观感不佳"
+    }
+  }
+}

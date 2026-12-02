@@ -1,0 +1,28 @@
+{
+    "id": "ai-supermarket",
+    "title": "「AI超市」：不造大模型，也能年入过亿？",
+    "desc": "饭局转述：把现成 AI 工具按行业打包卖给本地老板——卖工具箱、做行业定制、持续收费，跑通后像蜜雪冰城一样连锁复制。本站逐字留档并做可信度解读。",
+    "type": "repost",
+    "version": "0.2.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_long_post",
+        "url": "https://x.com/RachidSettas/status/2127705000004424107",
+        "author": "@RachidSettas",
+        "published": "2026-12-01 18:02 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

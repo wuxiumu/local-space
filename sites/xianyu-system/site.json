@@ -1,0 +1,56 @@
+{
+    "id": "xianyu-system",
+    "title": "闲鱼5年：月赚3000到月入18000，一个人顶一家公司",
+    "desc": "把「豆包+飞书多维表做闲鱼」的拆解长文做成在线版：高客单选品四类、选品测品复盘循环、低价引流三法可抄与别抄、复制前必过的三关，附自查清单与核实边界。",
+    "type": "explainer",
+    "version": "0.2.2",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "结论",
+            "to": "#conclusion"
+        },
+        {
+            "label": "做什么",
+            "to": "#what"
+        },
+        {
+            "label": "怎么做",
+            "to": "#system"
+        },
+        {
+            "label": "引流三法",
+            "to": "#traffic"
+        },
+        {
+            "label": "赚多少",
+            "to": "#money"
+        },
+        {
+            "label": "复制三关",
+            "to": "#gates"
+        },
+        {
+            "label": "自查清单",
+            "to": "#checklist"
+        },
+        {
+            "label": "来源",
+            "to": "#source"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-article",
+        "url": "https://x.com/btc5767/status/2127645276311896319",
+        "author": "鲸鱼知识库 (@btc5767)",
+        "published": "2026-12-01",
+        "fetched": "2026-12-02"
+    }
+}

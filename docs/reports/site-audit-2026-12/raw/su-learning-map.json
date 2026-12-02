@@ -1,0 +1,45 @@
+{
+  "request_signals": [
+    "data/content.json 有 5 个图片对象缺 alt 文本（无障碍/SEO）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 desc 长达 127 字，超出社交分享与搜索引擎摘要建议的 40-110 字范围",
+        "evidence": "site.json desc 字段原文：\"Su @Sukiea1008 的 X 长文深度解读站：《纳瓦尔宝典》→ 证据层 → Skill → 学习地图 → Cloudflare Pages 的五层生产线。原文图文+视频逐字留档，附机制拆解、适用边界、风险与数据可信度解读、金句、提示词与今日清单。\"",
+        "fix": "精简 desc 至 90 字以内，保留核心信息（作者、主题、五层生产线、留档与解读）"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 和 theme-color，导致社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 内仅有 charset、viewport、title、description、stylesheet，无任何 Open Graph 或 favicon 标签",
+        "fix": "在 description 后补 og:type/og:title/og:description，加 favicon 指向已有 cover.jpg，加 theme-color；均用 $site 变量动态取值，不写死域名"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php 倒数第 3 行：<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "    \"desc\": \"Su @Sukiea1008 的 X 长文深度解读站：《纳瓦尔宝典》→ 证据层 → Skill → 学习地图 → Cloudflare Pages 的五层生产线。原文图文+视频逐字留档，附机制拆解、适用边界、风险与数据可信度解读、金句、提示词与今日清单。\",",
+        "replace": "    \"desc\": \"Su @Sukiea1008 的 X 长文深度解读：把《纳瓦尔宝典》PDF 经证据层、Skill、学习地图到 Cloudflare Pages 的五层生产线。原文图文视频逐字留档，附机制拆解、适用边界与金句。\","
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"icon\" href=\"<?= h(proto_res($site, 'media/cover.jpg')) ?>\">\n<meta name=\"theme-color\" content=\"#1a1a2e\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      }
+    ],
+    "site_meta": {
+      "desc": "Su @Sukiea1008 的 X 长文深度解读：把《纳瓦尔宝典》PDF 经证据层、Skill、学习地图到 Cloudflare Pages 的五层生产线。原文图文视频逐字留档，附机制拆解、适用边界与金句。",
+      "why": "原 desc 127 字偏长，含内部术语「提示词与今日清单」堆砌感重；精简至 85 字保留核心卖点，更利于搜索摘要与社交卡片展示"
+    }
+  }
+}

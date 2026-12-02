@@ -46,12 +46,34 @@
     document.getElementById('smbUrl').textContent = 'smb://' + (info.ip || '') + '/Sites';
   }
 
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  // 原型站列表：/api/proto.php 拿 sites/ 目录包清单，没有站点或接口失败就不显示这一块
+  function renderProtos(sites) {
+    const box = document.getElementById('protoList');
+    const ul = document.getElementById('protoItems');
+    if (!box || !ul || !sites.length) return;
+    ul.innerHTML = sites.map((s) => `
+      <li><a href="${esc(s.url)}">
+        <b>${esc(s.title)}</b>
+        <span>${esc(s.desc)}</span>
+        <small>v${esc(s.version)} · ${esc(s.updated)}${s.type ? ' · ' + esc(s.type) : ''}</small>
+      </a></li>`).join('');
+    box.hidden = false;
+  }
+
   document.addEventListener('DOMContentLoaded', async () => {
     try {
       bindIp(await API.ipInfo());
     } catch (e) {
       bindIp({ url: location.origin + '/', ip: '' });
     }
+
+    try {
+      renderProtos((await API.protoList()).sites || []);
+    } catch (e) { /* 拿不到原型站列表就不显示 */ }
 
     document.getElementById('btnCopy').addEventListener('click', () => copyText(SITE_URL));
 

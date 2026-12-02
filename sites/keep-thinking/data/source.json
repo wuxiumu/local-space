@@ -1,0 +1,29 @@
+{
+    "title": "当 Agent 包揽了脏活累活，人要怎么保住独立思考的能力？（Addy 中文翻译）",
+    "url": "https://x.com/ChrisHKAI/status/2127233446582091963",
+    "article_url": "https://x.com/i/article/2127218354444447744",
+    "published_at": "2026-11-30",
+    "fetched": "2026-12-02",
+    "fetched_via": "fxtwitter API",
+    "original": {
+        "name": "Addy Osmani",
+        "handle": "addyosmani",
+        "url": "https://x.com/addyosmani",
+        "role": "原文作者 · Google Chrome 团队工程负责人"
+    },
+    "author": {
+        "name": "Chris",
+        "handle": "ChrisHKAI",
+        "url": "https://x.com/ChrisHKAI",
+        "verified": true,
+        "role": "中文翻译 · 推荐"
+    },
+    "stats": {
+        "views": 326002,
+        "likes": 2616,
+        "bookmarks": 4503,
+        "retweets": 445
+    },
+    "stats_note": "推荐推文抓取时刻的数据",
+    "license_note": "本站是学习用途的中文精读排版，正文版权归原作者所有；推文原始响应快照存于 data/raw/tweet.json。"
+}

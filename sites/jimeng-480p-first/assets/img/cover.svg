@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0e14"/>
+      <stop offset="1" stop-color="#151a26"/>
+    </linearGradient>
+    <linearGradient id="hi" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2a3550"/>
+      <stop offset="1" stop-color="#6f8bff"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#ffd97a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 底色 -->
+  <rect width="720" height="405" fill="url(#bg)"/>
+
+  <!-- 胶片齿孔（上下两条片边） -->
+  <rect x="0" y="0" width="720" height="26" fill="#05070b"/>
+  <rect x="0" y="379" width="720" height="26" fill="#05070b"/>
+  <g fill="#1b2230">
+    <rect x="24" y="7" width="22" height="12" rx="3"/><rect x="84" y="7" width="22" height="12" rx="3"/><rect x="144" y="7" width="22" height="12" rx="3"/><rect x="204" y="7" width="22" height="12" rx="3"/><rect x="264" y="7" width="22" height="12" rx="3"/><rect x="324" y="7" width="22" height="12" rx="3"/><rect x="384" y="7" width="22" height="12" rx="3"/><rect x="444" y="7" width="22" height="12" rx="3"/><rect x="504" y="7" width="22" height="12" rx="3"/><rect x="564" y="7" width="22" height="12" rx="3"/><rect x="624" y="7" width="22" height="12" rx="3"/><rect x="674" y="7" width="22" height="12" rx="3"/>
+    <rect x="24" y="386" width="22" height="12" rx="3"/><rect x="84" y="386" width="22" height="12" rx="3"/><rect x="144" y="386" width="22" height="12" rx="3"/><rect x="204" y="386" width="22" height="12" rx="3"/><rect x="264" y="386" width="22" height="12" rx="3"/><rect x="324" y="386" width="22" height="12" rx="3"/><rect x="384" y="386" width="22" height="12" rx="3"/><rect x="444" y="386" width="22" height="12" rx="3"/><rect x="504" y="386" width="22" height="12" rx="3"/><rect x="564" y="386" width="22" height="12" rx="3"/><rect x="624" y="386" width="22" height="12" rx="3"/><rect x="674" y="386" width="22" height="12" rx="3"/>
+  </g>
+
+  <!-- 胶片框线 -->
+  <rect x="28" y="46" width="664" height="313" fill="none" stroke="#39435c" stroke-width="1.5" rx="8"/>
+
+  <!-- 顶部小字 -->
+  <text x="56" y="84" fill="#8fa1c7" font-size="16" letter-spacing="4">即梦 · 样片模式实测</text>
+
+  <!-- 主口号 -->
+  <text x="56" y="130" fill="#e8ecf6" font-size="27" font-weight="700">480P 试错 → 1080P 只为满意的那条买单</text>
+
+  <!-- 省 66% 大数字 -->
+  <text x="56" y="252" fill="url(#amber)" font-size="84" font-weight="800">省 66%</text>
+  <text x="72" y="286" fill="#9aa8c8" font-size="15">270 积分样片 ×N + 1920 积分升清 vs 1920 ×N 直出（作者实测口径）</text>
+
+  <!-- 分辨率阶梯 -->
+  <g>
+    <rect x="470" y="272" width="64" height="56" rx="6" fill="#232c40" stroke="#39435c"/>
+    <text x="502" y="305" fill="#7f8db0" font-size="15" text-anchor="middle">480P</text>
+    <rect x="546" y="236" width="64" height="92" rx="6" fill="#2e3a58" stroke="#46536f"/>
+    <text x="578" y="288" fill="#a3b1d4" font-size="15" text-anchor="middle">720P</text>
+    <rect x="622" y="192" width="64" height="136" rx="6" fill="url(#hi)" stroke="#7f97ff"/>
+    <text x="654" y="268" fill="#0b0e14" font-size="15" font-weight="700" text-anchor="middle">1080P</text>
+    <path d="M470 258 L622 178" stroke="#ffb347" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+    <polygon points="622,178 610,180 618,190" fill="#ffb347"/>
+    <text x="546" y="172" fill="#ffb347" font-size="14" text-anchor="middle">只为最后一条升清</text>
+  </g>
+
+  <!-- 底部说明 -->
+  <text x="56" y="342" fill="#66738f" font-size="13">AI 短片最贵的是废片 · 先打草稿，再开机 · 袋鼠帝 @aikangarooking 原推整理</text>
+</svg>

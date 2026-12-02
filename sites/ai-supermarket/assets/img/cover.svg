@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="AI超市：三层货架与连锁复制">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#141b28"/>
+      <stop offset="1" stop-color="#101823"/>
+    </linearGradient>
+    <linearGradient id="l1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="l2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="l3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#7c2d12"/>
+    </linearGradient>
+    <style>
+      .t1{font:700 32px/1 -apple-system,"PingFang SC","Helvetica Neue",sans-serif;fill:#f8fafc}
+      .t2{font:400 14.5px/1 -apple-system,"PingFang SC",sans-serif;fill:#94a3b8}
+      .lbl{font:600 16.5px/1 -apple-system,"PingFang SC",sans-serif;fill:#f1f5f9}
+      .sub{font:400 12px/1 -apple-system,"PingFang SC",sans-serif;fill:#0f172a}
+      .tag{font:600 12px/1 -apple-system,"PingFang SC",sans-serif;fill:#cbd5e1}
+      .price{font:700 13px/1 -apple-system,"PingFang SC",sans-serif;fill:#f8fafc}
+      .foot{font:400 11.5px/1 -apple-system,"PingFang SC",sans-serif;fill:#5b6b7f}
+      .arrow{font:600 12.5px/1 -apple-system,"PingFang SC",sans-serif;fill:#7c8b9f}
+    </style>
+  </defs>
+
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <g opacity="0.15" stroke="#38bdf8" stroke-width="1">
+    <path d="M0 68h720M0 136h720M0 204h720M0 272h720M0 340h720"/>
+    <path d="M90 0v405M180 0v405M270 0v405M360 0v405M450 0v405M540 0v405M630 0v405"/>
+  </g>
+  <circle cx="656" cy="44" r="120" fill="#1d4ed8" opacity="0.12"/>
+  <circle cx="60" cy="376" r="90" fill="#15803d" opacity="0.10"/>
+
+  <text class="t1" x="44" y="58">AI超市：不造大模型，只摆货架</text>
+  <text class="t2" x="44" y="84">三层赚钱逻辑，一层比一层狠 —— 跑通一个城市之后，像蜜雪冰城一样连锁复制</text>
+
+  <!-- 货架 -->
+  <g>
+    <rect x="44" y="106" width="392" height="248" rx="14" fill="#0b1320" stroke="#24344d" stroke-width="1.5"/>
+    <!-- L1 -->
+    <rect x="58" y="118" width="364" height="68" rx="9" fill="url(#l1)"/>
+    <text class="lbl" x="74" y="144">① 卖 AI 工具箱</text>
+    <text class="sub" x="74" y="164">餐饮 / 汽销 / 房产 / 大健康：文案·海报·获客·客服打包</text>
+    <text class="price" x="406" y="140" text-anchor="end">几百–几千/套</text>
+    <text class="tag" x="406" y="158" text-anchor="end" fill="#bfdbfe">获客</text>
+    <!-- L2 -->
+    <rect x="58" y="196" width="364" height="68" rx="9" fill="url(#l2)"/>
+    <text class="lbl" x="74" y="222">② 行业定制平台</text>
+    <text class="sub" x="74" y="242">AI 客服 · 销售助手 · 营销系统 · 员工培训</text>
+    <text class="price" x="406" y="218" text-anchor="end">1–5 万/单</text>
+    <text class="tag" x="406" y="236" text-anchor="end" fill="#bbf7d0">利润</text>
+    <!-- L3 -->
+    <rect x="58" y="274" width="364" height="68" rx="9" fill="url(#l3)"/>
+    <text class="lbl" x="74" y="300">③ 持续收费</text>
+    <text class="sub" x="74" y="320">算力 · 平台 · 更新 · 服务，客户逐月累积不断档</text>
+    <text class="price" x="406" y="296" text-anchor="end">订阅制</text>
+    <text class="tag" x="406" y="314" text-anchor="end" fill="#fde68a">年金</text>
+  </g>
+
+  <!-- 货架 → 连锁 -->
+  <g stroke="#475569" stroke-width="2" fill="none">
+    <path d="M448 230h56"/><path d="M496 224l8 6-8 6"/>
+  </g>
+  <text class="arrow" x="476" y="216" text-anchor="middle">跑通后 →</text>
+
+  <!-- 连锁复制 -->
+  <g>
+    <rect x="518" y="150" width="158" height="160" rx="12" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.8"/>
+    <text class="lbl" x="597" y="176" text-anchor="middle" fill="#fbbf24">④ 连锁复制</text>
+    <g fill="#1d4ed8" opacity="0.85">
+      <rect x="536" y="192" width="34" height="26" rx="4"/>
+      <rect x="580" y="192" width="34" height="26" rx="4"/>
+      <rect x="624" y="192" width="34" height="26" rx="4"/>
+      <rect x="558" y="228" width="34" height="26" rx="4"/>
+      <rect x="602" y="228" width="34" height="26" rx="4"/>
+    </g>
+    <text class="tag" x="597" y="276" text-anchor="middle" fill="#94a3b8">当地老板开店</text>
+    <text class="tag" x="597" y="294" text-anchor="middle" fill="#94a3b8">总部收加盟费·分润</text>
+  </g>
+
+  <text class="foot" x="44" y="384">依据 MX狗哥 @RachidSettas 原推逐字留档 · 图解与「获客/利润/年金/杠杆」标注为本站再解读</text>
+</svg>

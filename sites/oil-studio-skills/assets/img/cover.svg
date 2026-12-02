@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <title>边上班边更 200+ 期：Oil Studio 与三个开源 Skill 的自动化视频产线</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#101a30"/>
+      <stop offset="1" stop-color="#181130"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0v36" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <rect width="720" height="405" fill="url(#grid)"/>
+  <circle cx="640" cy="40" r="150" fill="url(#halo)"/>
+  <circle cx="70" cy="380" r="120" fill="url(#halo)" opacity="0.6"/>
+
+  <text x="44" y="56" font-size="13" fill="#7dd3fc" letter-spacing="2">OIL STUDIO × 3 个开源 SKILL · 自动化视频产线</text>
+  <text x="44" y="98" font-size="28" font-weight="700" fill="#f1f5ff">边上班边更 200+ 期视频</text>
+  <text x="44" y="128" font-size="15" fill="#93a6bd">选题 · 写稿 · 录剪 · 封面 · 分发——机械活给 Agent，拍板留给人</text>
+
+  <!-- pipeline nodes -->
+  <g font-size="12.5">
+    <g>
+      <rect x="44" y="160" width="112" height="64" rx="12" fill="#131f36" stroke="#2c405e"/>
+      <text x="100" y="186" text-anchor="middle" fill="#cbd5e1" font-weight="600">选题闭环</text>
+      <text x="100" y="206" text-anchor="middle" fill="#7d93ad">打分表+数据回写</text>
+    </g>
+    <path d="M156 192h24" stroke="url(#edge)" stroke-width="2" marker-end="none"/>
+    <text x="180" y="197" fill="#5b7590">›</text>
+    <g>
+      <rect x="188" y="160" width="112" height="64" rx="12" fill="#131f36" stroke="#2c405e"/>
+      <text x="244" y="186" text-anchor="middle" fill="#cbd5e1" font-weight="600">写稿</text>
+      <text x="244" y="206" text-anchor="middle" fill="#7d93ad">AI 初稿→口述定稿</text>
+    </g>
+    <text x="308" y="197" fill="#5b7590">›</text>
+    <g>
+      <rect x="316" y="160" width="112" height="64" rx="12" fill="#152a44" stroke="#38bdf8" stroke-opacity="0.55"/>
+      <text x="372" y="182" text-anchor="middle" fill="#e2f0ff" font-weight="700">Oil Studio</text>
+      <text x="372" y="200" text-anchor="middle" fill="#9fc7ee">录屏 · 按文字精剪</text>
+      <text x="372" y="216" text-anchor="middle" fill="#5f89b0">oilstudio CLI</text>
+    </g>
+    <text x="436" y="197" fill="#5b7590">›</text>
+    <g>
+      <rect x="444" y="160" width="112" height="64" rx="12" fill="#152a44" stroke="#a78bfa" stroke-opacity="0.55"/>
+      <text x="500" y="182" text-anchor="middle" fill="#efe9ff" font-weight="700">oil-cover</text>
+      <text x="500" y="200" text-anchor="middle" fill="#c4b5fd">3:4 / 4:3 / 16:9</text>
+      <text x="500" y="216" text-anchor="middle" fill="#8f86b8">真实帧选帧合成</text>
+    </g>
+    <text x="564" y="197" fill="#5b7590">›</text>
+    <g>
+      <rect x="572" y="160" width="112" height="64" rx="12" fill="#152a44" stroke="#34d399" stroke-opacity="0.55"/>
+      <text x="628" y="182" text-anchor="middle" fill="#e6fff4" font-weight="700">video-publisher</text>
+      <text x="628" y="200" text-anchor="middle" fill="#8fe3bd">五平台草稿</text>
+      <text x="628" y="216" text-anchor="middle" fill="#5f9f83">停在发布前</text>
+    </g>
+  </g>
+
+  <!-- side note: oil-slide -->
+  <g>
+    <rect x="316" y="248" width="240" height="34" rx="10" fill="#12203a" stroke="#3b5a80" stroke-dasharray="5 4"/>
+    <text x="436" y="270" text-anchor="middle" font-size="12.5" fill="#a8c6e8">oil-slide：口播 gaps 穿插几页可改字 PPT（按需）</text>
+  </g>
+
+  <!-- bottom stats -->
+  <g font-size="13" fill="#8fa5bd">
+    <text x="44" y="332"><tspan fill="#fbbf24" font-weight="700">⭐325</tspan> oil-cover · <tspan fill="#fbbf24" font-weight="700">⭐312</tspan> video-publisher · <tspan fill="#fbbf24" font-weight="700">⭐179</tspan> oil-slide</text>
+    <text x="44" y="358">全部 MIT 开源 · App 买断 ¥199 · 本机 Whisper · 默认不替你点「发布」</text>
+  </g>
+  <text x="676" y="384" text-anchor="end" font-size="11" fill="#54677c">本站解读图 · 数据快照 2026-12-02</text>
+
+  <rect x="44" y="146" width="640" height="2" fill="url(#edge)" opacity="0.5" rx="1"/>
+</svg>

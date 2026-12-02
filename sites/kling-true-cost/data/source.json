@@ -1,0 +1,26 @@
+{
+  "kind": "x_note_tweet",
+  "url": "https://x.com/md852463/status/2114356870898991112",
+  "title": "",
+  "published": "2026-10-25 22:02 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "老猫",
+    "handle": "md852463",
+    "url": "https://x.com/md852463",
+    "verified": false,
+    "bio": "每天实测1个AI工具/副业玩法，只讲能不能赚、怎么上手、坑在哪。0粉老号重启实录，目标90天跑通第一笔收入。合作私信。",
+    "followers": 420
+  },
+  "stats": {
+    "views": 29,
+    "likes": 0,
+    "retweets": 0,
+    "replies": 0,
+    "bookmarks": 0,
+    "quotes": 0
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

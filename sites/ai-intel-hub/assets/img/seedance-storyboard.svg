@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="按秒写分镜：Seedance 2.5 时间轴风格封面">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1017"/>
+      <stop offset="1" stop-color="#121a26"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <rect x="0" y="0" width="720" height="240" fill="url(#glow)"/>
+  <rect x="0" y="0.5" width="720" height="404" fill="none" stroke="#26334a"/>
+
+  <!-- 顶部小字 -->
+  <text x="40" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" letter-spacing="2" fill="#7c8aa0">SEEDANCE 2.5 × VIDEO STUDIO · CAPCUT WEB</text>
+
+  <!-- 30s 徽标 -->
+  <rect x="596" y="24" width="84" height="40" rx="9" fill="#0f2b3d" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="638" y="43" text-anchor="middle" font-family="-apple-system,'PingFang SC',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#7dd3fc">30s</text>
+  <text x="638" y="57" text-anchor="middle" font-family="-apple-system,'PingFang SC',Helvetica,Arial,sans-serif" font-size="9" fill="#7c8aa0">原生生成</text>
+
+  <!-- 预览窗 -->
+  <rect x="40" y="64" width="264" height="150" rx="10" fill="#0e1622" stroke="#2a3648"/>
+  <circle cx="172" cy="139" r="26" fill="#1c2a3d" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M164 127 L186 139 L164 151 Z" fill="#38bdf8"/>
+  <text x="52" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" fill="#5a6a80">PREVIEW · idea → storyboard → final video</text>
+
+  <!-- 主标题 -->
+  <text x="332" y="112" font-family="-apple-system,'PingFang SC',Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#f2f5fa">按秒写分镜</text>
+  <text x="332" y="146" font-family="-apple-system,'PingFang SC',Helvetica,Arial,sans-serif" font-size="15" fill="#9fb0c6">把提示词写成时间线脚本，哪一秒什么镜头写明白</text>
+  <text x="332" y="172" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" fill="#38bdf8">timestamp-based prompting</text>
+  <text x="332" y="196" font-family="-apple-system,'PingFang SC',Helvetica,Arial,sans-serif" font-size="12" fill="#7c8aa0">gus @igus_ai 实测 · 本站整理</text>
+
+  <!-- 时间轴：0–30s，约 20px/s -->
+  <line x1="40" y1="262" x2="680" y2="262" stroke="#33445e"/>
+  <!-- 每秒小刻度 / 每 5 秒大刻度 -->
+  <g stroke="#4b5f7d">
+    <line x1="48" y1="256" x2="48" y2="268" stroke-width="2"/><text x="48" y="281" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#8b98ab" stroke="none">0s</text>
+    <line x1="148" y1="256" x2="148" y2="268" stroke-width="2"/><text x="148" y="281" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#8b98ab" stroke="none">5s</text>
+    <line x1="248" y1="256" x2="248" y2="268" stroke-width="2"/><text x="248" y="281" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#8b98ab" stroke="none">10s</text>
+    <line x1="348" y1="256" x2="348" y2="268" stroke-width="2"/><text x="348" y="281" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#8b98ab" stroke="none">15s</text>
+    <line x1="448" y1="256" x2="448" y2="268" stroke-width="2"/><text x="448" y="281" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#8b98ab" stroke="none">20s</text>
+    <line x1="548" y1="256" x2="548" y2="268" stroke-width="2"/><text x="548" y="281" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#8b98ab" stroke="none">25s</text>
+    <line x1="648" y1="256" x2="648" y2="268" stroke-width="2"/><text x="648" y="281" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#8b98ab" stroke="none">30s</text>
+  </g>
+  <g stroke="#33445e">
+    <line x1="68" y1="258" x2="68" y2="266"/><line x1="88" y1="258" x2="88" y2="266"/><line x1="108" y1="258" x2="108" y2="266"/><line x1="128" y1="258" x2="128" y2="266"/>
+    <line x1="168" y1="258" x2="168" y2="266"/><line x1="188" y1="258" x2="188" y2="266"/><line x1="208" y1="258" x2="208" y2="266"/><line x1="228" y1="258" x2="228" y2="266"/>
+    <line x1="268" y1="258" x2="268" y2="266"/><line x1="288" y1="258" x2="288" y2="266"/><line x1="308" y1="258" x2="308" y2="266"/><line x1="328" y1="258" x2="328" y2="266"/>
+    <line x1="368" y1="258" x2="368" y2="266"/><line x1="388" y1="258" x2="388" y2="266"/><line x1="408" y1="258" x2="408" y2="266"/><line x1="428" y1="258" x2="428" y2="266"/>
+    <line x1="468" y1="258" x2="468" y2="266"/><line x1="488" y1="258" x2="488" y2="266"/><line x1="508" y1="258" x2="508" y2="266"/><line x1="528" y1="258" x2="528" y2="266"/>
+    <line x1="568" y1="258" x2="568" y2="266"/><line x1="588" y1="258" x2="588" y2="266"/><line x1="608" y1="258" x2="608" y2="266"/><line x1="628" y1="258" x2="628" y2="266"/>
+  </g>
+
+  <!-- 轨道与时间戳分镜片段 -->
+  <rect x="40" y="292" width="640" height="52" rx="7" fill="#0d1420" stroke="#26334a"/>
+  <g font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#0b1017" font-weight="700">
+    <rect x="48" y="300" width="56"  height="36" rx="5" fill="#38bdf8"/><text x="54" y="322">0-3s</text>
+    <rect x="108" y="300" width="96" height="36" rx="5" fill="#34d399"/><text x="114" y="322">3-8s</text>
+    <rect x="208" y="300" width="136" height="36" rx="5" fill="#a78bfa"/><text x="214" y="322">8-15s</text>
+    <rect x="348" y="300" width="186" height="36" rx="5" fill="#f472b6"/><text x="354" y="322">15-24s</text>
+    <rect x="538" y="300" width="134" height="36" rx="5" fill="#fbbf24"/><text x="544" y="322">24-30s</text>
+  </g>
+
+  <!-- 播放头 -->
+  <line x1="271" y1="246" x2="271" y2="356" stroke="#f8fafc" stroke-width="1.5"/>
+  <path d="M265 246 L277 246 L271 254 Z" fill="#f8fafc"/>
+
+  <text x="40" y="378" font-family="-apple-system,'PingFang SC',Helvetica,Arial,sans-serif" font-size="11" fill="#5a6a80">AI 视频像正经制片流程：控制 · 一致性 · 灵活性 —— 详见站内正文与原文</text>
+</svg>

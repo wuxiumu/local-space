@@ -1,0 +1,254 @@
+{
+  "hero": {
+    "kicker": "认知方法论",
+    "title": "用 AI 的三种人：使用者省时间，操盘手用 AI 放大产出",
+    "subtitle": "Type 2 用 AI 省时间，Type 3 用 AI 倍增产出——钱在后一种。你竞争的不再是人，是「把 AI 变成系统的人」。",
+    "cover": "img/cover.svg",
+    "cover_alt": "深色封面：三级上升阶梯 Skipper（$0）→ User（$200–500）→ Operator（$1K–10K+），箭头沿阶梯向上，标注「省时间 × 放大产出」"
+  },
+  "blocks": [
+    {
+      "id": "takeaways",
+      "type": "cards",
+      "kicker": "先读这里",
+      "title": "这篇的核心",
+      "cards": [
+        {
+          "title": "Type 1 · Skipper（$0）",
+          "desc": "到处看到 AI 但无视它：「炒作」「与我无关」「再等等」。3 小时做 1 份产出，别人 20 分钟做完去干下一件——差距从这里开始。",
+          "tags": [
+            "观望者"
+          ]
+        },
+        {
+          "title": "Type 2 · User（$200–500）",
+          "desc": "天天用，但当工具不当系统：帮我写条帖、改个文案。产出不错但不复利——感觉高效，其实没在扩展。",
+          "tags": [
+            "使用者"
+          ]
+        },
+        {
+          "title": "Type 3 · Operator（$1K–10K+）",
+          "desc": "万物皆 workflow：1 个想法 → 多角度展开 → 帖子/串图/素材 → 自动分发；内容 → 进线 → 客户 → 复购。同样写提案，有人一天几份，有人 AI 生成几十份、测变体、每周签几单。",
+          "tags": [
+            "操盘手"
+          ]
+        },
+        {
+          "title": "不舒服的真相",
+          "desc": "多数人停在 Type 2，因为它「感觉像进步」——但它不 scale。",
+          "tags": [
+            "提醒"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "type": "cards",
+      "kicker": "原文里最扎的几句",
+      "title": "金句",
+      "origin": "original",
+      "cards": [
+        {
+          "quote": "Type 2 uses AI to save time",
+          "title": "使用者省时间",
+          "desc": "译：Type 2 用 AI 省时间，Type 3 用 AI 放大产出——钱在后一种。点评：全文论点被压进一句：省时间是线性的，放大产出才是指数级的。",
+          "tags": [
+            "论点"
+          ]
+        },
+        {
+          "quote": "Type 3 uses AI to multiply output",
+          "title": "操盘手放大产出",
+          "desc": "译：因为它「感觉像进步」，但它不可扩展。点评：效率感是最舒服的停留点——破局要看产出倍数，而不是忙碌感。",
+          "tags": [
+            "陷阱"
+          ]
+        },
+        {
+          "quote": "That’s where the money is.",
+          "title": "钱在倍数那一侧",
+          "desc": "译：你竞争的对象不再是人，而是把 AI 变成系统的人。点评：焦虑感拉满的收尾，但确实指出竞争单位已从「个人工时」变成「系统产能」。",
+          "tags": [
+            "竞争"
+          ]
+        },
+        {
+          "quote": "But it doesn’t scale",
+          "title": "像进步，但不扩展",
+          "desc": "译：同样的工具、同样的入口，不同的结果。点评：开篇三连也是全文的检验题——工具相同时，差距只能出在用法上。",
+          "tags": [
+            "开篇"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1",
+      "type": "richtext",
+      "origin": "original",
+      "title": "3 Types of People Using AI:",
+      "paragraphs": [
+        "Same tools.\nSame access.\nDifferent outcomes."
+      ]
+    },
+    {
+      "id": "sec-2",
+      "type": "richtext",
+      "origin": "original",
+      "title": "Type 1 — The Skipper. Income: $0",
+      "paragraphs": [
+        "Sees AI everywhere\nand ignores it.",
+        "“Overhyped.”\n“Not useful for me.”\n“I’ll wait.”",
+        "Still:",
+        "writes everything manually",
+        "googles instead of prompting",
+        "spends hours on tasks AI can do in minutes",
+        "3 hours of work → 1 output",
+        "At the same time, someone else:\nfinishes the same task in 20 minutes\nand moves on to the next thing",
+        "The gap starts here."
+      ],
+      "bullets": [
+        "此处原文有 ApiGif，地址未给出，见原推。"
+      ]
+    },
+    {
+      "id": "sec-3",
+      "type": "richtext",
+      "origin": "original",
+      "title": "Type 2 — The User. Income: ~$200–500",
+      "paragraphs": [
+        "Uses AI daily.",
+        "But like a tool, not a system.",
+        "→ “write me a post”\n→ “give me ideas”\n→ “fix this text”",
+        "Gets decent outputs\nedits manually\nrepeats tomorrow",
+        "Feels productive.",
+        "But nothing compounds.",
+        "While they’re writing 1 post,\nsomeone else is generating 20,\ntesting all of them,\nand scaling what works.",
+        "Same effort.\nDifferent mindset."
+      ],
+      "bullets": [
+        "此处原文有 ApiGif，地址未给出，见原推。"
+      ]
+    },
+    {
+      "id": "sec-4",
+      "type": "richtext",
+      "origin": "original",
+      "title": "Type 3 — The Operator. Income: $1K–10K+",
+      "paragraphs": [
+        "Doesn’t start from zero.",
+        "Everything is a workflow.",
+        "1 idea → expanded into multiple angles\n→ turned into posts, threads, assets\n→ distributed automatically",
+        "Content → inbound\nInbound → clients\nClients → repeat revenue",
+        "Same skill, different execution:",
+        "One freelancer writes a few proposals per day",
+        "Another uses AI to generate dozens\ntests variations\nand closes multiple clients weekly",
+        "Or:",
+        "One person “learns AI”",
+        "Another builds small tools, launches fast,\nand gets real users within days",
+        "The difference is simple:",
+        "Type 2 uses AI to save time",
+        "Type 3 uses AI to multiply output",
+        "That’s where the money is.",
+        "Most people stay in Type 2",
+        "Because it feels like progress",
+        "But it doesn’t scale",
+        "The uncomfortable truth:",
+        "You’re no longer competing with people",
+        "You’re competing with people\nwho turned AI into systems"
+      ],
+      "bullets": [
+        "此处原文有 ApiGif，地址未给出，见原推。"
+      ]
+    },
+    {
+      "id": "interp-taxonomy",
+      "type": "callout",
+      "origin": "interpret",
+      "kicker": "多维解读 · 一",
+      "title": "分类学的真正用途",
+      "body": "Skipper / User / Operator 不是给人贴标签，而是自检工具：问自己「我现在在哪个循环里」——每次用 AI，是单次消耗完就归零，还是留下可重复的产出链。",
+      "flow": [
+        {
+          "label": "省时间循环",
+          "text": "只省时间的话，产出量不变，省下的时间往往被新的杂事吞掉，一切照旧。"
+        },
+        {
+          "label": "放大产出循环",
+          "text": "要放大产出，就必须有可复制的 workflow：1 个输入产出一批素材，这才具备复利的前提。"
+        },
+        {
+          "label": "Type 3 的实例",
+          "text": "khazix 的内容中台、alexfinn 的多线程操作，都是这个循环的实例——重点不是「会用 AI」，而是把 AI 接进可重复跑的流水线。"
+        }
+      ]
+    },
+    {
+      "id": "interp-steps",
+      "type": "steps",
+      "origin": "interpret",
+      "kicker": "多维解读 · 二",
+      "title": "从 User 到 Operator 的最小台阶",
+      "steps": [
+        {
+          "title": "把重复最多的一件事写成 SOP",
+          "desc": "挑你每周重复最多的一件事（写提案、改帖子、出图），写成 step-by-step 的流程文档，标准是别人照着也能跑。"
+        },
+        {
+          "title": "半自动跑通一次",
+          "desc": "按 SOP 用 AI 辅助真实执行一遍，先保证流程可靠，别急着全自动。"
+        },
+        {
+          "title": "度量产出倍数",
+          "desc": "对比跑之前与之后：产出是 1 倍还是 5 倍？没放大就说明流程有问题，回到上一步改。"
+        },
+        {
+          "title": "再自动化",
+          "desc": "倍数稳定后，才把分发、存档、重试交给自动化，你从执行者变成管流水线的人。"
+        }
+      ],
+      "tip_label": "顺序不能反",
+      "tip": "先可复制、再自动化——直接自动化一个没验证过的流程，只会稳定地生产垃圾。"
+    },
+    {
+      "id": "interp-immunity",
+      "type": "richtext",
+      "origin": "interpret",
+      "kicker": "多维解读 · 三",
+      "title": "对这类帖子的免疫力",
+      "sub": "框架可以借，数字别当真",
+      "paragraphs": [
+        "$0、$200–500、$1K–10K+ 这套收入区间，原文没有任何证据支撑。它们不是统计数据，而是修辞装置：给分层框架套上一层「看起来很可信」的数字外衣。",
+        "这是典型的 X 增长文体：短句断行留白、三级递进制造落差、最后用「不舒服的真相」制造焦虑。识别写法之后，下次再看到同类帖子，你可以 10 秒看穿。",
+        "但框架本身仍值得借用：「单次工具 vs 复利系统」这条分界确实有解释力。拿走框架、留下证据要求，这才是读转载文该有的姿势。"
+      ]
+    },
+    {
+      "id": "checklist",
+      "type": "checklist",
+      "origin": "interpret",
+      "kicker": "动手",
+      "title": "今日清单",
+      "items": [
+        "列出你每周重复的 3 件事（提案、内容、报表……）",
+        "挑一件写成 step-by-step 的 workflow 文档，让别人照着也能跑",
+        "按文档用 AI 半自动跑通一次，记录前后的耗时与产出数量",
+        "把已有的单次产出改成模板：下次同类需求直接复用",
+        "自问一句：我今天用 AI 是在省时间，还是在放大产出？写下答案"
+      ]
+    },
+    {
+      "id": "source",
+      "type": "source",
+      "kicker": "出处",
+      "title": "来源与声明"
+    },
+    {
+      "id": "more",
+      "type": "feedback",
+      "title": "这篇有用吗"
+    }
+  ]
+}

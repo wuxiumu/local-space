@@ -1,0 +1,28 @@
+{
+    "id": "siwusu-ai-interview",
+    "title": "每晚9点AI采访我：把经验逼成笔记的闭环",
+    "desc": "斯乌苏的输出工作流：每晚9点Grokbot翻当天Flomo/X/小红书追问，Typeless口述回复，整理成笔记存Obsidian。含逐字留档、金句、机制拆解与今日清单。",
+    "type": "repost",
+    "version": "0.1.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_tweet",
+        "url": "https://x.com/siwusuAI/status/2127699902541246809",
+        "author": "@siwusuAI",
+        "published": "2026-12-01 17:42 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

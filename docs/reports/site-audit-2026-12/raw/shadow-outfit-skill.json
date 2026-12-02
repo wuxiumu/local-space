@@ -1,0 +1,47 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "缺 README.md（新站点说明模板约定应有）",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "layout.php 缺少 og:title、og:description、favicon 与 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 内仅有 title 和 description meta，无 open graph 标签、无 favicon link、无 theme-color",
+        "fix": "在 description 后补 og:type/og:title/og:description，加 favicon 指向站内已有 img/infographic.svg，加 theme-color"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php 末尾 <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      },
+      {
+        "problem": "data/content.json gallery 三张图片对象缺 alt 文本，无障碍与 SEO 受损",
+        "evidence": "data/content.json blocks id=cases 的 items 数组中三个对象仅有 src/title/caption，无 alt 字段",
+        "fix": "为每个图片对象补充与 caption 语义一致的 alt 字段"
+      }
+    ],
+    "patches": [
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#f5efe6\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'img/infographic.svg') ?>\" type=\"image/svg+xml\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\" defer></script>"
+      },
+      {
+        "file": "data/content.json",
+        "find": "        {\n          \"src\": \"media/fig-1.jpg\",\n          \"title\": \"单人 · 三件分开\",\n          \"caption\": \"衬衫、背心、百褶裙分成三件，裙褶留在地上的裙子上。\"\n        },\n        {\n          \"src\": \"media/fig-2.jpg\",\n          \"title\": \"细节 · 背面朝上\",\n          \"caption\": \"原照能看到背后的白色系带和拉链，成图就让裙子背面朝上。\"\n        },\n        {\n          \"src\": \"media/fig-3.jpg\",\n          \"title\": \"双人 · 各归各\",\n          \"caption\": \"衣物散落在相应人影的外侧，谁穿棕色背心、谁穿条纹上衣一眼能对上。\"\n        }",
+        "replace": "        {\n          \"src\": \"media/fig-1.jpg\",\n          \"alt\": \"衬衫、背心、百褶裙分成三件平铺在木地板上，裙褶留在地上的裙子上\",\n          \"title\": \"单人 · 三件分开\",\n          \"caption\": \"衬衫、背心、百褶裙分成三件，裙褶留在地上的裙子上。\"\n        },\n        {\n          \"src\": \"media/fig-2.jpg\",\n          \"alt\": \"挂脖裙背面朝上平铺，露出背后的白色系带和拉链\",\n          \"title\": \"细节 · 背面朝上\",\n          \"caption\": \"原照能看到背后的白色系带和拉链，成图就让裙子背面朝上。\"\n        },\n        {\n          \"src\": \"media/fig-3.jpg\",\n          \"alt\": \"双人影子各归各，衣物散落在相应人影外侧，棕色背心与条纹上衣清晰可辨\",\n          \"title\": \"双人 · 各归各\",\n          \"caption\": \"衣物散落在相应人影的外侧，谁穿棕色背心、谁穿条纹上衣一眼能对上。\"\n        }"
+      }
+    ],
+    "site_meta": {
+      "desc": "一张穿搭照变成第一人称「影子平铺图」：效果、用法、完整提示词拆解。",
+      "why": "原 desc 结尾无标点，搜索摘要观感差；补句号即可"
+    }
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "hero": {
+    "kicker": "X 推荐位深度解读 · 四个仓库全文核对",
+    "title": "边上班边更 200+ 期视频的自动化工作流：Oil Studio 与三个 GitHub Skill 实操手册",
+    "subtitle": "@Soutine_sayno 一条推荐位挖出 @I_am_oil_oil 的整条视频产线：`oil-cover` 做封面、`video-publisher` 发五平台草稿、`oil-slide` 补 PPT，背后由 Oil Studio + Agent 跑录屏与精剪。三个 Skill 全部 MIT 开源——本站把每个仓库读完，拆成可以照抄的操作步骤。",
+    "cover": "img/cover.svg",
+    "cover_alt": "封面卡：选题→写稿→录剪→封面→发布五段流水线，oil-cover ⭐325 / video-publisher ⭐312 / oil-slide ⭐179，MIT 开源，默认停在发布按钮前",
+    "chips": [
+      "oil-cover ⭐325",
+      "video-publisher ⭐312",
+      "oil-slide ⭐179",
+      "全部 MIT · 2026-12-02 快照",
+      "默认停在「发布」之前"
+    ],
+    "actions": [
+      { "label": "在 X 看原推", "href": "https://x.com/Soutine_sayno/status/2127999099291013524", "external": true },
+      { "label": "GitHub 组织", "href": "https://github.com/oil-oil", "external": true },
+      { "label": "直接抄作业 ↓", "href": "#guide-pre" }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "richtext",
+      "id": "why",
+      "origin": "interpret",
+      "kicker": "发生了什么",
+      "title": "原推说了什么",
+      "paragraphs": [
+        "2026-12-02 中午，@Soutine_sayno 发推推荐：原作者 @I_am_oil_oil 把一整套自动化视频工作流拿了出来——一边上班一边持续做两百多期视频、涨粉十万，「视频赛道一直是流量最好的赛道，把效率提起来还可以冲」。推文给出四个资源入口：视频自动剪辑工具 Oil Studio（studio.oiloil.org）、封面制作 Skill（oil-cover）、多平台草稿自动发布 Skill（video-publisher）、PPT 制作 Skill（oil-slide）。",
+        "这是一条推荐型推文：正文短，干货全在链接里。完整的流程讲解出自原作者一小时前的 X 长文《不用手动剪片，年更 300 多期：我用 AI Agent + 4 个 Skill 搭的视频工作流》（本机已有解读存档：/p/video-4skills/）。本站做推荐位没做的事：把三个 GitHub 仓库连同 oil-studio-skill、oil-media-skills 全部拉下来读完，核对每一项能力、每一条命令、每一处收费点。"
+      ],
+      "bullets": [
+        "原推快照：947 浏览 · 15 赞 · 16 收藏 · 8 回复——收藏多于点赞，是典型的「先存后抄」工具贴信号",
+        "作者 oil-oil 的 GitHub 组织有 30+ 仓库，oil-ui ⭐4193、oil-motion ⭐3160 是流量大头；这次推荐的三个媒体工具都在 ⭐179–325 区间",
+        "推文配的 1 张图（1428×1032）为工作流示意截图，X 图片 CDN 本机不可达，见下方媒体导览"
+      ]
+    },
+    {
+      "type": "richtext",
+      "id": "raw-text",
+      "origin": "original",
+      "quote": true,
+      "kicker": "逐字留档",
+      "title": "原推正文（未做润色）",
+      "paragraphs": [
+        "一边上班一边持续做两百多期视频",
+        "涨粉十万！！🙀🙀",
+        "原作者@I_am_oil_oil拿出自己的一整套自动化工作流了！",
+        "视频赛道一直是流量最好的赛道！",
+        "把效率提起来还可以冲！",
+        "视频自动剪辑工具 Oil Studio：",
+        "https://studio.oiloil.org",
+        "封面制作 Skill（oil-cover）：",
+        "https://github.com/oil-oil/oil-cover",
+        "多平台草稿自动发布 Skill（video-publisher）",
+        "一个视频多平台发：",
+        "https://github.com/oil-oil/video-publisher-skill",
+        "PPT 制作 Skill（oil-slide）：",
+        "https://github.com/oil-oil/oil-slide"
+      ]
+    },
+    {
+      "type": "richtext",
+      "id": "media-guide",
+      "origin": "interpret",
+      "kicker": "图与视频",
+      "title": "原推媒体导览",
+      "paragraphs": [
+        "这条推文带了一张配图。`pbs.twimg.com` 在本机不可达，站内不镜像原图，只留直链；打不开就直接看原文：https://x.com/Soutine_sayno/status/2127999099291013524"
+      ],
+      "bullets": [
+        "配图：原推唯一一张图（HYgrxhJWMAA4x2o.jpg，1428×1032），从推文语境看是整套工作流的示意/资源清单图，对应正文列出的 Oil Studio + 三个 Skill；点开原推查看：https://x.com/Soutine_sayno/status/2127999099291013524",
+        "想看每个环节的界面截图（Oil Studio 时间线、封面三画幅、选题打分表），在原作者长文里各有一张：https://x.com/I_am_oil_oil/status/2127980466104070621"
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "quotes",
+      "origin": "original",
+      "kicker": "逐字引用",
+      "title": "原推金句",
+      "cards": [
+        {
+          "quote": "一边上班一边持续做两百多期视频 涨粉十万！！🙀🙀",
+          "title": "结果先行",
+          "desc": "推荐位的主钩子：产能与涨粉数字。数字出自原作者自述，长文口径为「年初开始，200 多期接近 300 期，基本日更」。"
+        },
+        {
+          "quote": "原作者@I_am_oil_oil拿出自己的一整套自动化工作流了！",
+          "title": "全量开源",
+          "desc": "「拿出」指的是把录剪、封面、分发、PPT 四个环节的 Skill 全部放进 GitHub 公开仓库。"
+        },
+        {
+          "quote": "视频赛道一直是流量最好的赛道！",
+          "title": "赛道判断",
+          "desc": "本站的解读：视频的内容形态（屏幕演示 + 口播）恰好是 Agent + Skill 最容易标准化的部分，所以「流量好」和「可自动化」在这条赛道上是同一件事。"
+        },
+        {
+          "quote": "把效率提起来还可以冲！",
+          "title": "行动号召",
+          "desc": "效率瓶颈不在创作本身，而在剪停顿、校字幕、传平台这些机械劳动——这正是这套工具链的靶心。"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "mechanism",
+      "origin": "interpret",
+      "kicker": "机制拆解",
+      "title": "为什么一个人能日更：把「机械劳动」外包给 Agent，把「拍板」留给人",
+      "body": "整条流水线的分工逻辑非常清晰：**人**负责选题、观点、案例打磨和最后发布拍板；**Agent + Skill** 负责剪停顿、校字幕、挑封面帧、填五个平台的表单。每个 Skill 都遵守同一条安全边界——自动化做完一切可逆的事，停在不可逆的那一步（发布按钮）之前。",
+      "flow": [
+        { "label": "选题", "text": "oil-content-plan：拍前打分清单 + 发布 7 天数据回写，用历史数据跟直觉博弈（作者自建，未单独开源，机制可抄）" },
+        { "label": "写稿", "text": "AI 初稿 → 自己语音口述成真稿 → 把差异喂回 AI；本地脚本拦超长句、书面腔和「不是…而是…」套话（未单独开源）" },
+        { "label": "录剪", "text": "Oil Studio 录窗口+摄像头+提词器，本机 Whisper 按文字剪；oil-studio-skill 让 Agent 读转录+点击轨，产出剪辑方案进 App 审阅" },
+        { "label": "封面", "text": "oil-cover 从成片真实选帧，一次性整图生成 3:4 / 4:3 / 16:9 三画幅，头像只在本地合成" },
+        { "label": "分发", "text": "video-publisher 并行上传五平台草稿，每平台独立验收，默认停在最终发布按钮之前" },
+        { "label": "补画面", "text": "oil-slide 按需生成几页可改字的 PPT，穿插进口播段落，填空静态桌面画面" }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "repos",
+      "origin": "interpret",
+      "kicker": "GitHub 实测",
+      "title": "四个资源逐个盘点（2026-12-02 克隆 main 分支核对）",
+      "cards": [
+        {
+          "title": "Oil Studio —— 链条的心脏（闭源 App + MIT Skill）",
+          "desc": "录屏、点击自动缩放、按文字稿剪口播、本机 Whisper 字幕、章节、AI 配音、4K60 导出；`oilstudio` CLI 输出纯 JSON 供 Agent 驱动。macOS 15+（Apple 芯片）/ Windows 11 Beta；免费体验，买断 ¥199 / $39（2 台设备）。",
+          "tags": ["studio.oiloil.org", "oil-studio-skill ⭐24", "App 付费闭源", "Skill MIT"]
+        },
+        {
+          "title": "oil-cover —— 真实视频帧做封面",
+          "desc": "本地 ffmpeg 多线程预筛高清候选帧 → 多模态模型语义选帧 → 一次性整图生成三画幅，不本地贴字拼图；内置 Claude/Codex/Cursor/Gemini/GitHub 等 Logo 自动匹配。双模式：脚本模式（ZenMux key）或 Agent 自主模式（零 key，吃宿主生图）。",
+          "tags": ["⭐325", "Python", "MIT", "触发需点名 oil-cover"]
+        },
+        {
+          "title": "video-publisher —— 五平台草稿 + 发布按钮守卫",
+          "desc": "小红书/抖音/B站/视频号/YouTube 并行检查登录、并行上传、上传中预填、问题平台隔离；任务空间/草稿身份/回执持久化，中断后沿 `--job-id` 恢复。明确标注验收历史：四平台+YouTube 元数据已实测，当前版本五平台同跑尚未完成完整线上回归。",
+          "tags": ["⭐312", "JavaScript", "MIT", "依赖 Ego Lite", "默认停发布前"]
+        },
+        {
+          "title": "oil-slide —— 先画设计稿，再还原成能改字",
+          "desc": "画风选「有名字的流派」而非「扁平插画」；每页画一个正在发生的场景，整套从封面母图派生；确认后量坐标还原成网页幻灯片，标题正文变真文字，导出原生 .pptx。官方生图 4 积分/张（新号送 100），也可用 Agent 自带生图零积分。",
+          "tags": ["⭐179", "Python", "MIT", "v0.10.0", "网页版零安装"]
+        },
+        {
+          "title": "oil-media-skills —— 全流程合集入口（⭐15）",
+          "desc": "收录 8 个环节 Skill：oil-tone 文案、oil-ppt 演示、oil-visual 插图、screen-studio-editor、video-editor 粗剪、oil-subtitle 字幕、oil-cover、video-publisher。不用 Oil Studio 的话，现成 MP4/MOV 也能走 video-editor + oil-subtitle 这条路。auto-publish 自动串联工作流「仍在整理，暂未收录」。",
+          "tags": ["合集索引", "单环节可独立用"]
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "guide-pre",
+      "origin": "interpret",
+      "kicker": "实操指南 · 第 0 步",
+      "title": "环境前置清单（缺一环就跑不通对应环节）",
+      "steps": [
+        { "title": "装一个能读 SKILL.md 的 Agent 宿主", "desc": "Claude Code 或 Codex（推荐）；oil-slide 还兼容 Cursor / Antigravity / OpenCode / DeepSeek Harness。" },
+        { "title": "录剪环节：装 Oil Studio", "desc": "macOS 15+ Apple 芯片，或 Windows 11 x64 Beta；`brew install --cask oil-oil/tap/oil-studio`。不用 Studio 也行，改走合集里的 `video-editor` + `oil-subtitle` 处理现成视频。" },
+        { "title": "封面环节：备好二选一", "desc": "脚本模式要 Python 3.9+、ffmpeg、Pillow 和 ZenMux key；或宿主自带视觉+生图（如 Codex）走零 key 的自主模式。" },
+        { "title": "发布环节：装 Ego Lite 并登录账号", "desc": "https://lite.ego.app/ —— video-publisher 是浏览器自动化，账号先登进 Ego Lite；另需 Node.js 18+。" },
+        { "title": "PPT 环节：还原与导出的依赖", "desc": "`pip install python-pptx pillow playwright && playwright install chromium`；官方生图渠道另需 Node.js 22+。" }
+      ],
+      "tip_label": "顺序建议",
+      "tip": "四个 Skill 相互独立、可单点试用。第一次跑建议从 oil-slide（不碰你的账号）开始，其次 oil-cover（产文件不出门），最后才让 video-publisher 碰平台草稿箱。"
+    },
+    {
+      "type": "steps",
+      "id": "guide-studio",
+      "origin": "interpret",
+      "kicker": "实操指南 · ① 录剪",
+      "title": "Oil Studio × oil-studio-skill：录完交给 Agent 剪",
+      "steps": [
+        { "title": "装 App 并录制", "desc": "窗口/全屏/区域 + 摄像头 + 系统音同录，内置提词器不会被录进画面。录完点「复制工程信息」即可开始。" },
+        { "title": "装 Skill（推荐 App 内一键）", "desc": "Settings › AI Agent › Install，自动装 `oilstudio` CLI 并随 App 同步更新；Mac App Store 版用官方 install.sh，或 `npx skills add oil-oil/oil-studio-skill`。" },
+        { "title": "验证就绪", "desc": "跑 `oilstudio status`，输出里出现 `app.version` 就能用；Agent 每次任务前会自检 Skill/App 版本兼容。" },
+        { "title": "对 Agent 下指令", "desc": "「用 oil-studio 剪掉这个录屏里的重说和停顿」——Agent 读转录与点击轨，写剪辑方案 `plan submit`，App 审阅栏逐条应用，⌘Z 一步撤销。" },
+        { "title": "进阶玩法", "desc": "37 分钟素材 41 分钟剪成 24 分钟（186 处停顿收紧 + 42 处口误清理）是作者案例；开「AI 修改直接生效」后可全自动导出 4K60；甚至让 Agent 自己操作网页录制演示。" }
+      ],
+      "tip_label": "注意",
+      "tip": "剪辑/缩放方案默认先审阅再应用；API key 只在 App 内设置，Skill 拿不到也不存。"
+    },
+    {
+      "type": "code",
+      "id": "code-studio",
+      "file": "guide-02-oil-studio.md",
+      "lang": "bash",
+      "title": "① 命令集：装好 Oil Studio，接上 Agent"
+    },
+    {
+      "type": "steps",
+      "id": "guide-cover",
+      "origin": "interpret",
+      "kicker": "实操指南 · ② 封面",
+      "title": "oil-cover：一条命令出三个画幅",
+      "steps": [
+        { "title": "装完先定模式（只问一次）", "desc": "脚本模式=高保真可复现但要 ZenMux key；自主模式=零 key 但吃宿主生图能力。写进 `~/.oil-cover/config.json` 的 `mode` 即可。" },
+        { "title": "让 Agent 先提炼封面标题", "desc": "这是执行者的职责，不是脚本的：2 行 × 3–5 字（4+4 最佳），优先借视频原话强词；长品牌名拆成上方小标，别塞进主标题行。" },
+        { "title": "跑生成", "desc": "`--video` 传成片、`--title` 传提炼好的标题、有字幕把 `--subtitle` 一起传；默认 3:4 + 4:3 + 16:9 三画幅并行。" },
+        { "title": "验收与返工", "desc": "最终图直接落在视频旁（`<名>_3x4.png` 等）；对哪版不满意就只重跑哪个画幅（`--aspect 4x3`），中间件全在 `<名>.oil-cover/` 目录可追溯。" }
+      ],
+      "tip_label": "省钱技巧",
+      "tip": "先 `--skip-generate` 看 Gemini 选了哪帧、prompt 怎么写，确认无误再放开生图；`--dry-run` 完全不碰 API。"
+    },
+    {
+      "type": "code",
+      "id": "code-cover",
+      "file": "guide-03-oil-cover.md",
+      "lang": "bash",
+      "title": "② 命令集：oil-cover 两种模式与全部关键参数"
+    },
+    {
+      "type": "code",
+      "id": "code-cover-agent",
+      "file": "guide-07-cover-agent.md",
+      "lang": "bash",
+      "title": "② 深化：零 key 自主模式 9 步 SOP（references 摘编）"
+    },
+    {
+      "type": "steps",
+      "id": "guide-publisher",
+      "origin": "interpret",
+      "kicker": "实操指南 · ③ 分发",
+      "title": "video-publisher：一条视频备到五个平台草稿箱",
+      "steps": [
+        { "title": "前置：Ego Lite 里登录创作者账号", "desc": "这是真实网页自动化，靠你已登录的会话干活；只登你实际拥有的平台，onboarding 会按此裁剪默认平台。" },
+        { "title": "把子目录拷进宿主 Skill 目录", "desc": "注意 Skill 本体在仓库的 `video-publisher/` 子目录里：`cp -R video-publisher-skill/video-publisher/. ~/.codex/skills/video-publisher/`，别拷错层。" },
+        { "title": "对话触发 + onboarding", "desc": "「使用 $video-publisher，把 /path/to/video.mp4 准备到小红书、抖音、Bilibili 和微信视频号，全部停在发布前。」配置落 `~/.config/video-publisher/config.json`。" },
+        { "title": "人工验收草稿", "desc": "ready:true 后逐个平台扫一眼：标题、话题实体、封面、原创声明；默认不关浏览器空间，方便你在发布按钮前检查。" },
+        { "title": "出问题按摘要处置", "desc": "换封面用 `--operation replace-cover` 沿原 `--job-id`；被风控/中断后沿原 Job 恢复；绝不把「执行过动作」当成成功。" }
+      ],
+      "tip_label": "安全语义",
+      "tip": "「准备草稿」「上传」「长期账号配置」都不构成发布授权；只有本次明确说「发布」，Agent 才解除当前页面守卫去点按钮，且一次授权只管这次内容。"
+    },
+    {
+      "type": "code",
+      "id": "code-publisher",
+      "file": "guide-04-video-publisher.md",
+      "lang": "bash",
+      "title": "③ 命令集：video-publisher 生产入口与恢复参数"
+    },
+    {
+      "type": "code",
+      "id": "code-package",
+      "file": "guide-06-package.md",
+      "lang": "bash",
+      "title": "③ 深化：内容包 package.json 与 onboarding 命令（references 摘编）"
+    },
+    {
+      "type": "steps",
+      "id": "guide-slide",
+      "origin": "interpret",
+      "kicker": "实操指南 · ④ 补画面",
+      "title": "oil-slide：把逐字稿丢给它，几页 PPT 穿插进视频",
+      "steps": [
+        { "title": "一句话开工", "desc": "告诉 Agent 主题、场合、页数（作者的用法：直接把本期视频逐字稿丢过去），它会先问两三个问题，给大纲 + 三个截然不同的画风方向让你挑。" },
+        { "title": "定生图渠道", "desc": "官方渠道画风/角色更稳（4 积分/张，新号送 100）；用 Agent 自带生图零积分但整套更容易走样。" },
+        { "title": "还原与导出", "desc": "确认后按设计稿量坐标还原成网页幻灯片，文字全是真文字；要 Keynote 继续编辑就导出原生 .pptx。" },
+        { "title": "进视频", "desc": "浏览器打开成品页，配合 Oil Studio 录屏穿插进口播段落——这就是原作者「实操填不满画面」的解法。" }
+      ],
+      "tip_label": "最快试法",
+      "tip": "先别装任何东西：打开 slide.oiloil.org 用送的 100 积分做一套 6 页，觉得值再装 Skill 接本地工作区。"
+    },
+    {
+      "type": "code",
+      "id": "code-slide",
+      "file": "guide-05-oil-slide.md",
+      "lang": "bash",
+      "title": "④ 命令集：oil-slide 安装、积分与网页/MCP 连接"
+    },
+    {
+      "type": "callout",
+      "id": "guide-pipeline",
+      "origin": "interpret",
+      "kicker": "实操指南 · ⑤ 串成产线",
+      "title": "把四个 Skill 串成一条自动流水线",
+      "body": "仓库之间已经留好了衔接接口，不用自己发明胶水：封面端写状态、发布端流式等待，一条视频从导出到五平台草稿可以在同一个 Agent 会话里排队跑完。",
+      "flow": [
+        { "label": "衔接点 1", "text": "oil-cover 传 `--cover-state-file x.json`：每完成一个画幅就原子写入进度" },
+        { "label": "衔接点 2", "text": "video-publisher 传 `--await-cover x.json`：各平台只等自己要的画幅（3x4/4x3/16x9）就绪，单趟完成上传与校验，不必等全套出齐" },
+        { "label": "衔接点 3", "text": "Oil Studio 开「AI 修改直接生效」后 CLI 可自动导出成片，Agent 剪完直接进封面环节" },
+        { "label": "衔接点 4", "text": "B 站 16:9 伴随版、旧草稿隔离、封面回执核对都已内置；剩余的手工动作只剩「扫一眼 → 点发布」" }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "iron-rules",
+      "origin": "interpret",
+      "kicker": "SKILL.md 交叉核对",
+      "title": "四个仓库写死的「铁律」——用之前先记住",
+      "cards": [
+        {
+          "title": "oil-cover · 生图纪律",
+          "desc": "生图必须一次性生成完整无人物底图（真实屏幕证据+标题+标识+点缀），本地后处理**只允许**合成配置的头像——不许贴字、贴 Logo、拼贴改版；严禁把上一次任务的产品名、品牌色、点缀带进当前封面；每画幅生图前先落盘 `.prompt.md`，返工只重做失败画幅。",
+          "tags": ["一次成图", "跨任务污染零容忍", "sidecar 先行"]
+        },
+        {
+          "title": "video-publisher · 授权语义",
+          "desc": "`READY` = 页面证据完整可复核，**不等于已发布**；「准备草稿 / 上传 / 长期账号配置」都不构成发布授权；路径必须逐次核对，禁止把相似文件传错；用户一接管浏览器（USER_CONTROL）全部自动化立即停；原创声明只在已有真实长期策略或本次明确确认时才允许勾。",
+          "tags": ["停在发布前", "不猜成功", "接管即停"]
+        },
+        {
+          "title": "oil-slide · 三道门禁",
+          "desc": "「品牌先行」是硬门禁：涉及真实品牌/产品/人物，出封面候选前必须完成官网实屏截图 + 官方 Logo 采集 + `brand_ref.py` 品牌参考卡，不许凭空编风格；每页要过「代码测试」——五分钟能用代码排出来的页面不合格；官方生图退出码 4（余额不足）立即停手不盲打，>15 页分批（每批 6–8 页）推进。",
+          "tags": ["品牌先行", "代码测试", "余额停手"]
+        },
+        {
+          "title": "oil-studio-skill · 可逆纪律",
+          "desc": "Agent 永不直接读写工程文件，只经 `oilstudio` CLI；一切剪辑/缩放以「方案」提交，App 校验后由人确认应用（可按工程开自动应用），每步 ⌘Z 可撤；API key 只在 App 内设置，Skill 拿不到、不存、不显示；任务前自检 Skill/App 版本兼容。",
+          "tags": ["proposal 制", "版本自检", "密钥隔离"]
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "boundary",
+      "origin": "interpret",
+      "kicker": "适用边界",
+      "title": "适合谁、不适合谁",
+      "cards": [
+        { "title": "最对口", "desc": "知识区/实操演示/产品介绍类创作者：屏幕录制是主要画面形态，口播有停顿口误要清理，一条片子要发多平台。", "tags": ["日更党", "独立开发者", "产品布道"] },
+        { "title": "不对口", "desc": "真人出镜剧情/vlog/混剪：选帧逻辑、缩放逻辑都围着屏幕证据转；纯手机端创作者也不适合——链条以桌面端为前提。", "tags": ["娱乐向", "手机拍摄", "非演示型"] },
+        { "title": "平台与许可", "desc": "发布覆盖 5 平台但不含公众号长文；Skill 全 MIT，但 App 闭源、内置 Logo 是第三方商标「仅作封面参考资产，不在 MIT 范围内」。", "tags": ["5 平台", "商标除外条款"] },
+        { "title": "半开源的真相", "desc": "作者长文说 4 个固定 Skill，但 oil-content-plan（选题）与 oil-video-script（写稿）没有单独开源仓库——给出的是机制（打分表+数据表+每 10 期复盘），这两环要自己照抄搭。", "tags": ["机制可抄", "代码未公开"] }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "risk",
+      "origin": "interpret",
+      "kicker": "风险与利益相关",
+      "title": "照着抄之前，先把这几件事想清楚",
+      "cards": [
+        { "title": "平台风控是第一变量", "desc": "video-publisher 是真实网页自动化：依赖登录态、可能被平台改版/风控打断。README 自己写明「当前版本五平台同跑尚未完成完整线上回归」——上线前按其验收历史文档评估，首次逐个平台核对。", "tags": ["网页自动化", "自我披露"] },
+        { "title": "费用结构别当成全免费", "desc": "Oil Studio 买断 ¥199；oil-cover 脚本模式按 ZenMux 调用计费；oil-slide 官方生图 4 积分/张（100 送积分≈25 张）；零成本替代=全部走 Agent 自带能力，但质量换稳定。", "tags": ["买断+按量", "积分制"] },
+        { "title": "数据与隐私边界", "desc": "oil-cover 只上传候选帧/字幕不传整片；头像仅本地合成；Whisper 转写在本机；但选云端转写服务会把音频传到所选区域。Key 不进聊天、不进仓库、不进日志。", "tags": ["最小上传", "密钥纪律"] },
+        { "title": "商业闭环观察", "desc": "三个开源 Skill 的 README 底部统一挂 Oil Studio 导流卡片（utm 埋点齐全）——开源是漏斗，App 是商品。这不影响代码可用性，但算「工具链」账时要把「免费 Skill」和「付费心脏」分开看。", "tags": ["开源漏斗", "本站分析"] }
+      ]
+    },
+    {
+      "type": "richtext",
+      "id": "trust",
+      "origin": "interpret",
+      "kicker": "数据可信度",
+      "title": "这条推里的数字，哪些能信、怎么核",
+      "paragraphs": [
+        "**产能与涨粉**：「两百多期 / 涨粉十万」是作者自述，可用其 X 与视频平台的公开更新记录粗略交叉核对；「从录制到分发极限 1 小时内」同样出自自述，属于上限口径而非平均值。",
+        "**「37 分钟视频 AI 剪 41 分钟」**：作者引用的真实案例，但耗时随素材复杂度与硬件浮动，别当成 SLA。",
+        "**热度画像**：这条推荐位本身只有 947 浏览，但收藏（16）> 点赞（15）——用户行为是「存下来照着做」而不是「围观点个赞」；原作者长文快照 2236 浏览、57 收藏，同样收藏>点赞。工具类内容的典型信号：数据不会爆，转化率却可能不差。",
+        "**仓库可信度**：三个仓库都带自动化测试（unittest / node --test）、验收历史（acceptance-history.md）与明确的「不可违反」条款，工程诚实度高于多数「README 即产品」的 Skill 仓库；星数快照 2026-12-02：oil-cover ⭐325、video-publisher ⭐312、oil-slide ⭐179。"
+      ]
+    },
+    {
+      "type": "checklist",
+      "id": "todo",
+      "origin": "interpret",
+      "kicker": "今日清单",
+      "title": "今天就能做的 7 件事",
+      "items": [
+        "装好 Oil Studio 与 CLI：`brew install --cask oil-oil/tap/oil-studio` → App 内 Settings › AI Agent › Install → `oilstudio status` 看到 `app.version`",
+        "装三个 Skill：`npx skills add oil-oil/oil-cover oil-oil/oil-slide oil-oil/oil-studio-skill`；video-publisher 按 clone + 拷贝 `video-publisher/` 子目录的方式安装",
+        "挑一条最近录的口播视频，用 oil-cover 的 agent-native 模式（零 key）跑三画幅封面，验收「标题 2 行 × 3–5 字」与选帧质量",
+        "在 Ego Lite 登录你有账号的平台，用 video-publisher 把同一条视频备成 2 个平台的草稿，亲自确认它真的停在发布按钮之前",
+        "用本期视频的逐字稿给 oil-slide（或网页版送的 100 积分）出一套 3–6 页 PPT，下次录口播时穿插进去",
+        "抄选题闭环：建一张「拍前打分 + 拍后 7 天数据」的 markdown 表，每满 10 期复盘一次「规则 vs 直觉」谁更准，并故意留 1–2 个中等分新选题",
+        "算成本账：Studio 买断、ZenMux 按量、Slide 积分、Ego Lite 依赖各列一行，决定哪环付费升级、哪环用 Agent 自带能力顶替"
+      ]
+    },
+    {
+      "type": "source",
+      "id": "source"
+    },
+    {
+      "type": "feedback",
+      "id": "more",
+      "title": "有想法？"
+    }
+  ]
+}

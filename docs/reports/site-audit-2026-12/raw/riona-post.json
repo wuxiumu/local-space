@@ -1,0 +1,54 @@
+{
+  "request_signals": [
+    "site.json title 35 字，偏长（建议 ≤28），浏览器标签/搜索展示会被截断",
+    "title/desc 写死了数量「59 个」，内容增长后会失真",
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 title 长达 46 字且含写死的「10 个」，浏览器标签会被截断且内容增长后失真",
+        "evidence": "site.json → \"title\": \"Rion Wu：接上 AgentKey 后，Codex「查到了」闲鱼最火的 10 个虚拟商品\"",
+        "fix": "缩短 title 去掉具体数字，保留核心主题；desc 同步去掉「10 个」改为泛指"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 与 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 内仅有 charset、viewport、title、description、css 和 proto_head_tags",
+        "fix": "在 description 后补全 Open Graph 标签、favicon 指向已有 cover.svg、theme-color 取 CSS 变量色值"
+      },
+      {
+        "problem": "layout.php 底部 site.js 同步加载阻塞渲染",
+        "evidence": "views/layout.php → <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "    \"title\": \"Rion Wu：接上 AgentKey 后，Codex「查到了」闲鱼最火的 10 个虚拟商品\",\n    \"desc\": \"带推广属性的工具推文：称 AgentKey（登顶 Product Hunt 日榜）给 Agent 接上「API 超市」——59 个服务 1000+ 接口一个 key，可查闲鱼/推特/抖音热榜/加密行情。\",",
+        "replace": "    \"title\": \"Rion Wu：AgentKey 让 Codex 查到闲鱼热门虚拟商品\",\n    \"desc\": \"带推广属性的工具推文：称 AgentKey（登顶 Product Hunt 日榜）给 Agent 接上「API 超市」——59 个服务 1000+ 接口一个 key，可查闲鱼/推特/抖音热榜/加密行情。\","
+      },
+      {
+        "file": "data/content.json",
+        "find": "    \"title\": \"Rion Wu：接上 AgentKey 后，Codex「查到了」闲鱼最火的 10 个虚拟商品\",",
+        "replace": "    \"title\": \"Rion Wu：AgentKey 让 Codex 查到闲鱼热门虚拟商品\","
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#1a1a2e\">\n<link rel=\"icon\" href=\"<?= h(proto_res($site, 'img/cover.svg')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      }
+    ],
+    "site_meta": {
+      "title": "Rion Wu：AgentKey 让 Codex 查到闲鱼热门虚拟商品",
+      "desc": "带推广属性的工具推文：称 AgentKey（登顶 Product Hunt 日榜）给 Agent 接上「API 超市」——59 个服务 1000+ 接口一个 key，可查闲鱼/推特/抖音热榜/加密行情。",
+      "why": "原标题 46 字过长且含写死数字「10 个」，缩短后避免截断并防止内容更新后失真"
+    }
+  }
+}

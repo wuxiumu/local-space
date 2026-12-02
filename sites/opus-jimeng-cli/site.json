@@ -1,0 +1,28 @@
+{
+    "id": "opus-jimeng-cli",
+    "title": "Opus 5.5 + 即梦 CLI：全自动视频编排",
+    "desc": "歸藏的短测：Opus 5.5 负责整片所有编排、视频特效、提示词与剪辑决策，即梦 CLI 只负责对应分镜的图片视频生成，成片质感明显。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_tweet",
+        "url": "https://x.com/op7418/status/2109515395749310821",
+        "author": "@op7418",
+        "published": "2026-10-12 13:23 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

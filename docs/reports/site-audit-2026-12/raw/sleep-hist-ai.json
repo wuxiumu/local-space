@@ -1,0 +1,50 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 desc 结尾无标点，作为搜索摘要观感不完整",
+        "evidence": "site.json \"desc\" 字段末尾：\"……配图合成\"（无句号）",
+        "fix": "在 desc 末尾补上中文句号。"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、theme-color 及 favicon，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 中仅有 title 和 description meta，无任何 Open Graph 或 theme-color 标签",
+        "fix": "在 proto_head_tags 前插入 og:title、og:description、og:type、theme-color 及 favicon link。"
+      },
+      {
+        "problem": "site.js 同步加载阻塞渲染，且首行注释误写为「穿搭衣影解读站」与本站内容不符",
+        "evidence": "views/layout.php 底部 <script src=\"...\"></script> 无 defer；assets/js/site.js 第2行注释 \"// 穿搭衣影解读站交互……\"",
+        "fix": "给 script 加 defer 属性；修正 site.js 首行注释。"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"desc\": \"木马人 @cnyzgkc X 长文解读：年入 70 万美元的 AI 历史哄睡视频怎么做——选故事、写稿、Seed Audio 1.5 生成声音（附六要素提示词模板）、配图合成\"",
+        "replace": "\"desc\": \"木马人 @cnyzgkc X 长文解读：年入 70 万美元的 AI 历史哄睡视频怎么做——选故事、写稿、Seed Audio 1.5 生成声音（附六要素提示词模板）、配图合成。\""
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<?= proto_head_tags($view) ?>",
+        "replace": "<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#0f172a\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/css/theme.css') ?>\" type=\"text/css\">\n<?= proto_head_tags($view) ?>"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      },
+      {
+        "file": "assets/js/site.js",
+        "find": "// 穿搭衣影解读站交互：复制提示词 / 对比滑块 / 图片放大 / 验收清单 / 点赞与留言 / 导航高亮",
+        "replace": "// AI 哄睡视频解读站交互：复制提示词 / 导航高亮"
+      }
+    ],
+    "site_meta": {
+      "desc": "木马人 @cnyzgkc X 长文解读：年入 70 万美元的 AI 历史哄睡视频怎么做——选故事、写稿、Seed Audio 1.5 生成声音（附六要素提示词模板）、配图合成。",
+      "why": "原 desc 结尾缺句号，搜索摘要截断观感不佳；补全后更符合中文排版规范。"
+    }
+  }
+}

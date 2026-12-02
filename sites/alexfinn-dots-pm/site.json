@@ -1,0 +1,28 @@
+{
+    "id": "alexfinn-dots-pm",
+    "title": "ChatGPT Dots 别当助理，当「项目经理」",
+    "desc": "Alex Finn 的用法：让 Dot 去开管其他 ChatGPT 线程，每个线程一个目标，逐步测试、进度写进 Space；作者开源了对应的 project-manager-skill。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_note_tweet",
+        "url": "https://x.com/AlexFinn/status/2105702256075276523",
+        "author": "@AlexFinn",
+        "published": "2026-10-02 00:51 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "id": "seedance-storyboard",
+    "title": "Seedance 2.5：按秒写分镜的 AI 制片流程",
+    "desc": "gus 实测 CapCut Video Studio：最长 30 秒原生生成、基于时间码的提示词、跨镜头一致性、Custom Skills 锁定品牌风格——idea→分镜→成片在一个无限画布里完成。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_article",
+        "url": "https://x.com/igus_ai/status/2091547387340767610",
+        "author": "@igus_ai",
+        "published": "2026-08-23 23:25 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

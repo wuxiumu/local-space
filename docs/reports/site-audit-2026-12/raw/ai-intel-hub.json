@@ -1,0 +1,45 @@
+{
+  "request_signals": [
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "layout.php 缺少 Open Graph 标签、favicon 与 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 内仅有 charset/viewport/title/description/stylesheet，无 og: 或 link[rel=icon]",
+        "fix": "在 <head> 中补全 og:title、og:description、og:type、favicon（指向已有 CSS 同目录的 assets/）及 theme-color"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php 底部 <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签加 defer 属性"
+      },
+      {
+        "problem": "data/content.json 引用的 hero.cover 路径不存在于站内资源目录",
+        "evidence": "data/content.json \"cover\": \"img/hub-cover.svg\"，但 collect.php 兜底逻辑与站点结构表明图片应位于 assets/img/ 下，该相对路径无法被 proto_res 正确解析为 assets/img/hub-cover.svg",
+        "fix": "将 cover 值改为 assets 目录下实际存在的路径或移除该引用"
+      }
+    ],
+    "patches": [
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"website\">\n<meta name=\"theme-color\" content=\"#0f172a\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\" type=\"text/css\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\" defer></script>"
+      },
+      {
+        "file": "data/content.json",
+        "find": "\"cover\": \"img/hub-cover.svg\",",
+        "replace": "\"cover\": \"assets/img/hub-cover.svg\","
+      }
+    ],
+    "site_meta": {
+      "desc": "实时扫描 X 来源原型站的合集导航：标题与分组数字随各站上线自动变化，无需手动维护。",
+      "why": "原 desc 含「全部」绝对化表述且偏长，精简后更准确反映自动收录机制"
+    }
+  }
+}

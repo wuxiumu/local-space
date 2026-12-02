@@ -1,0 +1,24 @@
+{
+  "kind": "x-long-article",
+  "url": "https://x.com/Sukiea1008/status/2087515153357226030",
+  "title": "读书不再是读完就完了｜我把《纳瓦尔宝典》变成了可调用的学习系统",
+  "author": {
+    "name": "Su",
+    "handle": "Sukiea1008",
+    "url": "https://x.com/Sukiea1008"
+  },
+  "published_at": "2026-08-12 12:22:51 UTC",
+  "stats": {
+    "views": 47351,
+    "likes": 401,
+    "bookmarks": 678,
+    "retweets": 86,
+    "replies": 38,
+    "quotes": 2
+  },
+  "stats_note": "2026-12-02 经 fxtwitter 接口快照",
+  "fetched": "2026-12-02",
+  "fetched_via": "fxtwitter 通道（scripts/fetch_link.sh）；原推媒体 3 图 + 1 GIF 视频经代理下载，已本地化到 data/media/",
+  "repo": "https://github.com/doublesq97-ui/su-learning-map",
+  "license_note": "本站为转载＋解读：右侧「原推留档层」逐字保留原文（含封面、演示视频与两张截图，均按原文位置嵌入），左侧为本站解读并逐块标注。原书《纳瓦尔宝典》版权归原作者 Eric Jorgenson 所有，本站不收录原书内容；文中 GitHub 仓库以 MIT 协议开源的是生产线代码，不等于任何书目材料的授权。"
+}

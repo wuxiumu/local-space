@@ -1,0 +1,28 @@
+{
+    "id": "flatwhite-post",
+    "title": "39元把小孩涂鸦做成动画，月入5000",
+    "desc": "澳白讲的身边案例：家长发孩子画作照片 → 即梦图生视频让画里小猫跑起来 → 剪映配孩子录音 → 闲鱼 39 元一条，生日毕业季集中爆单，月 130 来单。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_tweet",
+        "url": "https://x.com/FlatWhite111/status/2111943949535293568",
+        "author": "@FlatWhite111",
+        "published": "2026-10-19 06:14 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

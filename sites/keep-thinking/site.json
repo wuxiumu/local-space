@@ -1,0 +1,56 @@
+{
+    "id": "keep-thinking",
+    "title": "保持独立思考",
+    "desc": "Agent 时代的批判性思维自救指南 —— Addy Osmani 长文中文精读站：认知投降光谱、回车前 6 问、验证闭环、编排税、意图债、监督悖论与核心铁律。",
+    "type": "explainer",
+    "version": "0.2.2",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "光谱",
+            "to": "#spectrum"
+        },
+        {
+            "label": "6 问",
+            "to": "#qa6"
+        },
+        {
+            "label": "验证",
+            "to": "#verify"
+        },
+        {
+            "label": "编排税",
+            "to": "#tax"
+        },
+        {
+            "label": "意图债",
+            "to": "#intent"
+        },
+        {
+            "label": "悖论",
+            "to": "#paradox"
+        },
+        {
+            "label": "铁律",
+            "to": "#rules"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-article",
+        "url": "https://x.com/ChrisHKAI/status/2127233446582091963",
+        "author": "Addy Osmani（原文）· Chris @ChrisHKAI（中文翻译）",
+        "published": "2026-11-30",
+        "fetched": "2026-12-02"
+    }
+}

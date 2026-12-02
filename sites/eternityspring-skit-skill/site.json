@@ -1,0 +1,28 @@
+{
+    "id": "eternityspring-skit-skill",
+    "title": "短剧开源 Skill：两月 5000 星，获四位数赞助",
+    "desc": "烁皓的 shuohao-skills（拆角色、排大纲、场景道具设定、写剧本、切分镜）两个月 5k star，收到一笔四位数赞助。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_tweet",
+        "url": "https://x.com/eternityspring/status/2114569043743318492",
+        "author": "@eternityspring",
+        "published": "2026-10-26 12:05 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

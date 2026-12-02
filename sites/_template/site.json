@@ -1,0 +1,28 @@
+{
+    "id": "__ID__",
+    "title": "__TITLE__",
+    "desc": "一句话说明这个原型要验证什么想法。",
+    "type": "explainer",
+    "version": "0.1.1",
+    "status": "draft",
+    "created": "__DATE__",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "",
+        "url": "",
+        "author": "",
+        "published": "",
+        "fetched": ""
+    }
+}

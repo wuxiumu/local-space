@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="闲鱼 AI 服务首单：39 / 99 / 299 三档交付价格阶梯">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2114"/>
+      <stop offset="1" stop-color="#161009"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#5c4a2c"/>
+      <stop offset="1" stop-color="#8a6f3f"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#8f5c1f"/>
+      <stop offset="1" stop-color="#c98a2e"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#c07f26"/>
+      <stop offset="1" stop-color="#f4b64f"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+  </style>
+  <rect width="720" height="405" fill="url(#bg)"/>
+
+  <!-- kicker -->
+  <text x="48" y="58" font-size="17" letter-spacing="3" fill="#c9a86a">闲鱼 AI 服务 · 从 0 到首单</text>
+
+  <!-- title -->
+  <text x="48" y="112" font-size="44" font-weight="800" fill="#f5ead6">39 / 99 / 299 三档交付</text>
+
+  <!-- top-right pill -->
+  <rect x="452" y="34" width="220" height="38" rx="19" fill="#f4b64f"/>
+  <text x="562" y="59" font-size="17" font-weight="700" text-anchor="middle" fill="#241a0c">24 小时 · 3 张 · 首单</text>
+
+  <!-- baseline -->
+  <rect x="48" y="336" width="624" height="2" fill="#4a3c26"/>
+
+  <!-- ascending guide -->
+  <polyline points="147,286 360,231 573,166" fill="none" stroke="#6f5a38" stroke-width="2" stroke-dasharray="4 6"/>
+
+  <!-- bars -->
+  <rect x="72" y="276" width="150" height="60" rx="6" fill="url(#bar1)"/>
+  <rect x="285" y="221" width="150" height="115" rx="6" fill="url(#bar2)"/>
+  <rect x="498" y="156" width="150" height="180" rx="6" fill="url(#bar3)"/>
+
+  <!-- price labels -->
+  <text x="147" y="262" font-size="26" font-weight="800" text-anchor="middle" fill="#d9b878">¥39</text>
+  <text x="360" y="207" font-size="26" font-weight="800" text-anchor="middle" fill="#edc061">¥99</text>
+  <text x="573" y="142" font-size="26" font-weight="800" text-anchor="middle" fill="#f6e7c8">¥299</text>
+
+  <!-- captions -->
+  <text x="147" y="364" font-size="14" text-anchor="middle" fill="#9b8d76">体验单 · 换完整案例</text>
+  <text x="360" y="364" font-size="14" text-anchor="middle" fill="#9b8d76">标准 3 张 · 立价格锚点</text>
+  <text x="573" y="364" font-size="14" text-anchor="middle" fill="#9b8d76">月度 12 张 · 稳定复购</text>
+
+  <!-- footnote -->
+  <text x="48" y="390" font-size="12" fill="#6e6353">价格非行业标准，是让客户快速理解差别的起点 · 解读见站内「本站解读」</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="一年涨粉6.3万、变现40万+ 的 X 起号复盘封面卡">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1322"/>
+      <stop offset="0.55" stop-color="#101a2e"/>
+      <stop offset="1" stop-color="#0b1526"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 底 -->
+  <rect width="720" height="405" fill="url(#bg)"/>
+
+  <!-- 几何装饰：右上大圆环、左侧竖条、点阵 -->
+  <circle cx="668" cy="46" r="120" fill="none" stroke="#2b3b58" stroke-width="1.5" opacity="0.7"/>
+  <circle cx="668" cy="46" r="82" fill="none" stroke="#33507a" stroke-width="1" opacity="0.55"/>
+  <circle cx="610" cy="330" r="150" fill="none" stroke="#22304a" stroke-width="1" opacity="0.6"/>
+  <g fill="#5eead4" opacity="0.35">
+    <circle cx="48" cy="330" r="2.5"/><circle cx="66" cy="330" r="2.5"/><circle cx="84" cy="330" r="2.5"/><circle cx="102" cy="330" r="2.5"/>
+    <circle cx="48" cy="348" r="2.5"/><circle cx="66" cy="348" r="2.5"/><circle cx="84" cy="348" r="2.5"/><circle cx="102" cy="348" r="2.5"/>
+    <circle cx="48" cy="366" r="2.5"/><circle cx="66" cy="366" r="2.5"/><circle cx="84" cy="366" r="2.5"/><circle cx="102" cy="366" r="2.5"/>
+  </g>
+  <rect x="48" y="58" width="6" height="52" rx="3" fill="url(#accent)"/>
+
+  <!-- 眉标 -->
+  <text x="70" y="78" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="15" letter-spacing="4" fill="#7f8fa8">X 起号到变现 · 完整复盘</text>
+  <text x="70" y="101" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="13" letter-spacing="1" fill="#55657f">作者：鱼总 @AI_Jasonyu</text>
+
+  <!-- 主标题 -->
+  <text x="48" y="168" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="44" font-weight="700" fill="#eaf1fb">一年 · 6.3万粉 · 变现40万+</text>
+  <text x="48" y="204" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="17" fill="#9fb0c8">UI 出身产品经理：从冷启动到把 X 做成流量入口</text>
+
+  <!-- 三个关键数字卡 -->
+  <g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+    <rect x="48" y="236" width="196" height="86" rx="14" fill="#16233c" stroke="#2b3b58" stroke-width="1"/>
+    <text x="70" y="278" font-size="27" font-weight="700" fill="#5eead4">6 篇</text>
+    <text x="70" y="304" font-size="14" fill="#9fb0c8">百万阅读长推文</text>
+
+    <rect x="262" y="236" width="196" height="86" rx="14" fill="#16233c" stroke="#2b3b58" stroke-width="1"/>
+    <text x="284" y="278" font-size="27" font-weight="700" fill="#60a5fa">268 万</text>
+    <text x="284" y="304" font-size="14" fill="#9fb0c8">单篇最高曝光</text>
+
+    <rect x="476" y="236" width="196" height="86" rx="14" fill="#16233c" stroke="#2b3b58" stroke-width="1"/>
+    <text x="498" y="278" font-size="27" font-weight="700" fill="#c4b5fd">4.5 小时</text>
+    <text x="498" y="304" font-size="14" fill="#9fb0c8">磨第一条推文</text>
+  </g>
+
+  <!-- 底部宗旨 -->
+  <line x1="48" y1="356" x2="672" y2="356" stroke="#22304a" stroke-width="1"/>
+  <text x="48" y="384" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="16" letter-spacing="6" fill="#7f8fa8">真诚利他 · 主动出击</text>
+  <text x="672" y="384" text-anchor="end" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="13" fill="#55657f">涨粉 = 曝光 × 转化</text>
+</svg>

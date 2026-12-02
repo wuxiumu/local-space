@@ -1,0 +1,26 @@
+{
+  "kind": "x_article",
+  "url": "https://x.com/JegoZhou/status/2114135025713348941",
+  "title": "信息差时代结束了：普通人如何利用 X 和 AI，把公开信息变成赚钱机会？（附完整实操流程）",
+  "published": "2026-10-25 07:20 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "周止戈｜ JegoZhou",
+    "handle": "JegoZhou",
+    "url": "https://x.com/JegoZhou",
+    "verified": false,
+    "bio": "一枚野生 FDE，只讲实操成功经验和踩坑教训。\n\n也是持续创业者，日常拆解商业案例，分享下场实操干货。\n\n用企业咨询和落地过程中的思考反哺创业，也会把创业视角带入企业咨询。\n\n个人创业遵循的原则，最低成本试错，最快速度迭代。打得过就打，打不过就跑。\n\n关注我，会看到更多个人觉得不错的项目机会，也会同步最新的实操方法。",
+    "followers": 143
+  },
+  "stats": {
+    "views": 771,
+    "likes": 2,
+    "retweets": 0,
+    "replies": 2,
+    "bookmarks": 3,
+    "quotes": 0
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

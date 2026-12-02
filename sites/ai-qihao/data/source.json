@@ -1,0 +1,27 @@
+{
+  "kind": "x_article",
+  "url": "https://x.com/0xluffy_eth/status/2127598867390898468",
+  "title": "AI 时代起号全攻略：从 0 到第一批粉丝的 7 步路线【附 7 段提示词】",
+  "article_url": "https://x.com/i/article/2125794798963675136",
+  "published": "2026-12-01 11:01 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（X 直连在本机不可用）",
+  "author": {
+    "name": "路飞",
+    "handle": "0xluffy_eth",
+    "url": "https://x.com/0xluffy_eth",
+    "verified": true,
+    "bio": "分享工具和资料 · 专注 AI、效率工具、Web3 的信息挖掘和评测",
+    "followers": 162609
+  },
+  "stats": {
+    "views": 28161,
+    "likes": 118,
+    "retweets": 18,
+    "replies": 7,
+    "bookmarks": 189,
+    "quotes": 3
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原长文的结构化整理原型：正文与小标题尽量保留原文措辞，7 段提示词按原文逐字录入（镜像接口压平了换行，段落为按原文语义还原）；平台数据以原文引用及各平台公告为准。"
+}

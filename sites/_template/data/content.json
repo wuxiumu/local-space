@@ -1,0 +1,43 @@
+{
+  "hero": {
+    "kicker": "原型 · __TITLE__",
+    "title": "__TITLE__",
+    "subtitle": "用一句话说清楚这个原型要验证的想法、给谁看。",
+    "cover": "",
+    "actions": []
+  },
+  "blocks": [
+    {
+      "id": "intro",
+      "type": "richtext",
+      "title": "背景",
+      "paragraphs": ["这个原型想解决什么问题？现状是什么？把想法写在这里。"],
+      "bullets": ["要点一：改 data/content.json 就能换文案", "要点二：改 assets/css/site.css 顶部的变量就能换主题"]
+    },
+    {
+      "id": "plan",
+      "type": "steps",
+      "title": "怎么验证",
+      "steps": [
+        { "title": "第一步", "desc": "……" },
+        { "title": "第二步", "desc": "……" }
+      ]
+    },
+    {
+      "id": "todos",
+      "type": "checklist",
+      "title": "待办",
+      "items": ["把 content.json 里的占位文案换成真实内容", "需要接口时在 api/ 里加一个文件", "每次改动后到「迭代记录」页记一笔"]
+    },
+    {
+      "id": "notes",
+      "type": "cards",
+      "title": "备注",
+      "cards": [
+        { "title": "数据", "desc": "全在 data/ 里，改 JSON 不用碰模板", "tags": ["data"] },
+        { "title": "接口", "desc": "api/<name>.php 里 return 一个数组，框架自动包成 {ok:true, ...}", "tags": ["api"] },
+        { "title": "迭代记录", "desc": "CHANGES.md + 站内 changelog 页，每次优化都留痕", "tags": ["changelog"] }
+      ]
+    }
+  ]
+}

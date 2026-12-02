@@ -1,0 +1,60 @@
+{
+    "id": "aihow",
+    "title": "AI 时代生存笔记：如何在未来十年保持竞争力",
+    "desc": "把人人都焦虑的十年拆成七章：杠杆已经在手上——让自己「雇不了」，用短长内容建品牌，卖自己的产品。两页信息图的在线杂志版。",
+    "type": "explainer",
+    "version": "0.2.4",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "总起",
+            "to": "#s1"
+        },
+        {
+            "label": "变局",
+            "to": "#s2"
+        },
+        {
+            "label": "分界",
+            "to": "#s3"
+        },
+        {
+            "label": "出路",
+            "to": "#s4"
+        },
+        {
+            "label": "对照",
+            "to": "#s5"
+        },
+        {
+            "label": "涨粉",
+            "to": "#s6"
+        },
+        {
+            "label": "变现",
+            "to": "#s7"
+        },
+        {
+            "label": "提示词",
+            "to": "#prompt"
+        },
+        {
+            "label": "原图",
+            "to": "#pages"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-article",
+        "url": "https://x.com/HussainIbarrim/status/2127428280307646572",
+        "author": "Hussain Ibarra (@HussainIbarrim)",
+        "published": "",
+        "fetched": "2026-12-02"
+    }
+}

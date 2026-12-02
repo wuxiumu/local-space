@@ -1,0 +1,26 @@
+{
+  "kind": "x_article",
+  "url": "https://x.com/HytidelLegend/status/2114313811872436321",
+  "title": "卖 Skills 是风口还是天坑？",
+  "published": "2026-10-25 19:11 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "Hytidel聊商业（文章更多干货）",
+    "handle": "HytidelLegend",
+    "url": "https://x.com/HytidelLegend",
+    "verified": false,
+    "bio": "🔎 03 年 | 创业者 & 商业操盘手 | 声乐爱好者\n🎤 最好的创业是成就别人创业\n🚀 商业战略咨询 | AI 赋能学习/教育/科研 | 企业 AI 转型\n⭐ 公众号：Hytidel聊商业、Hytidel聊AI\n🚪￥99 答疑群（详见下方文档👇），+V：yjsjy0（备注来意）",
+    "followers": 13367
+  },
+  "stats": {
+    "views": 44666,
+    "likes": 120,
+    "retweets": 14,
+    "replies": 26,
+    "bookmarks": 210,
+    "quotes": 16
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

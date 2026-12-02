@@ -1,0 +1,47 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json title 42字过长，浏览器标签与搜索结果会被截断",
+        "evidence": "site.json \"title\": \"Opus 5.5 + Blender + Remotion：一个晚上跑通的动画工作室\"",
+        "fix": "缩短为≤28字的精炼标题，保留核心关键词"
+      },
+      {
+        "problem": "layout.php 缺少 favicon、og:title、og:description、og:type、theme-color 等 meta 标签",
+        "evidence": "views/layout.php <head> 内仅有 charset、viewport、title、description、stylesheet",
+        "fix": "在 </title> 后补全 favicon 与 Open Graph / theme-color meta，og:url 因局域网不写死域名故省略"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"title\": \"Opus 5.5 + Blender + Remotion：一个晚上跑通的动画工作室\"",
+        "replace": "\"title\": \"Opus 5.5 + Blender：一晚跑通动画工作室\""
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<title><?= h(proto_title() ?: (string)$site['title']) ?></title>\n<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<title><?= h(proto_title() ?: (string)$site['title']) ?></title>\n<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/img/cover.svg') ?>\" type=\"image/svg+xml\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#0f172a\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      }
+    ],
+    "site_meta": {
+      "title": "Opus 5.5 + Blender：一晚跑通动画工作室",
+      "desc": "六步流水线：先写 brief，Claude 经 MCP 操作 Blender 建模打关键帧，Poly Haven 布光，Remotion 剪辑，FFmpeg 出片，成片保持可编辑。",
+      "why": "原标题42字超出浏览器标签与搜索展示限制，缩短至23字保留全部核心信息；补 favicon/OG/theme-color 解决社交分享无卡片与移动端地址栏配色缺失；script 加 defer 消除渲染阻塞。"
+    }
+  }
+}

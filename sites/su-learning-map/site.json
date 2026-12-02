@@ -1,0 +1,48 @@
+{
+    "id": "su-learning-map",
+    "title": "把一本书变成可调用的学习系统",
+    "desc": "Su @Sukiea1008 的 X 长文深度解读：把《纳瓦尔宝典》PDF 经证据层、Skill、学习地图到 Cloudflare Pages 的五层生产线。原文图文视频逐字留档，附机制拆解、适用边界与金句。",
+    "type": "explainer",
+    "version": "0.1.1",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "深度解读",
+            "to": "#mechanism"
+        },
+        {
+            "label": "金句",
+            "to": "#quotes"
+        },
+        {
+            "label": "提示词",
+            "to": "#prompts"
+        },
+        {
+            "label": "今日清单",
+            "to": "#todos"
+        },
+        {
+            "label": "来源",
+            "to": "#source"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-long-article",
+        "url": "https://x.com/Sukiea1008/status/2087515153357226030",
+        "author": "Su @Sukiea1008",
+        "published": "2026-08-12",
+        "fetched": "2026-12-02"
+    }
+}

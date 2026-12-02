@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="AI 情报站 X 站合集，实时自动收录">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101826"/>
+      <stop offset="1" stop-color="#1a2a42"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82c4"/>
+      <stop offset="1" stop-color="#7fb4e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <rect x="0" y="0" width="720" height="4" fill="url(#glow)"/>
+  <text x="48" y="76" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" letter-spacing="6" fill="#7fb4e8">X 内容 · 一站一包 · 实时统计</text>
+  <text x="46" y="142" font-family="-apple-system, PingFang SC, sans-serif" font-size="52" font-weight="800" fill="#f2f6fb">AI 情报站 · X 站合集</text>
+  <text x="48" y="186" font-family="-apple-system, PingFang SC, sans-serif" font-size="20" fill="#9fb3c8">标题与分组数字都是打开页面时现算的收录数</text>
+  <g font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#c9d8e8">
+    <rect x="48"  y="236" width="118" height="40" rx="20" fill="#ffffff" opacity="0.07"/><text x="107" y="261" text-anchor="middle">AI变现与起号</text>
+    <rect x="178" y="236" width="146" height="40" rx="20" fill="#ffffff" opacity="0.07"/><text x="251" y="261" text-anchor="middle">提示词与Agent工作流</text>
+    <rect x="336" y="236" width="82"  height="40" rx="20" fill="#ffffff" opacity="0.07"/><text x="377" y="261" text-anchor="middle">案例拆解</text>
+    <rect x="430" y="236" width="94"  height="40" rx="20" fill="#ffffff" opacity="0.07"/><text x="477" y="261" text-anchor="middle">工具实测</text>
+    <rect x="536" y="236" width="94"  height="40" rx="20" fill="#ffffff" opacity="0.07"/><text x="583" y="261" text-anchor="middle">方法论</text>
+    <rect x="48"  y="288" width="94"  height="40" rx="20" fill="#ffffff" opacity="0.07"/><text x="95"  y="313" text-anchor="middle">闲鱼电商</text>
+    <rect x="154" y="288" width="140" height="40" rx="20" fill="#ffffff" opacity="0.07"/><text x="224" y="313" text-anchor="middle">不相关（留档）</text>
+    <rect x="306" y="288" width="120" height="40" rx="20" fill="#ffffff" opacity="0.07"/><text x="366" y="313" text-anchor="middle">更多 X 站</text>
+  </g>
+  <text x="48" y="366" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#5d7186">sites/ai-intel-hub · live scan of sites/ →</text>
+  <rect x="48" y="380" width="624" height="3" rx="1.5" fill="url(#glow)" opacity="0.55"/>
+</svg>

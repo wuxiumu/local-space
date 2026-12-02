@@ -1,0 +1,56 @@
+{
+    "id": "parent-meeting-ppt",
+    "title": "一份 9.9 元的家长会 PPT，卖了 3.1 万份",
+    "desc": "6,000 粉的店铺卖出 6.4 万单、GMV 约 80 万：家长会 PPT 案例拆解——踩校历节点起爆、跟日历持续推、销量攒进同一链接，附 AI 复刻提示词。",
+    "type": "explainer",
+    "version": "0.1.2",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "关键数字",
+            "to": "#numbers"
+        },
+        {
+            "label": "卖什么",
+            "to": "#what"
+        },
+        {
+            "label": "为什么爆",
+            "to": "#why"
+        },
+        {
+            "label": "校历节奏",
+            "to": "#calendar"
+        },
+        {
+            "label": "赛道机会",
+            "to": "#market"
+        },
+        {
+            "label": "AI 复刻",
+            "to": "#ai"
+        },
+        {
+            "label": "行动清单",
+            "to": "#todo"
+        },
+        {
+            "label": "原文",
+            "to": "#source"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-article",
+        "url": "https://x.com/LucasPei181034/status/2127689532481085500",
+        "author": "裴同学 @LucasPei181034",
+        "published": "2026-12-01",
+        "fetched": "2026-12-02"
+    }
+}

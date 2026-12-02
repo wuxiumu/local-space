@@ -1,0 +1,39 @@
+{
+  "kind": "x-status",
+  "url": "https://x.com/Soutine_sayno/status/2127999099291013524",
+  "title": "一边上班持续做两百多期视频涨粉十万：Oil Studio 与三个开源 Skill 的推荐位",
+  "published_at": "2026-12-02 13:31 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "Soutine 刘可爱",
+    "handle": "Soutine_sayno",
+    "url": "https://x.com/Soutine_sayno",
+    "bio": "Try Everything! 修炼一个性感大脑「判断力」· 终身学习 | 长期主义 | AI 商业化",
+    "followers": 9848
+  },
+  "stats": {
+    "views": 947,
+    "likes": 15,
+    "retweets": 0,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 16
+  },
+  "stats_note": "截至抓取时",
+  "secondary_sources": [
+    {
+      "label": "原作者完整长文（本站另有解读存档 video-4skills）",
+      "url": "https://x.com/I_am_oil_oil/status/2127980466104070621"
+    },
+    {
+      "label": "Oil Book 原文",
+      "url": "https://book.oiloil.org/blog/ai-video-workflow-4-skills"
+    },
+    {
+      "label": "oil-oil GitHub 组织",
+      "url": "https://github.com/oil-oil"
+    }
+  ],
+  "license_note": "本站为推荐位推文 + 四个仓库的结构化解读原型：金句区与 data/raw/article.md 逐字一致；GitHub 星数、依赖与命令以 2026-12-02 克隆的 main 分支为准；推演与判断均标注「本站解读」，不构成任何采购建议。"
+}

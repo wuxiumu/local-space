@@ -1,0 +1,40 @@
+{
+    "id": "huangxiaoyu0825",
+    "title": "黄小鱼的 X 帖文档案",
+    "desc": "@huangxiaoyu0825（黄小鱼｜生财有术）X 帖文只读归档：数据来自 https://x.com/huangxiaoyu0825，持续同步。",
+    "type": "archive",
+    "version": "0.5.4",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "帖文流",
+            "to": "#stream"
+        },
+        {
+            "label": "数据监控",
+            "to": "monitor"
+        },
+        {
+            "label": "同步说明",
+            "to": "sync"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-archive",
+        "url": "https://x.com/huangxiaoyu0825",
+        "author": "黄小鱼｜生财有术",
+        "published": "2024-11-07",
+        "fetched": "2026-12-02"
+    }
+}

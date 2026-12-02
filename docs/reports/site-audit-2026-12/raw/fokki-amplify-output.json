@@ -1,0 +1,46 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 title 长达 29 字，超出浏览器标签与搜索结果展示建议上限（≤28），会被截断",
+        "evidence": "site.json \"title\": \"用 AI 的三种人：使用者省时间，操盘手用 AI 放大产出\"",
+        "fix": "精简标题至 28 字以内，去掉冗余的「用 AI 的」前缀"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 及 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 会 404",
+        "evidence": "views/layout.php <meta name=\"description\" content=\"...\"></title> 之后直接是 stylesheet，无任何 Open Graph 或 favicon 标签",
+        "fix": "在 description meta 后补全 og 标签、theme-color 和 favicon 引用"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"title\": \"用 AI 的三种人：使用者省时间，操盘手用 AI 放大产出\",",
+        "replace": "\"title\": \"AI 三种人：使用者省时间，操盘手放大产出\","
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#0f172a\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'img/cover.svg') ?>\" type=\"image/svg+xml\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      }
+    ],
+    "site_meta": {
+      "title": "AI 三种人：使用者省时间，操盘手放大产出",
+      "why": "原标题 29 字偏长，精简至 21 字避免截断，同时保留核心对比语义"
+    }
+  }
+}

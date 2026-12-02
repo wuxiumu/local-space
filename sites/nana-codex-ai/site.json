@@ -1,0 +1,52 @@
+{
+    "id": "nana-codex-ai",
+    "title": "nana 的 AI 自媒体复盘",
+    "desc": "nana（@nanayaya093）X 长文《从0到4万粉，单月变现六位数》结构化摘编：数据驱动选题、Codex 工业化剪辑、后端商业闭环。原文与数据快照见来源留档。",
+    "type": "explainer",
+    "version": "0.2.2",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "成绩单",
+            "to": "#result"
+        },
+        {
+            "label": "做对了什么",
+            "to": "#s1"
+        },
+        {
+            "label": "流水线",
+            "to": "#s2"
+        },
+        {
+            "label": "Codex 剪辑",
+            "to": "#s3"
+        },
+        {
+            "label": "商业真相",
+            "to": "#s4"
+        },
+        {
+            "label": "组局长远",
+            "to": "#s5"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-article",
+        "url": "https://x.com/nanayaya093/status/2127744693589156129",
+        "author": "nana @nanayaya093",
+        "published": "2026-12-01",
+        "fetched": "2026-12-02"
+    }
+}

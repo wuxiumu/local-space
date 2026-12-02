@@ -1,0 +1,26 @@
+{
+  "kind": "x_tweet",
+  "url": "https://x.com/FlatWhite111/status/2111943949535293568",
+  "title": "",
+  "published": "2026-10-19 06:14 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "澳白 Flat White（AI教父）",
+    "handle": "FlatWhite111",
+    "url": "https://x.com/FlatWhite111",
+    "verified": false,
+    "bio": "04｜AI-Native Builder｜Founder｜Engineer｜Trader\n🧑‍💻 硅谷 AI 独角兽工程师，19岁复旦辍学赴美，21岁拒绝字节250万年薪Offer\n💰 分享普通人如何学 AI、用 AI 创业、投资、搞钱，打破信息差\n🎯 公开记录 1 年赚 $1M 的全过程",
+    "followers": 102
+  },
+  "stats": {
+    "views": 11,
+    "likes": 0,
+    "retweets": 0,
+    "replies": 0,
+    "bookmarks": 0,
+    "quotes": 0
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "原清单将本条标记为「不相关」，本站仅作留档式整理。内容为作者轶事自述，未核实。本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

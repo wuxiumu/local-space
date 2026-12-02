@@ -1,0 +1,28 @@
+{
+    "id": "img2video-face-lock",
+    "title": "图转视频商单：先锁脸→锁材质→再谈运镜",
+    "desc": "镜界人像实验室接单经验：客户要的是运镜、表情、同一个人连续5镜不崩；顺序做反就返工到怀疑人生。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_note_tweet",
+        "url": "https://x.com/xiaogang2019/status/2114883663041364142",
+        "author": "@xiaogang2019",
+        "published": "2026-10-27 08:55 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

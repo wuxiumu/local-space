@@ -1,0 +1,28 @@
+{
+    "id": "bigwave-post",
+    "title": "王大浪：AI自媒体三步公式与行业护城河",
+    "desc": "公式化起号法：先出各AI工作台教程涨粉，再做AIGC画布工具测评接商单，最后结合行业角色构筑护城河。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_note_tweet",
+        "url": "https://x.com/Bigwave521/status/2123999019102011437",
+        "author": "@Bigwave521",
+        "published": "2026-11-21 12:36 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

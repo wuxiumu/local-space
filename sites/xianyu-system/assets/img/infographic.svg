@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="闲鱼5年：月赚3000到月入18000，一个人顶一家公司">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101826"/><stop offset="1" stop-color="#1a2a42"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82c4"/><stop offset="1" stop-color="#7fb4e8"/></linearGradient>
+  </defs>
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <rect x="0" y="0" width="720" height="4" fill="url(#glow)"/>
+  <rect x="48" y="52" width="164" height="26" rx="13" fill="#1d4670"/>
+  <text x="130.0" y="70" text-anchor="middle" font-size="13.5" fill="#9fc6ec" font-family="-apple-system, PingFang SC, sans-serif">案例拆解 · 鲸鱼知识库</text>
+  <text x="48" y="112" font-family="-apple-system, PingFang SC, sans-serif" font-size="30" font-weight="800" fill="#f2f6fb">闲鱼5年：月赚3000到月入18000，一个人顶一</text><text x="48" y="150" font-family="-apple-system, PingFang SC, sans-serif" font-size="30" font-weight="800" fill="#f2f6fb">家公司</text>
+  <line x1="470" y1="192" x2="470" y2="300" stroke="#2a405c" stroke-width="1"/>
+  <text x="48" y="182" font-size="13" letter-spacing="3" fill="#5d7186" font-family="-apple-system, sans-serif">核心要点</text>
+  <text x="500" y="182" font-size="13" letter-spacing="3" fill="#5d7186" font-family="-apple-system, sans-serif">平台快照</text>
+  <circle cx="60" cy="208" r="11" fill="#1d4670"/><text x="60" y="213" text-anchor="middle" font-size="13" font-weight="700" fill="#7fb4e8" font-family="-apple-system, sans-serif">1</text><text x="82" y="213" font-size="15.5" fill="#c9d8e8" font-family="-apple-system, PingFang SC, sans-serif">低价引流三法：哪招能抄，哪招别抄</text><circle cx="60" cy="248" r="11" fill="#1d4670"/><text x="60" y="253" text-anchor="middle" font-size="13" font-weight="700" fill="#7fb4e8" font-family="-apple-system, sans-serif">2</text><text x="82" y="253" font-size="15.5" fill="#c9d8e8" font-family="-apple-system, PingFang SC, sans-serif">为什么另外两招别上</text><circle cx="60" cy="288" r="11" fill="#1d4670"/><text x="60" y="293" text-anchor="middle" font-size="13" font-weight="700" fill="#7fb4e8" font-family="-apple-system, sans-serif">3</text><text x="82" y="293" font-size="15.5" fill="#c9d8e8" font-family="-apple-system, PingFang SC, sans-serif">本站摘记：跳出闲鱼看这套方法</text>
+  <text x="500" y="246" font-size="19" font-weight="700" fill="#e8f0f8" font-family="-apple-system, PingFang SC, sans-serif">3,686 <tspan font-size="12" fill="#5d7186">浏览</tspan></text><text x="500" y="280" font-size="19" font-weight="700" fill="#e8f0f8" font-family="-apple-system, PingFang SC, sans-serif">57 <tspan font-size="12" fill="#5d7186">赞</tspan> · 64 <tspan font-size="12" fill="#5d7186">收藏</tspan></text><text x="500" y="314" font-size="19" font-weight="700" fill="#e8f0f8" font-family="-apple-system, PingFang SC, sans-serif">9 <tspan font-size="12" fill="#5d7186">转发</tspan> · — <tspan font-size="12" fill="#5d7186">回复</tspan></text>
+  <text x="48" y="360" font-family="ui-monospace, Menlo, monospace" font-size="12.5" fill="#5d7186">@btc5767 · 2026-12-01 · sites/xianyu-system · 信息图自动生成</text>
+  <rect x="48" y="376" width="624" height="3" rx="1.5" fill="url(#glow)" opacity="0.5"/>
+</svg>

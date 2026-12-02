@@ -1,0 +1,28 @@
+{
+    "id": "x-three-column-validation",
+    "title": "信息差结束：三列表+AI分析+7天验证付费流程",
+    "desc": "周止戈的可复制流程：把 X 当趋势雷达/需求库/验证渠道；每日采集需求线索；AI 提示词做结构化分析；五维打分筛选；先接触客户再动手；7 天跑一轮付费验证。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_article",
+        "url": "https://x.com/JegoZhou/status/2114135025713348941",
+        "author": "@JegoZhou",
+        "published": "2026-10-25 07:20 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

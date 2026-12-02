@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0f14"/>
+      <stop offset="1" stop-color="#161d2b"/>
+    </linearGradient>
+    <linearGradient id="stair" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#1f2b40"/>
+      <stop offset="1" stop-color="#35507c"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#233047" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <rect width="720" height="405" fill="url(#grid)"/>
+
+  <!-- 背景大问号，留档审视感 -->
+  <text x="588" y="330" font-size="300" font-weight="700" fill="#8fa6c9" opacity="0.08" text-anchor="middle">?</text>
+
+  <!-- 顶部留档标记 -->
+  <text x="48" y="52" font-size="16" fill="#7f93b3" letter-spacing="2">王大浪 @Bigwave521 · X 长文留档</text>
+  <text x="48" y="88" font-size="26" font-weight="700" fill="#dfe7f2">国内 AI 自媒体三步公式</text>
+  <rect x="48" y="102" width="64" height="3" rx="1.5" fill="#e0a83f"/>
+
+  <!-- 三步阶梯 -->
+  <g>
+    <rect x="72"  y="300" width="130" height="56"  rx="6" fill="url(#stair)"/>
+    <rect x="214" y="256" width="130" height="100" rx="6" fill="url(#stair)" opacity="0.92"/>
+    <rect x="356" y="212" width="130" height="144" rx="6" fill="url(#stair)" opacity="0.86"/>
+    <line x1="40" y1="356" x2="516" y2="356" stroke="#3a4c6b" stroke-width="2"/>
+
+    <text x="137" y="326" font-size="18" font-weight="600" fill="#cdd9ea" text-anchor="middle">① 工具红利</text>
+    <text x="137" y="346" font-size="12" fill="#8296b5" text-anchor="middle">0-1 保姆级教程</text>
+    <text x="279" y="290" font-size="18" font-weight="600" fill="#cdd9ea" text-anchor="middle">② 画布测评</text>
+    <text x="279" y="310" font-size="12" fill="#8296b5" text-anchor="middle">拓商单类型</text>
+    <text x="421" y="246" font-size="18" font-weight="600" fill="#cdd9ea" text-anchor="middle">③ 行业 × AI</text>
+    <text x="421" y="266" font-size="12" fill="#8296b5" text-anchor="middle">构筑护城河</text>
+  </g>
+
+  <!-- 阶梯顶端指向问号的虚线 -->
+  <path d="M486 208 C 512 180, 520 160, 536 138" fill="none" stroke="#e0a83f" stroke-width="2.5" stroke-dasharray="6 7" opacity="0.85"/>
+  <path d="M536 138 l -12 2 m 12 -2 l -3 12" stroke="#e0a83f" stroke-width="2.5" fill="none" opacity="0.85"/>
+
+  <!-- 大号自述数字 + 问号 -->
+  <text x="606" y="146" font-size="46" font-weight="800" fill="#e0a83f" text-anchor="middle">10w+/月?</text>
+
+  <!-- 留档审视印章 -->
+  <g transform="rotate(-7 600 226)">
+    <rect x="502" y="196" width="208" height="58" rx="10" fill="none" stroke="#9db4d6" stroke-width="2" stroke-dasharray="7 6" opacity="0.75"/>
+    <text x="606" y="222" font-size="17" font-weight="700" fill="#9db4d6" text-anchor="middle" opacity="0.95">作者自述 · 无后台佐证</text>
+    <text x="606" y="243" font-size="12" fill="#7f93b3" text-anchor="middle">留档审视 · 不构成收入预期</text>
+  </g>
+
+  <text x="48" y="390" font-size="12" fill="#5f718f">本页为原推结构化留档 · 数字未独立核实 · 详见「数字水分清单」</text>
+</svg>

@@ -1,0 +1,37 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type 等 Open Graph 标签，社交分享无卡片",
+        "evidence": "views/layout.php <head> 内仅有 title 和 description meta，无任何 og: 属性",
+        "fix": "在 proto_head_tags 前补上 og:title、og:description、og:type"
+      },
+      {
+        "problem": "layout.php 无 favicon 链接导致浏览器请求 /favicon.ico 返回 404",
+        "evidence": "views/layout.php <head> 中无 <link rel=\"icon\">",
+        "fix": "添加 favicon 指向站点 assets 目录下的已有图标资源"
+      },
+      {
+        "problem": "site.js 同步加载阻塞页面渲染",
+        "evidence": "views/layout.php 倒数第3行 <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">\n<?= proto_head_tags($view) ?>",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#1a1a2e\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/img/cover.svg') ?>\" type=\"image/svg+xml\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">\n<?= proto_head_tags($view) ?>"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      }
+    ]
+  }
+}

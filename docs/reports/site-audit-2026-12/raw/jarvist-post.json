@@ -1,0 +1,47 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json title 38字过长，浏览器标签与搜索结果会被截断",
+        "evidence": "site.json \"title\": \"Jarvis：闲鱼已卖出 3000+ 条 AI 视频——先接小单，别先交钱学\"",
+        "fix": "精简为≤28字的核心标题，保留关键数据点"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 与 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <meta name=\"description\"...> 之后直接是 <link rel=\"stylesheet\"...>，无任何 Open Graph 或 favicon 标签",
+        "fix": "在 description 后补全 og 标签、favicon（指向已有 css 同目录 assets/）及 theme-color"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"title\": \"Jarvis：闲鱼已卖出 3000+ 条 AI 视频——先接小单，别先交钱学\"",
+        "replace": "\"title\": \"闲鱼卖出3000+条AI视频：先接小单别交学费\""
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">\n<meta name=\"theme-color\" content=\"#1a1a1a\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\" defer></script>"
+      }
+    ],
+    "site_meta": {
+      "title": "闲鱼卖出3000+条AI视频：先接小单别交学费",
+      "desc": "转述报道：闲鱼AI订单增157%，个人单几十至几百元，品牌宣传片每秒200-300元；提醒6000元课程多为免费教程拼凑。",
+      "why": "原标题38字超出浏览器标签与搜索展示安全长度，精简至24字保留核心数据与观点"
+    }
+  }
+}

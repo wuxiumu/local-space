@@ -1,0 +1,26 @@
+{
+  "kind": "x_article",
+  "url": "https://x.com/aikangarooking/status/2106940509499584569",
+  "title": "即梦出手了！AI短片成本暴降80%，实测夯～（附3个神仙玩法，建议收藏）",
+  "published": "2026-10-05 10:52 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "袋鼠帝",
+    "handle": "aikangarooking",
+    "url": "https://x.com/aikangarooking",
+    "verified": false,
+    "bio": "前高级开发、项目经理 ｜ 数字游民\n\nAI头部博主，13K Star开源项目cangjie-skill作者\n\n智谱 GLM 布道师｜Trae Expe｜火山引擎KOL \n\n专注AI编程、Agent，工作流，AI知识库，实用工具 \n\n轻资产创业者，持续分享AI实践干货、经验、观点，把AI变成生产力",
+    "followers": 6838
+  },
+  "stats": {
+    "views": 3119,
+    "likes": 28,
+    "retweets": 2,
+    "replies": 2,
+    "bookmarks": 38,
+    "quotes": 0
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

@@ -1,0 +1,41 @@
+{
+  "hero": {
+    "kicker": "站点导航 · 2026-12-02 采集",
+    "title": "AI 情报站 · {N} 站合集",
+    "subtitle": "全部 X 来源站点实时统计、自动收录：卡片来自各站的自我介绍（site.json + data/source.json + hero），新站上线即出现在这里，本页标题数字也是当时的真实值。",
+    "cover": "assets/img/hub-cover.svg",
+    "cover_alt": "AI 情报站 X 站合集封面：分类导航与自动收录标识"
+  },
+  "blocks": [
+    {
+      "id": "how",
+      "type": "callout",
+      "title": "这个合集怎么来的",
+      "body": "凡 data/source.json 指向 x.com / twitter.com 的站点包都会被下面的实时扫描收进来：统一为**图文封面 + 金句 + 多维度解读 + 今日清单 + 原文对照**（v0.4 双层视图）。分组标题旁的数字与本页标题一样，都是打开页面时现算的。",
+      "flow": [
+        {
+          "label": "采集",
+          "text": "scripts/fetch_link.sh 标准通道，原始快照留档各站 data/raw/"
+        },
+        {
+          "label": "整理",
+          "text": "scripts/build_x_site.py 批量生成 + 20 个智能体逐站做解读层"
+        },
+        {
+          "label": "核对",
+          "text": "主控统一复检：金句逐字对齐、渲染零警告、封面可达"
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "type": "sitesgrid",
+      "live": true
+    },
+    {
+      "id": "more",
+      "type": "feedback",
+      "title": "这个合集好用吗"
+    }
+  ]
+}

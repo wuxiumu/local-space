@@ -1,0 +1,26 @@
+{
+  "kind": "x_note_tweet",
+  "url": "https://x.com/xiaogang2019/status/2114883663041364142",
+  "title": "",
+  "published": "2026-10-27 08:55 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "镜界人像实验室 | AI摄影后期实战派",
+    "handle": "xiaogang2019",
+    "url": "https://x.com/xiaogang2019",
+    "verified": false,
+    "bio": "线下人像工作室转战线上 · AI摄影后期实战派\n不装大神，只分享能落地的干货\n📌 真实收益｜独家RH工作流｜模特/接单资源\n💡 主页群聊/私信「资料」领《AI摄影后期入门指南》\n普通人也能用 AI 后期把照片变好看👇\nhttps://www.runninghub.ai/?inviteCode=rh-v1607",
+    "followers": 3424
+  },
+  "stats": {
+    "views": 165,
+    "likes": 1,
+    "retweets": 0,
+    "replies": 2,
+    "bookmarks": 0,
+    "quotes": 0
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

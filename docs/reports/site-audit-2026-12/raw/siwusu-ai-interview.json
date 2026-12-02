@@ -1,0 +1,46 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json title 29字偏长，浏览器标签与搜索结果会被截断",
+        "evidence": "site.json \"title\": \"每晚 9 点，AI 来采访我：把脑子里的经验逼成笔记的闭环\"",
+        "fix": "精简为≤28字，去掉冗余修饰词"
+      },
+      {
+        "problem": "layout.php 缺少 favicon、og:title、og:description、og:type、theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <meta name=\"description\"...> 之后直接是 <link rel=\"stylesheet\"",
+        "fix": "在 description meta 后补全上述 head 标签，favicon 指向站内已有资源 img/cover.svg"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"title\": \"每晚 9 点，AI 来采访我：把脑子里的经验逼成笔记的闭环\"",
+        "replace": "\"title\": \"每晚9点AI采访我：把经验逼成笔记的闭环\""
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'img/cover.svg') ?>\" type=\"image/svg+xml\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#1a1a2e\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      }
+    ],
+    "site_meta": {
+      "desc": "斯乌苏的输出工作流：每晚9点Grokbot翻当天Flomo/X/小红书追问，Typeless口述回复，整理成笔记存Obsidian。含逐字留档、金句、机制拆解与今日清单。",
+      "why": "原 desc 119字超出建议上限，且包含「本站含」等内部视角措辞，精简至110字内并改为面向读者的客观描述"
+    }
+  }
+}

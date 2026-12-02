@@ -1,12 +1,13 @@
 /* 首页（纯 HTML 介绍页）样式 */
 .home-body {
   min-height: 100vh;
-  display: flex; align-items: center; justify-content: center;
+  display: flex; justify-content: center; padding: 24px 0;
 }
+/* 用 auto 外边距垂直居中：卡片比视口高时自动顶对齐，不会被裁掉上半截 */
 .card {
   background: var(--c-card); border: 1px solid var(--c-border); border-radius: 16px;
   box-shadow: var(--shadow);
-  max-width: 680px; width: calc(100% - 32px); padding: 40px;
+  max-width: 680px; width: calc(100% - 32px); padding: 40px; margin: auto 0;
 }
 .card h1 { margin: 0 0 12px; font-size: 28px; letter-spacing: .5px; }
 .sub { color: var(--c-sub); font-size: 15px; line-height: 1.8; }
@@ -34,3 +35,17 @@
 }
 .btn-primary:hover { background: var(--c-primary-dark); text-decoration: none; }
 footer { margin-top: 28px; color: #94a3b8; font-size: 12px; }
+
+/* 原型站列表 */
+.protos { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--c-border); }
+.protos h2 { margin: 0 0 4px; font-size: 17px; }
+.protos-sub { margin: 0 0 12px; color: var(--c-sub); font-size: 13px; }
+.proto-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.proto-items a {
+  display: grid; gap: 3px; padding: 12px 14px; text-decoration: none;
+  border: 1px solid var(--c-border); border-radius: var(--radius); background: #f8fafc; color: var(--c-text);
+}
+.proto-items a:hover { border-color: var(--c-primary); }
+.proto-items b { font-size: 15px; }
+.proto-items span { color: var(--c-sub); font-size: 13px; line-height: 1.5; }
+.proto-items small { color: #94a3b8; font-size: 12px; }

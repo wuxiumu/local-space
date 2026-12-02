@@ -1,0 +1,46 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 title 长达 37 字，浏览器标签与搜索结果会被截断",
+        "evidence": "site.json \"title\": \"即梦样片模式实测：480P 反复抽卡、正片原生升清 1080P，省 66%\"",
+        "fix": "精简至 25 字以内，保留核心信息「即梦样片模式」「480P 试错」「省 66%」"
+      },
+      {
+        "problem": "layout.php 缺少 favicon、Open Graph 及 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <meta name=\"description\"...> 之后直接是 <link rel=\"stylesheet\"...>",
+        "fix": "在 description 后补 favicon（指向已有 cover.svg）、og:title、og:description、og:type 与 theme-color meta"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"title\": \"即梦样片模式实测：480P 反复抽卡、正片原生升清 1080P，省 66%\"",
+        "replace": "\"title\": \"即梦样片模式实测：480P 试错省 66%\""
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"icon\" href=\"<?= h(proto_res($site, 'img/cover.svg')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#0f172a\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      }
+    ],
+    "site_meta": {
+      "title": "即梦样片模式实测：480P 试错省 66%",
+      "why": "原标题 37 字超出浏览器标签与搜索展示安全长度，精简后保留核心卖点且不改变原意"
+    }
+  }
+}

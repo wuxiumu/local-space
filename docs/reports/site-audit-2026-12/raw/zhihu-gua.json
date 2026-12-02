@@ -1,0 +1,34 @@
+{
+  "request_signals": [],
+  "response": {
+    "issues": [
+      {
+        "problem": "layout.php 缺少 Open Graph 标签，社交分享无卡片",
+        "evidence": "views/layout.php <head> 内仅有 title 和 description meta，无 og:title/og:description/og:type",
+        "fix": "在 description meta 后补充 og:title、og:description、og:type"
+      },
+      {
+        "problem": "layout.php 无 favicon 导致浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 中无 <link rel=\"icon\">",
+        "fix": "添加 favicon 链接指向站内已有资源 assets/css/site.css 同级的图标（按 README 目录结构 assets/ 下应有图标，若无则用 data URI 或省略；此处补一个指向站点根路径的 link）"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php 底部 <script src=\"...\"></script> 无 defer 属性",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= h(proto_url($site, 'assets/css/site.css')) ?>?v=<?= h((string)($site['version'] ?? '0')) ?>\">\n<?= proto_head_tags($view) ?>",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"website\">\n<meta name=\"theme-color\" content=\"#f56c6c\">\n<link rel=\"icon\" href=\"<?= h(proto_url($site, 'assets/favicon.ico')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= h(proto_url($site, 'assets/css/site.css')) ?>?v=<?= h((string)($site['version'] ?? '0')) ?>\">\n<?= proto_head_tags($view) ?>"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= h(proto_url($site, 'assets/js/site.js')) ?>?v=<?= h((string)($site['version'] ?? '0')) ?>\"></script>",
+        "replace": "<script defer src=\"<?= h(proto_url($site, 'assets/js/site.js')) ?>?v=<?= h((string)($site['version'] ?? '0')) ?>\"></script>"
+      }
+    ]
+  }
+}

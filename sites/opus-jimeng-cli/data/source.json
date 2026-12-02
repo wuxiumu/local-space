@@ -1,0 +1,26 @@
+{
+  "kind": "x_tweet",
+  "url": "https://x.com/op7418/status/2109515395749310821",
+  "title": "",
+  "published": "2026-10-12 13:23 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "歸藏(guizang.ai)",
+    "handle": "op7418",
+    "url": "https://x.com/op7418",
+    "verified": false,
+    "bio": "关注人工智能、LLM 、 AI 图像视频和设计（Interested in AI, LLM, Stable Diffusion, and design）\n\n歸藏的 AIGC 周刊｜公众号：歸藏的AI工具箱",
+    "followers": 190762
+  },
+  "stats": {
+    "views": 35828,
+    "likes": 336,
+    "retweets": 39,
+    "replies": 68,
+    "bookmarks": 328,
+    "quotes": 4
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

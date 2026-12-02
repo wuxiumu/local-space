@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">
+  <defs>
+    <pattern id="board" width="72" height="36" patternUnits="userSpaceOnUse">
+      <path d="M72 0H0V36" fill="none" stroke="#1e2734" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3f8f6b"/>
+      <stop offset="1" stop-color="#f5b04a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 深色行情板底 -->
+  <rect width="720" height="405" fill="#10151d"/>
+  <rect width="720" height="405" fill="url(#board)"/>
+  <line x1="56" y1="0" x2="56" y2="405" stroke="#8a3b3b" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- 顶部标签 -->
+  <text x="80" y="52" fill="#8fa0b8" font-size="16" letter-spacing="4">闲鱼 · AI 视频行情快照</text>
+  <text x="664" y="52" fill="#e8604c" font-size="14" text-anchor="end">报道数据 · 未核实</text>
+  <text x="80" y="92" fill="#e8edf5" font-size="27" font-weight="700">先接小单，别先交钱学</text>
+
+  <!-- 价格带主牌 -->
+  <g>
+    <rect x="80" y="122" width="352" height="150" rx="12" fill="#161e2a" stroke="#31405a" stroke-width="1.5"/>
+    <text x="104" y="158" fill="#8fa0b8" font-size="16">每条成交单价（按秒 / 按单）</text>
+    <text x="104" y="222" fill="url(#band)" font-size="47" font-weight="700">¥几十—¥300/秒</text>
+    <rect x="104" y="244" width="304" height="7" rx="3.5" fill="url(#band)" opacity="0.85"/>
+    <text x="104" y="270" fill="#6d7e96" font-size="13">个人简单需求 几十→几百元 ｜ 品牌宣传片 200–300 元/秒</text>
+  </g>
+
+  <!-- 数据牌：3000+ 条 -->
+  <g>
+    <rect x="452" y="122" width="212" height="68" rx="10" fill="#161e2a" stroke="#31405a" stroke-width="1.5"/>
+    <text x="558" y="152" fill="#8fa0b8" font-size="14" text-anchor="middle">有卖家累计卖出</text>
+    <text x="558" y="182" fill="#f5b04a" font-size="30" font-weight="700" text-anchor="middle">3000+ 条</text>
+  </g>
+
+  <!-- 数据牌：+157% -->
+  <g>
+    <rect x="452" y="204" width="212" height="68" rx="10" fill="#161e2a" stroke="#31405a" stroke-width="1.5"/>
+    <text x="558" y="234" fill="#8fa0b8" font-size="14" text-anchor="middle">闲鱼 AI 类订单增长</text>
+    <text x="558" y="264" fill="#3f8f6b" font-size="30" font-weight="700" text-anchor="middle">+157%</text>
+  </g>
+
+  <!-- 避坑条 -->
+  <g>
+    <rect x="80" y="298" width="584" height="52" rx="10" fill="#1b2330" stroke="#8a3b3b" stroke-width="1.2" opacity="0.95"/>
+    <text x="104" y="322" fill="#e8604c" font-size="15" font-weight="700">避坑</text>
+    <text x="152" y="322" fill="#dfe7f2" font-size="15">有人交 6000 元买课，内容几乎都是网上能搜到的免费教程</text>
+    <text x="104" y="342" fill="#8fa0b8" font-size="12.5">求婚视频、老照片复原这种小单可以先接——接一单真活，比交学费学得快</text>
+  </g>
+
+  <!-- 底注 -->
+  <text x="80" y="384" fill="#5d6c82" font-size="12">转述自 @Jarvist719 原推（2026-10-22）· 数字为媒体报道转述，未注明出处与口径 · 本站留档 2026-12-02</text>
+</svg>

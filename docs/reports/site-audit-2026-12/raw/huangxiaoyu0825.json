@@ -1,0 +1,39 @@
+{
+  "request_signals": [],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 desc 结尾无标点，作为搜索摘要或社交卡片描述时观感不完整",
+        "evidence": "site.json \"desc\": \"@huangxiaoyu0825（黄小鱼｜生财有术）X 帖文只读归档：数据来自 https://x.com/huangxiaoyu0825，持续同步\"",
+        "fix": "在 desc 末尾补上中文句号。"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 与 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 会 404",
+        "evidence": "views/layout.php <meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\"> 之后直接是 stylesheet link，无任何 Open Graph 或 favicon 标签",
+        "fix": "在 description meta 后补全 og 标签、favicon（复用已有头像）和 theme-color。"
+      },
+      {
+        "problem": "layout.php 底部 site.js 为同步加载，阻塞页面渲染",
+        "evidence": "views/layout.php <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>?v=<?= hx_ver($site, 'js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性。"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"desc\": \"@huangxiaoyu0825（黄小鱼｜生财有术）X 帖文只读归档：数据来自 https://x.com/huangxiaoyu0825，持续同步\"",
+        "replace": "\"desc\": \"@huangxiaoyu0825（黄小鱼｜生财有术）X 帖文只读归档：数据来自 https://x.com/huangxiaoyu0825，持续同步。\""
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>?v=<?= hx_ver($site, 'css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#ff5c6c\">\n<link rel=\"icon\" href=\"<?= h(proto_res($site, 'media/avatar_400x400.jpg')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>?v=<?= hx_ver($site, 'css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>?v=<?= hx_ver($site, 'js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>?v=<?= hx_ver($site, 'js/site.js') ?>\"></script>"
+      }
+    ]
+  }
+}

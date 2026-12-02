@@ -1,0 +1,41 @@
+{
+  "request_signals": [
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 desc 结尾无标点，作为搜索摘要或社交卡片描述时观感不完整",
+        "evidence": "site.json \"desc\": \"一句话说明这个原型要验证什么想法\"",
+        "fix": "在 desc 末尾补上中文句号"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type 及 favicon、theme-color，导致社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\"> 之后直接是 stylesheet link",
+        "fix": "在 description meta 后追加 og 标签、favicon 和 theme-color meta"
+      },
+      {
+        "problem": "site.js 同步加载阻塞页面渲染",
+        "evidence": "views/layout.php <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"desc\": \"一句话说明这个原型要验证什么想法\",",
+        "replace": "\"desc\": \"一句话说明这个原型要验证什么想法。\","
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\" type=\"text/css\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\" defer></script>"
+      }
+    ]
+  }
+}

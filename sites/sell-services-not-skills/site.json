@@ -1,0 +1,28 @@
+{
+    "id": "sell-services-not-skills",
+    "title": "别裸卖 Skills：开源引流，卖服务卖结果",
+    "desc": "Hytidel 的商业分析：同一个需求拆成卖服务/卖结果/卖工具；单纯卖 skills 是把麻烦和门槛卖给客户；应把 skills 当内容开源引流，或作为虚拟资料与知识付费的赠品。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_article",
+        "url": "https://x.com/HytidelLegend/status/2114313811872436321",
+        "author": "@HytidelLegend",
+        "published": "2026-10-25 19:11 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

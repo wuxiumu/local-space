@@ -1,0 +1,26 @@
+{
+  "kind": "x_tweet",
+  "url": "https://x.com/eternityspring/status/2114569043743318492",
+  "title": "",
+  "published": "2026-10-26 12:05 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "烁皓",
+    "handle": "eternityspring",
+    "url": "https://x.com/eternityspring",
+    "verified": false,
+    "bio": "AI 探索者 ·  独立开发者\nAI视频工作台：https://reelbenchai.com",
+    "followers": 12322
+  },
+  "stats": {
+    "views": 63294,
+    "likes": 965,
+    "retweets": 110,
+    "replies": 38,
+    "bookmarks": 1169,
+    "quotes": 5
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

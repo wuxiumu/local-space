@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" role="img">
+  <title>事件驱动 · 自动干活 · 只留拍板 —— 自建 Agent 自动化中台</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a101f"/>
+      <stop offset="0.55" stop-color="#0e1730"/>
+      <stop offset="1" stop-color="#151032"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0v36" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <rect width="720" height="405" fill="url(#grid)"/>
+  <circle cx="648" cy="36" r="150" fill="url(#halo)"/>
+  <circle cx="60" cy="380" r="120" fill="url(#halo)" opacity="0.6"/>
+  <circle cx="662" cy="58" r="26" fill="none" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <circle cx="662" cy="58" r="38" fill="none" stroke="#22d3ee" stroke-opacity="0.18" stroke-dasharray="4 6"/>
+
+  <text x="48" y="62" font-size="13" fill="#7dd3fc" letter-spacing="2">自建 Agent 自动化中台 · 开源 AIHOT 拿 9000 星</text>
+  <text x="48" y="112" font-size="30" font-weight="700" fill="#f1f5ff">事件驱动 · 自动干活 · 只留拍板</text>
+  <text x="48" y="146" font-size="15" fill="#93a4c8">把任务起点交给信号，把过程交给流水线，只把决策留给自己</text>
+
+  <!-- 流水线：事件 → 中台 → Agent → CI → 批奏折 -->
+  <g>
+    <rect x="48" y="195" width="92" height="40" rx="12" fill="#111c38" stroke="#31446e"/>
+    <rect x="181" y="195" width="92" height="40" rx="12" fill="#13203f" stroke="#22d3ee"/>
+    <rect x="314" y="195" width="92" height="40" rx="12" fill="#111c38" stroke="#31446e"/>
+    <rect x="447" y="195" width="92" height="40" rx="12" fill="#111c38" stroke="#31446e"/>
+    <rect x="580" y="195" width="92" height="40" rx="12" fill="#1c1636" stroke="#8b5cf6"/>
+    <g stroke="#2f6fa3" stroke-width="2">
+      <line x1="146" y1="215" x2="168" y2="215"/>
+      <line x1="279" y1="215" x2="301" y2="215"/>
+      <line x1="412" y1="215" x2="434" y2="215"/>
+      <line x1="545" y1="215" x2="567" y2="215"/>
+    </g>
+    <g fill="#3ea7d6">
+      <polygon points="168,210 168,220 176,215"/>
+      <polygon points="301,210 301,220 309,215"/>
+      <polygon points="434,210 434,220 442,215"/>
+      <polygon points="567,210 567,220 575,215"/>
+    </g>
+    <g font-size="15" fill="#dbe6ff" text-anchor="middle">
+      <text x="94" y="220">事件</text>
+      <text x="227" y="220">中台</text>
+      <text x="360" y="220">Agent</text>
+      <text x="493" y="220">CI</text>
+      <text x="626" y="220">批奏折</text>
+    </g>
+  </g>
+  <!-- 决策回流虚线 -->
+  <path d="M626 235 V258 Q626 264 620 264 H233 Q227 264 227 258 V241" fill="none" stroke="#8b5cf6" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="5 5"/>
+  <polygon points="222,246 232,246 227,238" fill="#8b5cf6" opacity="0.8"/>
+  <text x="426" y="281" font-size="12" fill="#8f86c9" text-anchor="middle">只在真正要拍板时，卡片才回到人这一侧</text>
+
+  <!-- 关键数字 -->
+  <line x1="256" y1="316" x2="256" y2="372" stroke="#26395e"/>
+  <line x1="464" y1="316" x2="464" y2="372" stroke="#26395e"/>
+  <g text-anchor="middle" font-weight="700">
+    <text x="152" y="346" font-size="34" fill="#22d3ee">9000</text>
+    <text x="360" y="346" font-size="34" fill="#a78bfa">298</text>
+    <text x="568" y="346" font-size="34" fill="#34d399">2 分钟</text>
+  </g>
+  <g text-anchor="middle" font-size="12.5" fill="#8fa0c4">
+    <text x="152" y="368">开源 AIHOT star</text>
+    <text x="360" y="368">两周审查 PR · 查出 333 条</text>
+    <text x="568" y="368">提交到上线中位数</text>
+  </g>
+
+  <text x="48" y="392" font-size="11" fill="#5b6b8f">数字均为原作者自述 · X 长文快照整理</text>
+  <text x="672" y="392" font-size="11" fill="#5b6b8f" text-anchor="end">@Khazix0918 · 数字生命卡兹克</text>
+</svg>

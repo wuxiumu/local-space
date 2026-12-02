@@ -1,0 +1,50 @@
+{
+  "request_signals": [
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json title 33字过长，浏览器标签与搜索结果会被截断",
+        "evidence": "site.json \"title\": \"卖 Skills 是风口还是天坑？正确姿势：开源引流，卖服务卖结果\"",
+        "fix": "精简为≤28字的标题，保留核心关键词"
+      },
+      {
+        "problem": "layout.php 缺少 og:title/og:description、favicon、theme-color，且 site.js 同步加载阻塞渲染",
+        "evidence": "views/layout.php <head> 内无 og 标签与 favicon；<script src=\"...\"></script> 无 defer",
+        "fix": "在 head 补 og:type/title/description、favicon、theme-color，script 加 defer"
+      },
+      {
+        "problem": "data/content.json 引用了不存在的站内资源 img/cover.svg",
+        "evidence": "data/content.json \"cover\": \"img/cover.svg\"（站点 assets 下无此文件）",
+        "fix": "移除 hero.cover 字段以避免 404 请求"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"title\": \"卖 Skills 是风口还是天坑？正确姿势：开源引流，卖服务卖结果\"",
+        "replace": "\"title\": \"别裸卖 Skills：开源引流，卖服务卖结果\""
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">\n<?= proto_head_tags($view) ?>",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">\n<?= proto_head_tags($view) ?>"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\" defer></script>"
+      },
+      {
+        "file": "data/content.json",
+        "find": "    \"cover\": \"img/cover.svg\",\n    \"cover_alt\": \"封面图：卖服务 · 卖结果 · 别裸卖 Skill——同一需求下三种生意的几何对照\"",
+        "replace": "    \"cover_alt\": \"封面图：卖服务 · 卖结果 · 别裸卖 Skill——同一需求下三种生意的几何对照\""
+      }
+    ],
+    "site_meta": {
+      "title": "别裸卖 Skills：开源引流，卖服务卖结果",
+      "why": "原标题33字超出浏览器标签与搜索展示安全线，精简后保留核心论点且不改变原意"
+    }
+  }
+}

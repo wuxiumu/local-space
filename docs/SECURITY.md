@@ -9,7 +9,12 @@
 3. **可关闭的鉴权**：`config/auth.php` 存在且 `enabled=true` 时，**所有 API 接口**（`/api/*.php`）强制 HTTP Basic 认证（`password_hash` 存储，不用明文）。页面 HTML 本身不拦截，但数据全部经接口，未授权拿不到任何文件内容。
    - `config/auth.php` 已加入 `.gitignore`，不会提交到仓库；仓库里只有 `auth.example.php`。
 4. **服务隔离**：PHP 内置服务器只绑定本项目 `public/`，以 LaunchDaemon 运行，日志集中在 `logs/`（git 忽略）。
-5. **仓库卫生**：`.gitignore` 排除日志、上传数据、macOS 垃圾文件（`.DS_Store` / `.localized`）和真实认证配置。
+5. **原型站框架（`/p/`）**：站点包在 `sites/`（Web 根之外），只能经 `backend/proto/dispatch.php` 访问。
+   - 站点 id / 视图名 / 接口名走白名单正则；静态文件先 `realpath` 必须落在包内目录，再过扩展名白名单（不含 php / html）。
+   - `site.json`、`views/`、`api/` 源码、`state/`、`data/raw/` 没有路由，HTTP 拿不到；`data/*.json` 只读开放顶层文件。
+   - 站点接口和 `api/changes`（写迭代记录）**没有鉴权**，与文件管理一样仅限可信内网；对外的站不要放可写的接口。
+   - 服务以 root 运行：框架写文件一律原地覆盖，新建的 `state/*.json` 放开为 666，避免 git 跟踪的文件变成 root 所有。
+6. **仓库卫生**：`.gitignore` 排除日志、上传数据、原型站运行时状态（`sites/*/state/*`）、macOS 垃圾文件（`.DS_Store` / `.localized`）和真实认证配置。
 
 ## 使用边界（务必阅读）
 

@@ -1,0 +1,48 @@
+{
+    "id": "ai-management",
+    "title": "AI 管理学",
+    "desc": "Prompt 和 Skill 之后，我们可能都得学一点「AI管理学」：当一个人能指挥海量 Agent，瓶颈不再是智能，而是驾驭智能的人。",
+    "type": "explainer",
+    "version": "0.1.3",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "核心命题",
+            "to": "#thesis"
+        },
+        {
+            "label": "3000 实验",
+            "to": "#fleet"
+        },
+        {
+            "label": "六大能力",
+            "to": "#capabilities"
+        },
+        {
+            "label": "原文全文",
+            "to": "#fulltext"
+        },
+        {
+            "label": "金句",
+            "to": "#quotes"
+        },
+        {
+            "label": "自检",
+            "to": "#selftest"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-longpost",
+        "url": "https://x.com/Khazix0918/status/2127977232861974939",
+        "author": "数字生命卡兹克",
+        "published": "2026-12-02",
+        "fetched": "2026-12-02"
+    }
+}

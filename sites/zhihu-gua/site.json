@@ -1,0 +1,40 @@
+{
+    "id": "zhihu-gua",
+    "title": "知乎吃瓜档案",
+    "desc": "按话题浏览知乎公开讨论，速看回答摘录、阅读本站解读并回到原帖。",
+    "type": "explainer",
+    "version": "0.8.2",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "瓜田",
+            "to": "#topics"
+        },
+        {
+            "label": "声明",
+            "to": "#disclaimer"
+        },
+        {
+            "label": "留言",
+            "to": "#join"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "",
+        "url": "",
+        "author": "",
+        "published": "",
+        "fetched": ""
+    }
+}

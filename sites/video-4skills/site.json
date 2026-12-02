@@ -1,0 +1,52 @@
+{
+    "id": "video-4skills",
+    "title": "AI Agent + 4 Skill 日更视频工作流",
+    "desc": "oil-oil @I_am_oil_oil X 长文解读：年更 300 期的视频工作流——选题打分闭环、写稿不念稿、Oil Studio 后台剪辑、封面分发，附全部开源资源。",
+    "type": "explainer",
+    "version": "0.1.2",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "流水线",
+            "to": "#pipeline"
+        },
+        {
+            "label": "选题闭环",
+            "to": "#plan-loop"
+        },
+        {
+            "label": "写稿",
+            "to": "#script"
+        },
+        {
+            "label": "录剪",
+            "to": "#studio"
+        },
+        {
+            "label": "资源",
+            "to": "#resources"
+        },
+        {
+            "label": "抄作业",
+            "to": "#todo"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-article",
+        "url": "https://x.com/I_am_oil_oil/status/2127980466104070621",
+        "author": "oil-oil @I_am_oil_oil",
+        "published": "2026-12-02",
+        "fetched": "2026-12-02"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "id": "jarvist-post",
+    "title": "闲鱼卖出3000+条AI视频：先接小单别交学费",
+    "desc": "转述报道：闲鱼AI订单增157%，个人单几十至几百元，品牌宣传片每秒200-300元；提醒6000元课程多为免费教程拼凑。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_tweet",
+        "url": "https://x.com/Jarvist719/status/2112958691313934471",
+        "author": "@Jarvist719",
+        "published": "2026-10-22 01:26 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

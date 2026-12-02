@@ -1,0 +1,28 @@
+{
+    "id": "xianyu-sell-results",
+    "title": "闲鱼卖Skill：信息差生意与GPT-6迭代",
+    "desc": "因冷闲鱼副业篇（四）：GPT-6视角下虚拟产品五次迭代；大众skill薄利多销，垂类、workflow、解决方案才值钱。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_article",
+        "url": "https://x.com/yinlrr/status/2096121782063464708",
+        "author": "@yinlrr",
+        "published": "2026-09-05 14:22 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

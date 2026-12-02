@@ -1,0 +1,26 @@
+{
+  "kind": "x_article",
+  "url": "https://x.com/yinlrr/status/2096121782063464708",
+  "title": "因冷丨闲鱼副业篇（四）skill及GPT-6对旧品类影响",
+  "published": "2026-09-05 14:22 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "因冷丨yinlr",
+    "handle": "yinlrr",
+    "url": "https://x.com/yinlrr",
+    "verified": false,
+    "bio": "闲鱼交流群：https://t.me/yinlrrr\n05年 985本丨🇭🇰 翘课香港实习\n00后创一代丨主攻闲鱼副业丨出海\n做人生的价值投资",
+    "followers": 13696
+  },
+  "stats": {
+    "views": 128999,
+    "likes": 305,
+    "retweets": 33,
+    "replies": 21,
+    "bookmarks": 618,
+    "quotes": 4
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本篇含大量平台规则规避与行情判断表述，均为作者个人观点且未经核实，不代表本站立场，请勿作为任何行动依据。本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

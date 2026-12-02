@@ -1,0 +1,52 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 与 content.json 的 title 长达33字，浏览器标签和搜索结果会被截断",
+        "evidence": "site.json \"title\": \"图转视频商单：生成不难，难的是先锁脸 → 锁服装材质 → 再谈运镜\"；content.json hero.title 同",
+        "fix": "将标题精简至28字以内，保留核心关键词「图转视频商单」「锁脸」「锁材质」「运镜」"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、theme-color 及 favicon，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 内仅有 charset、viewport、title、description、css",
+        "fix": "在 <head> 中补充 Open Graph 标签、theme-color meta，并用 proto_url 引用站内已有 CSS 作为占位 favicon（避免404）"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php 底部 <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"title\": \"图转视频商单：生成不难，难的是先锁脸 → 锁服装材质 → 再谈运镜\"",
+        "replace": "\"title\": \"图转视频商单：先锁脸→锁材质→再谈运镜\""
+      },
+      {
+        "file": "data/content.json",
+        "find": "\"title\": \"图转视频商单：生成不难，难的是先锁脸 → 锁服装材质 → 再谈运镜\"",
+        "replace": "\"title\": \"图转视频商单：先锁脸→锁材质→再谈运镜\""
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#1a1a1a\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      }
+    ],
+    "site_meta": {
+      "title": "图转视频商单：先锁脸→锁材质→再谈运镜",
+      "desc": "镜界人像实验室接单经验：客户要的是运镜、表情、同一个人连续5镜不崩；顺序做反就返工到怀疑人生。",
+      "why": "原标题33字超出浏览器标签与搜索展示安全长度，精简后保留全部核心信息；desc微调去掉内部术语感，更贴合公开传播。"
+    }
+  }
+}

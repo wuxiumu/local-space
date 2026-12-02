@@ -1,0 +1,28 @@
+{
+    "id": "slash1sol-blender-animation",
+    "title": "Opus 5.5 + Blender：一晚跑通动画工作室",
+    "desc": "六步流水线：先写 brief，Claude 经 MCP 操作 Blender 建模打关键帧，Poly Haven 布光，Remotion 剪辑，FFmpeg 出片，成片保持可编辑。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_note_tweet",
+        "url": "https://x.com/slash1sol/status/2114484472456397194",
+        "author": "@slash1sol",
+        "published": "2026-10-26 06:29 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

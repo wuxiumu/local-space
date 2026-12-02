@@ -1,0 +1,48 @@
+{
+    "id": "shadow-outfit-skill",
+    "title": "穿搭衣影：影子穿搭图 Skill 解读",
+    "desc": "一张穿搭照变成第一人称「影子平铺图」：效果、用法、完整提示词拆解。",
+    "type": "explainer",
+    "version": "0.1.2",
+    "status": "draft",
+    "created": "2026-12-01",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "解读",
+            "to": "home"
+        },
+        {
+            "label": "效果",
+            "to": "#effect"
+        },
+        {
+            "label": "用法",
+            "to": "#how"
+        },
+        {
+            "label": "提示词",
+            "to": "#prompt"
+        },
+        {
+            "label": "拆解",
+            "to": "#anatomy"
+        },
+        {
+            "label": "验收",
+            "to": "#qc"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-article",
+        "url": "https://x.com/leo_xiaolei/status/2127340311747624974",
+        "author": "刘老板 @leo_xiaolei",
+        "published": "2026-11-30",
+        "fetched": "2026-12-01"
+    }
+}

@@ -1,0 +1,44 @@
+/* video-4skills 主题覆盖：石油橙 + 石墨（终端 / 工作流风）*/
+:root {
+  --bg: #f4f2ef;
+  --paper: #fffdf9;
+  --ink: #26221e;
+  --muted: #6b6157;
+  --line: #e7e0d6;
+  --accent: #c2571b;
+  --accent-dark: #9c451a;
+  --amber: #d97b26;
+  --amber-soft: #fbeedd;
+}
+.topbar { background: rgba(246, 243, 238, .9); }
+
+/* Hero：石墨底 + 终端味 kicker + 数据胶囊（等宽） */
+.hero {
+  position: relative; padding: 34px 26px 30px; margin-top: 28px; overflow: hidden;
+  border: 1px solid #3a332c; border-radius: 24px;
+  background:
+    repeating-linear-gradient(90deg, rgba(217, 123, 38, .05) 0 1px, transparent 1px 56px),
+    repeating-linear-gradient(0deg, rgba(217, 123, 38, .05) 0 1px, transparent 1px 56px),
+    linear-gradient(150deg, #2e2823 0%, #221d18 60%, #3a2c1e 100%);
+  color: #f3ede4;
+}
+.hero-body { padding: 0; }
+.hero-kicker { margin-bottom: 12px; color: #e8a05c; font-family: var(--mono); letter-spacing: .04em; }
+.hero-kicker::before { content: "$ workflow "; color: #b98a5e; }
+.hero-title { color: #fdf8f0; text-wrap: balance; }
+.hero-sub { color: #cfc4b5; }
+.hero-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; padding: 0; font-family: var(--mono); }
+.hero-chips li {
+  padding: 5px 12px; border-radius: 8px; font-size: 12.5px; font-weight: 600;
+  border: 1px solid rgba(232, 160, 92, .4); color: #f0b57a; background: rgba(232, 160, 92, .08);
+}
+.hero .btn-ghost { background: transparent; color: #e9e0d3; border-color: rgba(233, 224, 211, .35); }
+.hero .btn-ghost:hover { border-color: #e8a05c; color: #f0b57a; }
+.hero .btn-primary { background: #e8a05c; color: #2a1d10; }
+.hero .btn-primary:hover { background: #f2b578; }
+
+/* 步骤与卡片：像流水线工位 */
+.step-num { background: linear-gradient(160deg, #c2571b, #7c3a17); }
+.block { border-left: 3px solid rgba(194, 87, 27, .16); }
+.card blockquote { color: #8a4a16; }
+.tags li { background: #f7ecdf; color: #9c6a38; }

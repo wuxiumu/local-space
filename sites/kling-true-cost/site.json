@@ -1,0 +1,28 @@
+{
+    "id": "kling-true-cost",
+    "title": "可灵/即梦实测：30秒成片真实成本翻3-5倍",
+    "desc": "老猫实测：可灵一条 30 秒 1080p 约耗 360 积分（账面 $2–5），抽卡让真实成本是价目表的 3–5 倍；Fiverr 新手单 $10–55，成熟卖家套餐 $75–300+。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_note_tweet",
+        "url": "https://x.com/md852463/status/2114356870898991112",
+        "author": "@md852463",
+        "published": "2026-10-25 22:02 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

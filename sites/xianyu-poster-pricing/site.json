@@ -1,0 +1,28 @@
+{
+    "id": "xianyu-poster-pricing",
+    "title": "闲鱼AI海报首单：39/99/299三档定价拆解",
+    "desc": "Christal.Z 的 0-1 拆解：只卖一个结果（3张24小时交付的门店海报）、写死交付规格、商品页提前回答犹豫、39元换完整案例、人工触达10家门店。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_article",
+        "url": "https://x.com/better_christal/status/2086699340459106631",
+        "author": "@better_christal",
+        "published": "2026-08-10 14:21 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

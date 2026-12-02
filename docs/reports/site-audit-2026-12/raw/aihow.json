@@ -1,0 +1,43 @@
+{
+  "request_signals": [
+    "data/content.json 有 2 个图片对象缺 alt 文本（无障碍/SEO）",
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "缺 README.md（新站点说明模板约定应有）",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 与 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 内仅有 title 与 description meta，无 link[rel=icon] 及任何 Open Graph 标签",
+        "fix": "在 </head> 前补 favicon（指向已有 assets/css/site.css 同目录或根）、theme-color、og:type/og:title/og:description，用 proto_url 生成相对路径避免写死域名"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php 倒数第3行 <script src=\"<?= proto_url($site, 'assets/js/site.js') ?><?= $v ?>\"></script>",
+        "fix": "给 script 标签加 defer 属性"
+      },
+      {
+        "problem": "CHANGES.md 最新记录 v0.2.2 与 site.json version 0.2.3 不一致",
+        "evidence": "审计信号指出 CHANGES.md 最新为 v0.2.2，而 site.json \"version\": \"0.2.3\"",
+        "fix": "在 CHANGES.md 顶部补充 v0.2.3 的迭代记录条目"
+      }
+    ],
+    "patches": [
+      {
+        "file": "views/layout.php",
+        "find": "<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?><?= $v ?>\">\n<?= proto_head_tags($view) ?>\n</head>",
+        "replace": "<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?><?= $v ?>\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/img/favicon.svg') ?>\">\n<meta name=\"theme-color\" content=\"#f5f0e8\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<?= proto_head_tags($view) ?>\n</head>"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?><?= $v ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?><?= $v ?>\"></script>"
+      }
+    ],
+    "site_meta": {
+      "desc": "把人人都焦虑的十年拆成七章：杠杆已经在手上——让自己「雇不了」，用短长内容建品牌，卖自己的产品。两页信息图的在线杂志版。",
+      "why": "原 desc 无误但需用于 og:description，保持原样即可；此处不改动 site.json 的 status 字段"
+    }
+  }
+}

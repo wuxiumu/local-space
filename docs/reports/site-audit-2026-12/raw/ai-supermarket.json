@@ -1,0 +1,52 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 title 31字、desc 125字均超长，浏览器标签与搜索摘要会被截断",
+        "evidence": "site.json \"title\": \"不开发大模型，也能年入过亿？「AI超市」——AI行业的蜜雪冰城\" / \"desc\": \"MX狗哥 @RachidSettas 的饭局转述：把现成 AI 工具按行业打包上架卖给本地老板……多维解读。\"",
+        "fix": "精简 title 至 28 字内、desc 至 110 字内，保留核心比喻与三层漏斗信息"
+      },
+      {
+        "problem": "layout.php 缺少 og:title/og:description/og:type、favicon 与 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 中仅有 charset、viewport、title、description、stylesheet",
+        "fix": "在 description 后补全 Open Graph 标签、favicon 和 theme-color，og:url 因局域网可变主机不加"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php 倒数第三行 <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "    \"title\": \"不开发大模型，也能年入过亿？「AI超市」——AI行业的蜜雪冰城\",",
+        "replace": "    \"title\": \"「AI超市」：不造大模型，也能年入过亿？\","
+      },
+      {
+        "file": "site.json",
+        "find": "    \"desc\": \"MX狗哥 @RachidSettas 的饭局转述：把现成 AI 工具按行业打包上架卖给本地老板——第一层卖工具箱、第二层做行业定制、第三层持续收费，跑通后还能像蜜雪冰城一样连锁复制。本站逐字留档原文，并对数字可信度、适用边界与利益相关方做了多维解读。\",",
+        "replace": "    \"desc\": \"饭局转述：把现成 AI 工具按行业打包卖给本地老板——卖工具箱、做行业定制、持续收费，跑通后像蜜雪冰城一样连锁复制。本站逐字留档并做可信度解读。\","
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'img/cover.svg') ?>\" type=\"image/svg+xml\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\" defer></script>"
+      }
+    ],
+    "site_meta": {
+      "title": "「AI超市」：不造大模型，也能年入过亿？",
+      "desc": "饭局转述：把现成 AI 工具按行业打包卖给本地老板——卖工具箱、做行业定制、持续收费，跑通后像蜜雪冰城一样连锁复制。本站逐字留档并做可信度解读。",
+      "why": "原标题31字、描述125字均超出建议上限，浏览器标签与搜索结果会被截断；精简后保留核心比喻与三层漏斗要点"
+    }
+  }
+}

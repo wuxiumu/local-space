@@ -1,0 +1,26 @@
+{
+  "kind": "x_tweet",
+  "url": "https://x.com/siwusuAI/status/2127699902541246809",
+  "title": "让 AI 每天定时采访我（原推无标题，以作者名留档）",
+  "published": "2026-12-01 17:42 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "斯乌苏",
+    "handle": "siwusuAI",
+    "url": "https://x.com/siwusuAI",
+    "verified": false,
+    "bio": "小红书/抖音：斯乌苏（AI版）\n探索长期个人ip，全网万粉成长中\n金融背景，主业做过行业研究/MKT\n分享 👉 AI｜健康&认知｜我的自媒体笔记",
+    "followers": 1378
+  },
+  "stats": {
+    "views": 25506,
+    "likes": 296,
+    "retweets": 26,
+    "replies": 48,
+    "bookmarks": 324,
+    "quotes": 14
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原推的结构化整理原型：正文逐字保留原文措辞与顺序，解读层均标注「本站分析」；原推含 3 张配图，X 图片 CDN 本机不可达，站内以原文链接代替，图内内容以原推为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md，平台数据为抓取时刻快照。"
+}

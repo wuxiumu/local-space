@@ -1,0 +1,28 @@
+{
+    "id": "jasonyu-x-growth",
+    "title": "一年涨粉6.3万：X 上从起号到变现40万+的完整复盘",
+    "desc": "鱼总的 X 起号一年复盘：涨粉公式、算法权重、定位、冷启动、爆款选题与四条变现路径。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_article",
+        "url": "https://x.com/AI_Jasonyu/status/2104911243739853231",
+        "author": "@AI_Jasonyu",
+        "published": "2026-09-29 20:28 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

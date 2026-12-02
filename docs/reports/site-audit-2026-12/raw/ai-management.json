@@ -1,0 +1,45 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 desc 写死「3000 个 Agent」，内容增长后数字会失真",
+        "evidence": "site.json desc 字段：\"当一个人能指挥 3000 个 Agent，瓶颈不再是智能，而是驾驭智能的人。\"",
+        "fix": "将具体数字替换为泛指表述，避免随内容迭代失真"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 与 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 内仅有 charset、viewport、title、description、stylesheet",
+        "fix": "在 proto_head_tags 前补全 Open Graph meta、favicon link 和 theme-color meta，值从 $site 动态读取，不写死域名"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染",
+        "evidence": "views/layout.php 末行：<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"desc\": \"Prompt 和 Skill 之后，我们可能都得学一点「AI管理学」：当一个人能指挥 3000 个 Agent，瓶颈不再是智能，而是驾驭智能的人。\",",
+        "replace": "\"desc\": \"Prompt 和 Skill 之后，我们可能都得学一点「AI管理学」：当一个人能指挥海量 Agent，瓶颈不再是智能，而是驾驭智能的人。\","
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">\n<?= proto_head_tags($view) ?>",
+        "replace": "<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\" type=\"text/css\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#1a1a2e\">\n<?= proto_head_tags($view) ?>"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\" defer></script>"
+      }
+    ],
+    "site_meta": {
+      "desc": "Prompt 和 Skill 之后，我们可能都得学一点「AI管理学」：当一个人能指挥海量 Agent，瓶颈不再是智能，而是驾驭智能的人。",
+      "why": "原 desc 写死「3000 个」具体数字，站点内容迭代后容易失真，改为泛指更稳健"
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "hero": {
+    "kicker": "提示词与Agent工作流",
+    "title": "Opus 5.5 + Blender + Remotion：一个晚上跑通的动画工作室",
+    "subtitle": "「角色点子 → 可编辑 3D 场景 → 成片」：Claude 干 Blender 的活，你只写 brief。每晚出一条新片。",
+    "cover": "img/cover.svg",
+    "cover_alt": "深色 3D 线框风封面：Brief → Scene → Render → Ship 流水线，one-evening animation studio"
+  },
+  "blocks": [
+    {
+      "id": "takeaways",
+      "type": "cards",
+      "kicker": "先读这里",
+      "title": "这篇的核心",
+      "cards": [
+        {
+          "title": "Brief 先行",
+          "desc": "一个角色、一个场景、一个笑点；分镜和运镜在碰模型之前就要写定。",
+          "tags": [
+            "方法"
+          ]
+        },
+        {
+          "title": "MCP 接线",
+          "desc": "claude mcp add blender uvx mcp-for-blender + install-addon，Claude 在场景里有了眼睛和手。",
+          "tags": [
+            "工具"
+          ]
+        },
+        {
+          "title": "先大形后细节",
+          "desc": "绑定、关键帧、动画交给 Blender 做，先搭大形状再补细节；布光用 Poly Haven 的 CC0 HDRI 和材质。",
+          "tags": [
+            "流程"
+          ]
+        },
+        {
+          "title": "剪辑与出片",
+          "desc": "Remotion（npx skills add remotion-dev/skills）把素材、字幕、音频合成可复用工程；FFmpeg 导出，真人过一遍成片，保留 .blend 以后还能改。",
+          "tags": [
+            "交付"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "type": "cards",
+      "kicker": "值得抄下来",
+      "title": "金句",
+      "cards": [
+        {
+          "quote": "Character idea -> editable 3D scene -> finished film. Claude does the Blender work, you write the brief.",
+          "title": "点子直接变成片",
+          "desc": "译：角色点子 → 可编辑 3D 场景 → 成片；Blender 的活 Claude 干，你只写简报。点评：全篇题眼——人机各归其位，分工比「AI 替代全流程」清晰得多。",
+          "tags": [
+            "分工"
+          ]
+        },
+        {
+          "quote": "One character, one setting, one joke. Shots and camera moves before any mesh.",
+          "title": "分镜先于建模",
+          "desc": "译：一个角色、一个场景、一个笑点，镜头和运镜在碰任何网格之前定稿。点评：范围收敛是「一晚一片」的前提，镜头先行让模型服务于内容。",
+          "tags": [
+            "方法"
+          ]
+        },
+        {
+          "quote": "Big shapes first, details after.",
+          "title": "先大形后细节",
+          "desc": "译：先搭大形状，再补细节。点评：传统 3D 经验在 AI 时代依然成立，也恰好是 AI 建模的正确顺序——错了改起来便宜。",
+          "tags": [
+            "流程"
+          ]
+        },
+        {
+          "quote": "Watch the real MP4, keep the .blend.",
+          "title": "看真片留工程",
+          "desc": "译：看真实导出的 MP4，保留 .blend 工程文件。点评：最容易漏的收尾动作——验收必须人眼过一遍，可编辑的工程留着才改得动。",
+          "tags": [
+            "交付"
+          ]
+        },
+        {
+          "quote": "Brief -> Scene -> Light -> Camera -> Render -> Cut -> Export. Every evening, a new one.",
+          "title": "每晚一条新片",
+          "desc": "译：简报、场景、灯光、镜头、渲染、剪辑、导出，每晚出一条新的。点评：一条清单式产线，每环有专职工具，作者自述一晚跑通。",
+          "tags": [
+            "产线"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1",
+      "type": "richtext",
+      "origin": "original",
+      "paragraphs": [
+        "This is f*cking insane...Claude Opus 5.5 + Blender + Remotion is a one-evening animation studio.",
+        "Character idea -> editable 3D scene -> finished film.",
+        "Claude does the Blender work, you write the brief.",
+        "01 / Brief. One character, one setting, one joke. Shots and camera moves before any mesh.",
+        "02 / Connect. MCP for Blender gives Claude eyes and hands in the scene:",
+        "> claude mcp add blender uvx mcp-for-blender",
+        "> uvx mcp-for-blender install-addon",
+        "https://github.com/ahujasid/mcp-for-blender",
+        "03 / Build. Blender does the rig, keyframes and animation. Big shapes first, details after.",
+        "https://blender.org/features/animation/",
+        "04 / Light. Poly Haven, CC0 HDRIs and materials.",
+        "https://polyhaven.com/license",
+        "05 / Cut. Remotion turns footage, titles and audio into one reusable comp:",
+        "> npx skills add remotion-dev/skills",
+        "https://remotion.dev/docs/ai/skills",
+        "06 / Ship. FFmpeg for the file. Watch the real MP4, keep the .blend.",
+        "https://ffmpeg.org/ffmpeg.html",
+        "Brief -> Scene -> Light -> Camera -> Render -> Cut -> Export. Every evening, a new one.",
+        "Full guide to Opus 5.5 motion work below ↓"
+      ]
+    },
+    {
+      "id": "media-guide",
+      "type": "richtext",
+      "origin": "original",
+      "kicker": "看图不如看片",
+      "title": "原推附演示视频",
+      "paragraphs": [
+        "原推末尾那句「Full guide to Opus 5.5 motion work below ↓」对应一条 1080p 演示视频；X 的视频 CDN 站内不可达，请到「来源与声明」的原推里观看。",
+        "视频直链（需科学上网）：https://video.twimg.com/amplify_video/2114483958054326272/vid/avc1/1920x1080/TUCwPnqVCeZmTHyC.mp4?tag=29"
+      ]
+    },
+    {
+      "id": "interp-brief",
+      "type": "richtext",
+      "origin": "interpret",
+      "kicker": "多维解读 1",
+      "title": "为什么「先写 brief」成立",
+      "paragraphs": [
+        "这条流程的实质是角色分工：把执行交给 Claude，自己留在导演位上。brief 写定的那一刻，镜头语言和笑点就定死了，建模、灯光、动画只是「执行一份已定稿的决策清单」——AI 的失误被限制在执行层，伤不到创意层。",
+        "这和 khazix-agent-platform 的「做决策的模型必须最聪明」是同一个逻辑：站顶端拿主意的要是最强的模型，下游执行才能层层放心地下放。",
+        "也和 opus-jimeng-cli 的「编排交给模型决策」相呼应：目标与边界写清楚之后，中间分几步、每一步用哪个工具，尽可让模型现场判断。",
+        "换句话说，省时间的不是模型的手艺，而是你提前把决策做完了。"
+      ]
+    },
+    {
+      "id": "interp-chain",
+      "type": "steps",
+      "origin": "interpret",
+      "kicker": "多维解读 2",
+      "title": "工程链路拆解",
+      "sub": "五个环节，每个环节都有自己最容易翻车的地方。",
+      "steps": [
+        {
+          "title": "MCP 接线",
+          "desc": "claude mcp add blender uvx mcp-for-blender 并装好 addon，Claude 在场景里有眼睛和手。风险点：MCP 连接稳定性最差，addon 与 Blender 版本必须配套，断线重连后要重新确认场景状态。"
+        },
+        {
+          "title": "建模与动画",
+          "desc": "绑定、关键帧、动画由 Claude 经 MCP 生成，先大形后细节。风险点：Blender 版本差异会让脚本 API 和算子行为变化，版本要锁死；AI 直接改场景，每一步都该顺手存档。"
+        },
+        {
+          "title": "CC0 素材布光",
+          "desc": "Poly Haven 的 HDRI 与材质免费可商用。风险点：商用授权要逐条核对，别处来源的素材不能默认 CC0——版权问题是成片里最难拆的雷。"
+        },
+        {
+          "title": "Remotion 合成",
+          "desc": "装 remotion-dev/skills，把画面、字幕、音频合成一个可复用工程。风险点：工程参数化程度决定下次能不能直接复用；帧率与音画对齐要在这一步核掉。"
+        },
+        {
+          "title": "FFmpeg 导出",
+          "desc": "出真实 MP4，人眼过一遍，保留 .blend。风险点：工程文件是真正的资产，.blend 和 Remotion 工程丢了就等于没有复改能力，归档动作别省。"
+        }
+      ],
+      "tip_label": "稳妥做法",
+      "tip": "每跑通一环就固化一环：先用最丑的小片把链路走通，再回头加精度，不要攒到最后一次性验收。"
+    },
+    {
+      "id": "interp-scope",
+      "type": "richtext",
+      "origin": "interpret",
+      "kicker": "多维解读 3",
+      "title": "适用边界",
+      "paragraphs": [
+        "这是作者自述的一晚实验，样本只有一条推文（约 4000 浏览、97 赞），成片质量以原推视频为准，本站无法替你验证。"
+      ],
+      "bullets": [
+        "复杂角色表演与长叙事仍是瓶颈：一个角色一个笑点很顺，一旦加戏剧冲突或多场景连续性，一晚未必跑得完。",
+        "工具链（mcp-for-blender、Remotion skills、uvx/npx）主要在英文社区流通，国内网络可用性与更新节奏需要自查后再排产。",
+        "「每晚一片」的节奏依赖你能否把 brief 模板化：能模板化就是产线，不能就是一次性玩具。"
+      ]
+    },
+    {
+      "id": "checklist",
+      "type": "checklist",
+      "origin": "interpret",
+      "kicker": "今晚就能做",
+      "title": "今日清单",
+      "items": [
+        "装好 mcp-for-blender：`claude mcp add blender uvx mcp-for-blender` 并安装 addon，先让 Claude 建一个会转的立方体。",
+        "写一份 100 字 brief：一个角色、一个场景、一个笑点，分镜和运镜写在碰模型之前。",
+        "让 Claude 经 MCP 搭出角色与场景，先大形后细节，每步保存 .blend。",
+        "用 Poly Haven 的 CC0 HDRI 打光，顺手核对一次商用授权页。",
+        "用 Remotion 把画面、字幕、音频合成可复用工程。",
+        "FFmpeg 导出 MP4，人眼过一遍成片，归档 .blend 与 Remotion 工程。"
+      ]
+    },
+    {
+      "id": "source",
+      "type": "source",
+      "kicker": "出处",
+      "title": "来源与声明"
+    },
+    {
+      "id": "more",
+      "type": "feedback",
+      "title": "这篇有用吗"
+    }
+  ]
+}

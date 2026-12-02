@@ -1,0 +1,45 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 desc 写死了「8 条铁律」，内容增长后会失真且结尾缺标点",
+        "evidence": "site.json desc 字段：\"...监督悖论与 8 条铁律\"",
+        "fix": "将「8 条」改为泛称「核心铁律」并补上句号"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 和 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 内仅有 charset、viewport、title、description、css 和 proto_head_tags",
+        "fix": "在 description meta 后补充 Open Graph 标签、theme-color 及 favicon 引用（指向已有 CSS 同目录）"
+      },
+      {
+        "problem": "layout.php 底部同步加载 site.js 阻塞页面渲染",
+        "evidence": "views/layout.php 末行：<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"desc\": \"Agent 时代的批判性思维自救指南 —— Addy Osmani 长文中文精读站：认知投降光谱、回车前 6 问、验证闭环、编排税、意图债、监督悖论与 8 条铁律\",",
+        "replace": "\"desc\": \"Agent 时代的批判性思维自救指南 —— Addy Osmani 长文中文精读站：认知投降光谱、回车前 6 问、验证闭环、编排税、意图债、监督悖论与核心铁律。\","
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#1a1a1a\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/favicon.ico') ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script defer src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>"
+      }
+    ],
+    "site_meta": {
+      "desc": "Agent 时代的批判性思维自救指南 —— Addy Osmani 长文中文精读站：认知投降光谱、回车前 6 问、验证闭环、编排税、意图债、监督悖论与核心铁律。",
+      "why": "原 desc 写死「8 条」会随内容迭代失真，且末尾缺句号影响搜索摘要观感"
+    }
+  }
+}

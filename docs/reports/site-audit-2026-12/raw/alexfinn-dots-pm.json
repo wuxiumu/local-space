@@ -1,0 +1,51 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 标题 29 字偏长，浏览器标签与搜索结果会被截断",
+        "evidence": "site.json title: \"别把 ChatGPT Dots 当助理，把它当「项目经理」\"",
+        "fix": "去掉前缀「别把」缩至 25 字，保持原意"
+      },
+      {
+        "problem": "layout.php 缺少 favicon、og:title、og:description、og:type、theme-color，且 site.js 同步加载阻塞渲染",
+        "evidence": "views/layout.php <head> 内无上述标签；<script src=\"...\"></script> 无 defer",
+        "fix": "在 head 中补全 meta 与 link，给 script 加 defer 属性"
+      },
+      {
+        "problem": "data/content.json 中 takeaways 卡片描述里的 GitHub 路径缺 https:// 协议头，属无效站内资源引用",
+        "evidence": "data/content.json cards[3].desc: \"...开源：github.com/finna/project-manager-skill。\"",
+        "fix": "补上 https:// 使其成为可点击的有效链接"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"title\": \"别把 ChatGPT Dots 当助理，把它当「项目经理」\",",
+        "replace": "\"title\": \"ChatGPT Dots 别当助理，当「项目经理」\","
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#0f172a\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\" type=\"text/css\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\" defer></script>"
+      },
+      {
+        "file": "data/content.json",
+        "find": "作者把这套「项目管理预期」打包成 skill 开源：github.com/finna/project-manager-skill。",
+        "replace": "作者把这套「项目管理预期」打包成 skill 开源：https://github.com/finna/project-manager-skill。"
+      }
+    ],
+    "site_meta": {
+      "title": "ChatGPT Dots 别当助理，当「项目经理」",
+      "why": "原标题 29 字超出建议上限，搜索与标签页会截断；精简后保留核心对比关系"
+    }
+  }
+}

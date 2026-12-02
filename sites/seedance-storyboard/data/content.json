@@ -1,0 +1,233 @@
+{
+  "hero": {
+    "kicker": "AI工具实测",
+    "title": "剪映 Web 里的 Seedance 2.5：按秒写分镜，AI 视频像正经制片流程",
+    "subtitle": "AI 视频的老毛病是「改一处全片重抽」。Seedance 2.5 用时间戳提示词和自定义 Skill，把控制与一致性带回单一画布。",
+    "cover": "img/cover.svg",
+    "cover_alt": "深色剪辑台风格封面：预览窗与时间轴刻度铺到 30s，彩色分镜片段按 0-3s、3-8s、8-15s、15-24s、24-30s 排布，主标题「按秒写分镜」。"
+  },
+  "blocks": [
+    {
+      "id": "takeaways",
+      "type": "cards",
+      "kicker": "先读这里",
+      "title": "这篇的核心",
+      "cards": [
+        {
+          "title": "按秒导演",
+          "desc": "支持最长 30 秒原生生成 + timestamp-based prompting，哪一秒什么镜头写明白，多镜头场景更一致。",
+          "tags": [
+            "能力"
+          ]
+        },
+        {
+          "title": "品牌一致性",
+          "desc": "上传参考或与 AI 聊天创建 Custom Skill：记住品牌风格、产品细节、视觉规范、角色外观，跨项目复用、少写重复提示词。",
+          "tags": [
+            "Skills"
+          ]
+        },
+        {
+          "title": "适用场景",
+          "desc": "品牌广告、产品视频、短片、社媒 campaign——能讲完整叙事，不再只能出片段。",
+          "tags": [
+            "场景"
+          ]
+        },
+        {
+          "title": "判断",
+          "desc": "AI 视频的赢家不是会写 prompt 的人，是会控制工作流的人。",
+          "tags": [
+            "结论"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "type": "cards",
+      "origin": "original",
+      "kicker": "原文摘录",
+      "title": "金句",
+      "cards": [
+        {
+          "quote": "You change one thing, and the entire video changes.",
+          "title": "改一处全片变",
+          "desc": "「改一个地方，整条视频都变。」AI 视频的老毛病一句话点破：生成不难，可控才难。全篇的问题意识都从这句起步。",
+          "tags": [
+            "痛点"
+          ]
+        },
+        {
+          "quote": "The winners won't just be people who can write good prompts. They will be creators who know how to control AI workflows.",
+          "title": "控制力才是门槛",
+          "desc": "「赢家不是会写好提示词的人，而是懂得控制 AI 工作流的创作者。」全文的题眼——它把竞争维度从文笔转向流程管理。",
+          "tags": [
+            "结论"
+          ]
+        },
+        {
+          "quote": "The future of AI video is not only about generating impressive clips. It is about control.",
+          "title": "未来的关键是控制",
+          "desc": "「AI 视频的未来不只是生成惊艳片段，而是控制。」两句短打，像宣言也像分镜节奏；论点成立，但证据仍要靠自己的实测补。",
+          "tags": [
+            "判断"
+          ]
+        },
+        {
+          "quote": "After creating the skill once, creators can reuse it across multiple projects.",
+          "title": "建一次跨项目复用",
+          "desc": "「一次建好 Skill，多个项目复用。」品牌方与量产团队最该划线的句子：被摊薄的是反复写提示词的成本。",
+          "tags": [
+            "Skills"
+          ]
+        },
+        {
+          "quote": "Seedance 2.5 moves AI video generation closer to a real production workflow. From idea → storyboard → final video.",
+          "title": "从片段逼近成片",
+          "desc": "「让 AI 视频生成更接近真实制片流程：创意→分镜→成片。」用的正是影视行业的语言——能不能兑现，是留给读者的验证题。",
+          "tags": [
+            "定位"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1",
+      "type": "richtext",
+      "origin": "original",
+      "paragraphs": [
+        "Creating AI videos has always had one big problem:",
+        "You can generate something impressive…",
+        "…but controlling the exact result is still difficult.",
+        "You change one thing, and the entire video changes.",
+        "That’s where Seedance 2.5 X Video Studio feels different.",
+        "It brings more control, consistency, and flexibility into AI video generation — making it easier for creators, marketers, and filmmakers to turn ideas into production-ready videos all on one Infinite Canvas.",
+        "Generate Longer Videos With More Flexibility",
+        "Seedance 2.5 supports:",
+        "Up to 30-second native video generation",
+        "timestamp-based prompting",
+        "More consistent scenes across multiple shots",
+        "This opens possibilities for:",
+        "Brand commercials",
+        "Product videos",
+        "Short films",
+        "Social media campaigns",
+        "Creators can now build complete narratives instead of only short clips.",
+        "Keep Brand Identity Consistent With Custom Skills",
+        "For brands and marketers, consistency is everything.",
+        "Video Studio allows creators to create Custom Skills by uploading references or chatting with AI.",
+        "The AI can remember:",
+        "Brand style",
+        "Product details",
+        "Visual guidelines",
+        "Character appearance",
+        "Storytelling style",
+        "After creating the skill once, creators can reuse it across multiple projects.",
+        "This means fewer repeated prompts and faster content production.",
+        "Why This Matters For Creators",
+        "The future of AI video is not only about generating impressive clips.",
+        "It is about control.",
+        "Creators need tools that help them:",
+        "✅ Create faster",
+        "✅ Maintain consistency",
+        "✅ Edit precisely",
+        "✅ Produce professional-quality content",
+        "Seedance 2.5 moves AI video generation closer to a real production workflow.",
+        "From idea → storyboard → final video.",
+        "All inside one creative environment.",
+        "Final Thoughts",
+        "AI video creation is entering a new phase.",
+        "The winners won't just be people who can write good prompts.",
+        "They will be creators who know how to control AI workflows.",
+        "Seedance 2.5 gives creators the tools to do exactly that.",
+        "Try creating your own AI videos with Seedance 2.5 in CapCut Video Studio.",
+        "#CapCut #VideoStudio #Seedance25 #CapCutai #CapCutDidThat #capcutseedance25 #capcutapp"
+      ],
+      "bullets": [
+        "此处原文有 ApiVideo，地址未给出，见原推。",
+        "此处原文有 ApiVideo，地址未给出，见原推。",
+        "配图（原推 CDN，本机若打不开请到原文看）：https://pbs.twimg.com/media/HQVjNwFa8AAqcAh.jpg",
+        "配图（原推 CDN，本机若打不开请到原文看）：https://pbs.twimg.com/media/HQVjN9tacAAb-X1.jpg"
+      ]
+    },
+    {
+      "id": "media-guide",
+      "type": "richtext",
+      "origin": "original",
+      "kicker": "媒体导读",
+      "title": "原文的 2 段视频与 2 张图各演示了什么",
+      "paragraphs": [
+        "原推内嵌 4 个媒体，抓取快照只留下了 media_id、没拿到视频地址。按它们在原文中的位置说明各自对应的演示语境，实际效果请点开原推查看：",
+        "视频一（media_id 2091186625653182464）紧跟开头「改一处全片变」的痛点陈述——作者用来开场立论：在 Infinite Canvas 单一画布里，生成结果是可以被控制的。",
+        "视频二（media_id 2091186661573222400）放在「Generate Longer Videos」一节末尾——对应本节卖点：30 秒原生生成、时间戳提示词、跨镜头更一致的成片演示。",
+        "图一（media_id 2091186689880551424）在 Custom Skills 一节之后——展示创建 Skill 的界面语境：上传参考或与 AI 聊天，把品牌风格、产品细节固化下来。",
+        "图二（media_id 2091186693537951744）在「Why This Matters For Creators」之后——对应 idea → storyboard → final video 的工作流示意。"
+      ],
+      "bullets": [
+        "原文（视频与图都在原推里）：https://x.com/igus_ai/status/2091547387340767610",
+        "两张配图的 CDN 直链（本机若打不开请到原文看）：https://pbs.twimg.com/media/HQVjNwFa8AAqcAh.jpg 与 https://pbs.twimg.com/media/HQVjN9tacAAb-X1.jpg"
+      ]
+    },
+    {
+      "id": "interpret-directing",
+      "type": "richtext",
+      "origin": "interpret",
+      "kicker": "多维解读 ①",
+      "title": "「按秒导演」到底意味着什么",
+      "paragraphs": [
+        "timestamp-based prompting 对普通用户最大的工作流变化，是提示词从「描述文」变成「时间线脚本」：不再写一段「雨夜、孤独、电影感」，而是写 0-3s 伞面特写下移、3-8s 主角入画、8-15s 镜头拉远带出整条街——每一秒该出现什么，得先想清楚再写。",
+        "这恰是分镜师和剪辑师几十年的习惯：在剪映（CapCut）里，素材、转场和关键帧本来就按秒排在时间轴上；在达芬奇或 Premiere 里，沟通靠时码与分镜表。Seedance 2.5 做的事是让生成端直接接受这套语言——不是剪辑的人去适应 AI 的「抽卡」，而是写提示词的人去适应剪辑台的秒表。",
+        "所以练的重点也跟着变了：不是 prompt 的文学修辞，而是拆镜头的能力——每个区间的主体、机位、动作各写一句，15 秒脚本拆成 3-4 个时间戳区间，基本就能用。原文说「更像真实制片流程」，指的正是这件事。"
+      ]
+    },
+    {
+      "id": "interpret-vendor",
+      "type": "richtext",
+      "origin": "interpret",
+      "kicker": "多维解读 ②",
+      "title": "厂商内容识别",
+      "paragraphs": [
+        "识别信号很直白：文末挂着一整串官方标签 #CapCut #VideoStudio #Seedance25 #CapCutai #CapCutDidThat #capcutseedance25 #capcutapp，通篇没有一处翻车点、没有失败案例，只有「支持、能做、更快」。这不是一篇中立的横评，而是一篇带推广属性的实测（或厂商合作语境下的体验文）。",
+        "这不等于不能参考——能力范围（30 秒、时间戳、Custom Skills、单一画布）和「控制优先于惊艳」的叙事是有效的信息。但请注意两点：功能与价格表述一律以官方页面为准；「多镜头更一致」「专业级质量」这类定性说法，建议用你自己要产出的素材类型亲自验证，而不是照搬他人演示片的效果。"
+      ]
+    },
+    {
+      "id": "interpret-fit",
+      "type": "richtext",
+      "origin": "interpret",
+      "kicker": "多维解读 ③",
+      "title": "什么人值得试",
+      "paragraphs": [
+        "最值得试的是要量产的人：品牌方、电商、内容团队。Custom Skill 记住品牌风格、产品细节、角色外观后跨项目复用，第一次建 Skill 是成本，第二、第三次复用才是收益——省下来的是反复写提示词和对齐风格的时间，这部分对量产团队是真实的。",
+        "一次性玩票的人收益有限：只为抽一条炫酷片段，你并不需要一个可复用的 Skill，也不一定会按秒写分镜，反而多了一道设置流程。这类需求用免费试玩即可判断，不必先谈工作流。",
+        "还有一笔账容易被忽略：Custom Skills 复用最省的时间并没有消失，它转移到了「人该干的活」上——改分镜区间、挑废片、核对品牌规范。AI 接手的是生成，不是判断。这正好回扣原文那句：赢家是懂得控制 AI 工作流的创作者。"
+      ]
+    },
+    {
+      "id": "checklist",
+      "type": "checklist",
+      "origin": "interpret",
+      "kicker": "读完顺手做",
+      "title": "今日清单",
+      "items": [
+        "挑一条你的 15 秒脚本，按 0-3s / 3-8s / 8-15s 写成时间戳分镜：每段一句，写清主体、机位、动作",
+        "试一次 30 秒原生生成，验证原文宣称的「多镜头更一致」在你的题材上是否成立",
+        "建一个锁品牌色的 Custom Skill：上传参考素材，或与 AI 聊天把风格、角色外观定下来",
+        "把这个 Skill 在第二个项目里复用一次，记录省掉了多少重复提示词",
+        "动手前对照 CapCut / Seedance 官方页面核对功能与限制——推广文的表述不做采购依据"
+      ]
+    },
+    {
+      "id": "source",
+      "type": "source",
+      "kicker": "出处",
+      "title": "来源与声明"
+    },
+    {
+      "id": "more",
+      "type": "feedback",
+      "title": "这篇有用吗"
+    }
+  ]
+}

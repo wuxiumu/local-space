@@ -1,0 +1,28 @@
+{
+    "id": "khazix-agent-platform",
+    "title": "自建 Agent 自动化中台：AIHOT 9000 星",
+    "desc": "设计师出身的卡兹克分享整套 Agent 自动化系统：事件中台、rules.json 调度、双 Mac 执行、自建 CI、飞书批奏折。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_article",
+        "url": "https://x.com/Khazix0918/status/2117054043868860521",
+        "author": "@Khazix0918",
+        "published": "2026-11-02 08:39 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

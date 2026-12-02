@@ -1,0 +1,42 @@
+/* sleep-hist-ai 主题覆盖：夜潮蓝 + 月金（哄睡 / 水墨夜色）*/
+:root {
+  --bg: #edf0f9;
+  --paper: #fbfcff;
+  --ink: #1b2440;
+  --muted: #5c6788;
+  --line: #dbe1f0;
+  --accent: #365a9e;
+  --accent-dark: #2a477e;
+  --amber: #a3822f;
+  --amber-soft: #f5efdd;
+}
+.topbar { background: rgba(245, 247, 253, .88); }
+
+/* Hero：夜色渐层标题 + 数据胶囊 */
+.hero {
+  position: relative; padding: 34px 26px 30px; margin-top: 28px;
+  border: 1px solid var(--line); border-radius: 24px;
+  background:
+    radial-gradient(120% 160% at 88% -20%, rgba(250, 244, 220, .9) 0%, rgba(250, 244, 220, 0) 42%),
+    linear-gradient(155deg, #232f52 0%, #1b2440 55%, #2c3c6d 100%);
+  color: #eef1fa;
+}
+.hero-body { padding: 0; }
+.hero-kicker { color: #dcb968; margin-bottom: 12px; }
+.hero-kicker::before { content: "🌙 "; }
+.hero-title { color: #f7f9ff; text-wrap: balance; }
+.hero-sub { color: #b9c4e2; }
+.hero-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; padding: 0; }
+.hero-chips li {
+  padding: 5px 13px; border-radius: 999px; font-size: 13px; font-weight: 600;
+  border: 1px solid rgba(220, 185, 104, .45); color: #ecd9a0; background: rgba(220, 185, 104, .08);
+}
+.hero .btn-ghost { background: transparent; color: #dfe6f8; border-color: rgba(223, 230, 248, .35); }
+.hero .btn-ghost:hover { border-color: #dcb968; color: #ecd9a0; }
+.hero .btn-primary { background: #dcb968; color: #24304f; }
+.hero .btn-primary:hover { background: #e8c87c; }
+
+/* 步骤与卡片：夜色小细节 */
+.step-num { background: linear-gradient(160deg, #365a9e, #1b2440); }
+.card blockquote { color: #274a86; }
+.block { border-top: 3px solid rgba(54, 90, 158, .18); }

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="深色摄影棚风封面：三节顺序锁链 脸 → 服装材质 → 运镜，大标题 顺序不能反">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1016"/>
+      <stop offset="1" stop-color="#161c28"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e8b04b" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#e8b04b" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#e8b04b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vign" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5e9cf" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#f5e9cf" stop-opacity="0"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8b04b"/>
+    </marker>
+  </defs>
+
+  <!-- 摄影棚底 -->
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <!-- 顶灯光锥 -->
+  <polygon points="336,0 384,0 620,405 100,405" fill="url(#cone)"/>
+  <circle cx="360" cy="8" r="150" fill="url(#lamp)"/>
+  <!-- 地面光圈 -->
+  <ellipse cx="360" cy="330" rx="300" ry="52" fill="#e8b04b" opacity="0.05"/>
+  <rect width="720" height="405" fill="url(#vign)"/>
+  <!-- 上下胶片齿孔 -->
+  <g fill="#000000" opacity="0.45">
+    <rect x="24" y="10" width="22" height="10" rx="2"/><rect x="86" y="10" width="22" height="10" rx="2"/><rect x="148" y="10" width="22" height="10" rx="2"/>
+    <rect x="550" y="10" width="22" height="10" rx="2"/><rect x="612" y="10" width="22" height="10" rx="2"/><rect x="674" y="10" width="22" height="10" rx="2"/>
+    <rect x="24" y="385" width="22" height="10" rx="2"/><rect x="86" y="385" width="22" height="10" rx="2"/><rect x="148" y="385" width="22" height="10" rx="2"/>
+    <rect x="550" y="385" width="22" height="10" rx="2"/><rect x="612" y="385" width="22" height="10" rx="2"/><rect x="674" y="385" width="22" height="10" rx="2"/>
+  </g>
+
+  <!-- 标题区 -->
+  <text x="60" y="86" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" letter-spacing="6" fill="#e8b04b">图转视频商单 · 镜界人像实验室</text>
+  <text x="58" y="152" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="58" font-weight="700" letter-spacing="4" fill="#f5f2ea">顺序不能反</text>
+  <rect x="62" y="170" width="96" height="4" fill="#e8b04b"/>
+  <text x="60" y="206" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" fill="#9aa4b5">先锁脸，再锁服装材质，最后才谈运镜</text>
+
+  <!-- 三节顺序锁链（每节三层同心圆） -->
+  <g>
+    <line x1="216" y1="286" x2="298" y2="286" stroke="#e8b04b" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="422" y1="286" x2="504" y2="286" stroke="#e8b04b" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <g transform="translate(160,286)">
+      <circle r="46" fill="none" stroke="#e8b04b" stroke-width="3"/>
+      <circle r="34" fill="none" stroke="#e8b04b" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7"/>
+      <circle r="22" fill="#e8b04b" opacity="0.14"/>
+      <text y="7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#f5f2ea">脸</text>
+      <text y="70" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#9aa4b5">① 先锁最不稳</text>
+    </g>
+    <g transform="translate(360,286)">
+      <circle r="46" fill="none" stroke="#e8b04b" stroke-width="3"/>
+      <circle r="34" fill="none" stroke="#e8b04b" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7"/>
+      <circle r="22" fill="#e8b04b" opacity="0.14"/>
+      <text y="7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#f5f2ea">材质</text>
+      <text y="70" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#9aa4b5">② 再锁服装</text>
+    </g>
+    <g transform="translate(560,286)">
+      <circle r="46" fill="none" stroke="#e8b04b" stroke-width="3"/>
+      <circle r="34" fill="none" stroke="#e8b04b" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7"/>
+      <circle r="22" fill="#e8b04b" opacity="0.14"/>
+      <text y="7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#f5f2ea">运镜</text>
+      <text y="70" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="14" fill="#9aa4b5">③ 最后才谈</text>
+    </g>
+  </g>
+</svg>

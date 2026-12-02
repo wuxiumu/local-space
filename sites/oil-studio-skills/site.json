@@ -1,0 +1,48 @@
+{
+    "id": "oil-studio-skills",
+    "title": "Oil Studio + GitHub Skill 自动化视频工作流实操",
+    "desc": "Soutine_sayno 推荐位深度解读：oil-oil 的自动化视频工作流，逐仓库核对 Oil Studio 及多个 MIT 开源 Skill 的能力与命令，附可照抄的实操步骤、费用与风险清单。",
+    "type": "explainer",
+    "version": "0.3.1",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "拆解",
+            "to": "#mechanism"
+        },
+        {
+            "label": "资源盘点",
+            "to": "#repos"
+        },
+        {
+            "label": "实操",
+            "to": "#guide-pre"
+        },
+        {
+            "label": "边界风险",
+            "to": "#risk"
+        },
+        {
+            "label": "清单",
+            "to": "#todo"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-status",
+        "url": "https://x.com/Soutine_sayno/status/2127999099291013524",
+        "author": "Soutine 刘可爱 @Soutine_sayno",
+        "published": "2026-12-02",
+        "fetched": "2026-12-02"
+    }
+}

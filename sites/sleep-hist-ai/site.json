@@ -1,0 +1,48 @@
+{
+    "id": "sleep-hist-ai",
+    "title": "AI 哄睡视频 · 四步复刻流程",
+    "desc": "木马人 @cnyzgkc X 长文解读：年入 70 万美元的 AI 历史哄睡视频怎么做——选故事、写稿、Seed Audio 1.5 生成声音（附六要素提示词模板）、配图合成。",
+    "type": "explainer",
+    "version": "0.1.2",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "案例",
+            "to": "#cases"
+        },
+        {
+            "label": "四步流程",
+            "to": "#pipeline"
+        },
+        {
+            "label": "声音模板",
+            "to": "#sound-prompt"
+        },
+        {
+            "label": "延伸玩法",
+            "to": "#play"
+        },
+        {
+            "label": "复刻清单",
+            "to": "#todo"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-article",
+        "url": "https://x.com/cnyzgkc/status/2127947015338467511",
+        "author": "木马人 @cnyzgkc",
+        "published": "2026-12-02",
+        "fetched": "2026-12-02"
+    }
+}

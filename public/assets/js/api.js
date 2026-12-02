@@ -1,4 +1,4 @@
-// 统一的前端 API 封装（后端入口：/api/file.php、/api/upload.php、/api/ip.php）
+// 统一的前端 API 封装（后端入口：/api/file.php、/api/upload.php、/api/ip.php、/api/proto.php）
 // 每次请求的耗时实时刷新右上角 ⚡ 角标
 (function () {
   function tick(start) {
@@ -57,6 +57,13 @@
       const t0 = performance.now();
       try {
         const res = await fetch('/api/ip.php');
+        return await res.json();
+      } finally { tick(t0); }
+    },
+    async protoList() {
+      const t0 = performance.now();
+      try {
+        const res = await fetch('/api/proto.php?action=list');
         return await res.json();
       } finally { tick(t0); }
     },

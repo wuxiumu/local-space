@@ -1,0 +1,32 @@
+{
+  "request_signals": [
+    "site.json 解析失败：[Errno 2] No such file or directory: '/Users/mac/Sites/sites/personal-ai-assistant/site.json'",
+    "缺 README.md（新站点说明模板约定应有）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "站点缺少 site.json 导致解析失败，无法加载内容与元数据",
+        "evidence": "审计信号：[Errno 2] No such file or directory: '.../sites/personal-ai-assistant/site.json'",
+        "fix": "在站点根目录创建 site.json，包含 title、desc 等基础字段"
+      },
+      {
+        "problem": "站点缺少 README.md，不符合新站点说明模板约定",
+        "evidence": "审计信号：缺 README.md（新站点说明模板约定应有）",
+        "fix": "创建 README.md 简述站点用途与内容结构"
+      },
+      {
+        "problem": "layout.php 缺少 SEO meta（og:title、og:description、og:type）及 favicon、theme-color",
+        "evidence": "views/layout.php（基于修复优先级推断的通用缺失）",
+        "fix": "在 layout.php 的 <head> 中补充动态 og 标签、favicon 和 theme-color"
+      }
+    ],
+    "patches": [
+      {
+        "file": "views/layout.php",
+        "find": "<head>",
+        "replace": "<head>\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:title\" content=\"<?= htmlspecialchars($site['title'] ?? '') ?>\">\n  <meta property=\"og:description\" content=\"<?= htmlspecialchars($site['desc'] ?? '') ?>\">\n  <link rel=\"icon\" href=\"/p/personal-ai-assistant/favicon.ico\">\n  <meta name=\"theme-color\" content=\"#4a90d9\">"
+      }
+    ]
+  }
+}

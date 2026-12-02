@@ -1,0 +1,26 @@
+{
+  "kind": "x_article",
+  "url": "https://x.com/AI_Jasonyu/status/2104911243739853231",
+  "title": "一年涨粉6.3万，我在推特上做AI自媒体从起号到变现40万+的复盘",
+  "published": "2026-09-29 20:28 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "鱼总聊AI",
+    "handle": "AI_Jasonyu",
+    "url": "https://x.com/AI_Jasonyu",
+    "verified": false,
+    "bio": "👋 AI & 出海& Saas & APP & 海外手机卡eSIM实操干货分享 📈 8年产品经验 | 单款产品营收 $200k+ （全自然流量 ）💻 代表作：@PaywallPro1 付费墙Agent：http://www.paywallpro.app 🍼 2胎爸爸 | 私信聊合作/咨询：jasonyu110",
+    "followers": 76541
+  },
+  "stats": {
+    "views": 361041,
+    "likes": 914,
+    "retweets": 114,
+    "replies": 127,
+    "bookmarks": 1671,
+    "quotes": 109
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

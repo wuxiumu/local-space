@@ -1,0 +1,26 @@
+{
+  "kind": "x_article",
+  "url": "https://x.com/I_am_oil_oil/status/2127980466104070621",
+  "title": "不用手动剪片，年更 300 多期：我用 AI Agent + 4 个 Skill 搭的视频工作流（完整图文版）",
+  "article_url": "https://x.com/i/article/2127964510795538432",
+  "published": "2026-12-02 12:17 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "oil-oil",
+    "handle": "I_am_oil_oil",
+    "url": "https://x.com/I_am_oil_oil",
+    "bio": "Building AI products. Product × Frontend. Practical AI · Product Design · Engineering",
+    "followers": 11735
+  },
+  "stats": {
+    "views": 2236,
+    "likes": 31,
+    "retweets": 0,
+    "replies": 4,
+    "quotes": 2,
+    "bookmarks": 57
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原长文的结构化整理原型：流程、数字与工具名均以原文为准；原文完整快照留存 data/raw/（X 图片 CDN 本机不可达，故未镜像原图，文中数据点可回原文配图核对）。"
+}

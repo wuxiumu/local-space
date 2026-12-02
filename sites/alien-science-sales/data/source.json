@@ -1,0 +1,26 @@
+{
+  "kind": "x_article",
+  "url": "https://x.com/yhslgg/status/2128000874563924368",
+  "title": "外星人科普视频带货实操教程：一个外星人陪你唠科普，唠着唠着把牙膏卖了",
+  "article_url": "https://x.com/i/article/2127999811144273920",
+  "published": "2026-12-02 13:38 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "老杨啊 | AI产品商业化",
+    "handle": "yhslgg",
+    "url": "https://x.com/yhslgg",
+    "bio": "15+ 年创业老炮，专拆 AI 时代的产品和生意",
+    "followers": 30495
+  },
+  "stats": {
+    "views": 600,
+    "likes": 4,
+    "retweets": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 6
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原长文的结构化整理原型：步骤、提示词要求、价格与坑均以原文为准；原文提示词全文在配图中（X 图片 CDN 本机不可达），本站整理的是文字可见部分与结构要求。完整快照留存 data/raw/。"
+}

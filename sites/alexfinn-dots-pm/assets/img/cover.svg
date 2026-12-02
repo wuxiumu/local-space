@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="Project Manager, not Assistant">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1220"/>
+      <stop offset="1" stop-color="#151d33"/>
+    </linearGradient>
+    <linearGradient id="hub" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3f6e"/>
+      <stop offset="1" stop-color="#1b2848"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4f8cff"/>
+    </marker>
+    <style>
+      text { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", Arial, sans-serif; }
+      .node { fill: #141d33; stroke: #2e3f63; stroke-width: 1.5; rx: 12; }
+      .nt   { fill: #d7e1f5; font-size: 15px; font-weight: 600; }
+      .ns   { fill: #7d8bab; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <g stroke="#22304f" stroke-width="1">
+    <line x1="0" y1="135" x2="720" y2="135" opacity="0.5"/>
+    <line x1="0" y1="340" x2="720" y2="340" opacity="0.5"/>
+  </g>
+
+  <!-- headline -->
+  <text x="48" y="62" fill="#8fa2c8" font-size="14" letter-spacing="3">ALEX FINN · CHATGPT DOTS</text>
+  <text x="48" y="98" fill="#f2f5fb" font-size="32" font-weight="700">Project Manager, not Assistant</text>
+
+  <!-- links: hub (238,242) -> workers -->
+  <g fill="none" stroke="#4f8cff" stroke-width="1.8" opacity="0.85">
+    <path d="M312 216 C 380 180, 400 160, 452 152" marker-end="url(#arrow)"/>
+    <path d="M316 242 C 380 242, 396 240, 452 236" marker-end="url(#arrow)"/>
+    <path d="M312 268 C 380 300, 396 316, 452 320" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="none" stroke="#33b98a" stroke-width="1.8" stroke-dasharray="5 5" opacity="0.9">
+    <path d="M238 190 C 250 150, 320 128, 400 122 C 470 118, 520 128, 560 138" marker-end="url(#arrow)"/>
+  </g>
+  <text x="474" y="228" fill="#5f7196" font-size="11">每步先测试</text>
+  <text x="452" y="112" fill="#33b98a" font-size="11">进展写回</text>
+
+  <!-- hub node -->
+  <rect x="118" y="206" width="196" height="76" rx="16" fill="url(#hub)" stroke="#5b8cff" stroke-width="2"/>
+  <circle cx="146" cy="244" r="9" fill="none" stroke="#7fa8ff" stroke-width="2"/>
+  <circle cx="146" cy="244" r="3" fill="#7fa8ff"/>
+  <text x="168" y="238" fill="#ffffff" font-size="19" font-weight="700">Dot 中枢</text>
+  <text x="168" y="262" fill="#9db1da" font-size="12">派活 · 盯梢 · 验收 · 汇报</text>
+
+  <!-- worker nodes -->
+  <g>
+    <rect x="456" y="128" width="216" height="50" rx="12" class="node"/>
+    <circle cx="480" cy="153" r="6" fill="#4f8cff"/>
+    <text x="498" y="150" class="nt">线程 · 做游戏</text>
+    <text x="498" y="167" class="ns">goal → step → test</text>
+
+    <rect x="456" y="212" width="216" height="50" rx="12" class="node"/>
+    <circle cx="480" cy="237" r="6" fill="#4f8cff"/>
+    <text x="498" y="234" class="nt">线程 · 商业方案</text>
+    <text x="498" y="251" class="ns">goal → step → test</text>
+
+    <rect x="456" y="296" width="216" height="50" rx="12" class="node"/>
+    <circle cx="480" cy="321" r="6" fill="#4f8cff"/>
+    <text x="498" y="318" class="nt">线程 · 演示稿</text>
+    <text x="498" y="335" class="ns">goal → step → test</text>
+  </g>
+
+  <!-- space board -->
+  <g transform="translate(118 316)">
+    <rect x="0" y="0" width="196" height="50" rx="12" fill="#12251f" stroke="#2f7d5c" stroke-width="1.5"/>
+    <rect x="16" y="14" width="20" height="20" rx="5" fill="none" stroke="#33b98a" stroke-width="2"/>
+    <path d="M20 24 l4 4 l8 -9" fill="none" stroke="#33b98a" stroke-width="2"/>
+    <text x="48" y="26" fill="#c9f0df" font-size="14" font-weight="600">ChatGPT Space</text>
+    <text x="48" y="41" fill="#6fa98d" font-size="11">全局看板 · 随时查</text>
+  </g>
+  <g fill="none" stroke="#33b98a" stroke-width="1.8" opacity="0.9">
+    <path d="M216 282 C 216 296, 216 302, 216 312" marker-end="url(#arrow)"/>
+  </g>
+
+  <text x="48" y="386" fill="#5f7196" font-size="12">「The strength of ChatGPT is its harness.」 — 一个中枢，同时推进多个项目线程</text>
+</svg>

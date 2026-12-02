@@ -1,0 +1,28 @@
+{
+    "id": "jimeng-480p-first",
+    "title": "即梦样片模式实测：480P 试错省 66%",
+    "desc": "袋鼠帝实测 Seedance 2.5 样片模式：480P 样片 270 积分 vs 1080P 直出 1920；先草稿后升清，单条实测省约 530 元（66%），附 3 组对比 Case。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_article",
+        "url": "https://x.com/aikangarooking/status/2106940509499584569",
+        "author": "@aikangarooking",
+        "published": "2026-10-05 10:52 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

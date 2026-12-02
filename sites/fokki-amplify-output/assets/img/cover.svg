@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="用 AI 的三种人：Skipper、User、Operator 三级上升阶梯，省时间 × 放大产出">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1220"/>
+      <stop offset="1" stop-color="#131c2e"/>
+    </linearGradient>
+    <linearGradient id="s3g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e6fb7"/>
+      <stop offset="1" stop-color="#1d4f86"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7cc4ff"/>
+    </marker>
+  </defs>
+
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+    <!-- 标题区 -->
+    <text x="56" y="56" font-size="13" letter-spacing="2.5" fill="#7d8aa3">HOW PEOPLE ACTUALLY MAKE MONEY WITH AI</text>
+    <text x="56" y="100" font-size="34" font-weight="700" fill="#f0f4fa">用 AI 的三种人</text>
+    <text x="248" y="100" font-size="17" fill="#9fb0c8">同样的工具，不同的结果</text>
+
+    <!-- 阶梯 -->
+    <line x1="40" y1="346" x2="692" y2="346" stroke="#2a3550" stroke-width="1.5"/>
+
+    <rect x="60" y="290" width="170" height="56" rx="8" fill="#1c2740"/>
+    <text x="145" y="315" font-size="15" font-weight="600" fill="#c3cfe2" text-anchor="middle">Type 1 · Skipper</text>
+    <text x="145" y="335" font-size="12.5" fill="#7d8aa3" text-anchor="middle">观望 · $0</text>
+
+    <rect x="230" y="236" width="170" height="110" rx="8" fill="#233a5c"/>
+    <text x="315" y="262" font-size="15" font-weight="600" fill="#d3e0f2" text-anchor="middle">Type 2 · User</text>
+    <text x="315" y="282" font-size="12.5" fill="#9fb0c8" text-anchor="middle">省时间 · $200–500</text>
+    <text x="315" y="306" font-size="12" fill="#7d8aa3" text-anchor="middle">单次使用 · 不复利</text>
+
+    <rect x="400" y="182" width="212" height="164" rx="8" fill="url(#s3g)"/>
+    <text x="506" y="212" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Type 3 · Operator</text>
+    <text x="506" y="234" font-size="13" fill="#cfe6ff" text-anchor="middle">放大产出 · $1K–10K+</text>
+    <text x="506" y="258" font-size="12.5" fill="#a9c9ec" text-anchor="middle">万物皆 workflow</text>
+
+    <!-- 上升箭头 -->
+    <polyline points="145,278 315,222 470,166" fill="none" stroke="#7cc4ff" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+    <text x="392" y="196" font-size="12" fill="#7cc4ff">产出 ×N</text>
+
+    <!-- 底部标语 -->
+    <text x="56" y="384" font-size="21" font-weight="700" fill="#7cc4ff">省时间 × 放大产出</text>
+    <text x="270" y="384" font-size="14" fill="#9fb0c8">—— 钱在倍数那一侧，对手是把 AI 变成系统的人</text>
+  </g>
+</svg>

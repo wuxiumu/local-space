@@ -1,0 +1,26 @@
+{
+  "kind": "x_note_tweet",
+  "url": "https://x.com/Bigwave521/status/2123999019102011437",
+  "title": "",
+  "published": "2026-11-21 12:36 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "王大浪 🌊",
+    "handle": "Bigwave521",
+    "url": "https://x.com/Bigwave521",
+    "verified": false,
+    "bio": "AI➕跨境00后创业者丨跨境知识产权平台「大浪」Founder丨小红书博主 全网15w➕粉📈分享创业、AI自媒体、Web3等搞钱日常~",
+    "followers": 7535
+  },
+  "stats": {
+    "views": 59684,
+    "likes": 765,
+    "retweets": 86,
+    "replies": 98,
+    "bookmarks": 1100,
+    "quotes": 29
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "原清单将本条标记为「不相关」，本站仅作留档式整理。「10w 粉、月入 10w+」等数字均为作者自述，未经独立核实。本站为原推的结构化整理原型：正文尽量保留原文措辞与分节顺序；X 图片/视频 CDN 本机不可达，站内以原文链接代替配图；平台数据以抓取时刻快照为准。完整原始响应留档 data/raw/tweet.json，提取稿 data/raw/article.md。"
+}

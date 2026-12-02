@@ -1,0 +1,52 @@
+{
+    "id": "muse-video-guide",
+    "title": "一张对标图 + 一段广告词，让 Muse 直接出带货视频",
+    "desc": "X 长文实测拆解：AI 猫主播 30 秒带货视频的两条制作路线（多 AI 调度 vs Muse 单干）、踩坑清单与全套可复制提示词。",
+    "type": "explainer",
+    "version": "1.0.1",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "路线 A",
+            "to": "#route-a"
+        },
+        {
+            "label": "路线 B",
+            "to": "#route-b"
+        },
+        {
+            "label": "10 个坑",
+            "to": "#pitfalls"
+        },
+        {
+            "label": "怎么选",
+            "to": "#compare"
+        },
+        {
+            "label": "模板",
+            "to": "#templates"
+        },
+        {
+            "label": "来源",
+            "to": "#source"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-article",
+        "url": "https://x.com/Kainative/status/2127584703163056352",
+        "author": "大宇 @Kainative",
+        "published": "2026-12-01",
+        "fetched": "2026-12-02 via api.fxtwitter.com（scripts/fetch_link.sh）"
+    }
+}

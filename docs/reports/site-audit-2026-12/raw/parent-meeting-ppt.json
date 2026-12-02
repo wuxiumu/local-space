@@ -1,0 +1,57 @@
+{
+  "request_signals": [
+    "data/content.json 有 14 个图片对象缺 alt 文本（无障碍/SEO）",
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 与 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <head> 内仅有 title 和 description meta，无 open graph 标签、无 favicon link、无 theme-color meta",
+        "fix": "在 <head> 中补入 og:type/og:title/og:description、theme-color 及 favicon（引用站内已有 img/infographic.svg）"
+      },
+      {
+        "problem": "site.js 同步加载阻塞首屏渲染，且文件首行注释误写为「穿搭衣影解读站」与本站家长会 PPT 主题不符",
+        "evidence": "views/layout.php 第53行 <script src=\"...\"></script>；assets/js/site.js 第1行 // 穿搭衣影解读站交互",
+        "fix": "给 script 标签加 defer 属性；修正 site.js 首行注释文案"
+      },
+      {
+        "problem": "data/content.json gallery 图片对象缺 alt 文本（无障碍），且 site.json title「3 万份」与正文实际数字「3.1 万份」不一致",
+        "evidence": "data/content.json what-evidence items 如 {\"src\":\"media/profile-6695-fans.jpg\",\"caption\":\"作者主页：6,695 粉\"} 无 alt 字段；site.json title 写「3 万份」而 hero.title 及 cards 均写「3.1 万份」",
+        "fix": "为 gallery 图片补 alt 字段（取 caption 值）；将 site.json title 中的 3 万改为 3.1 万"
+      }
+    ],
+    "patches": [
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#1a3c5e\">\n<link rel=\"icon\" type=\"image/svg+xml\" href=\"<?= proto_url($site, 'img/infographic.svg') ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\" defer></script>"
+      },
+      {
+        "file": "assets/js/site.js",
+        "find": "// 穿搭衣影解读站交互：复制提示词 / 对比滑块 / 图片放大 / 验收清单 / 点赞与留言 / 导航高亮",
+        "replace": "// 家长会 PPT 案例拆解站交互：复制提示词 / 图片放大 / 导航高亮"
+      },
+      {
+        "file": "data/content.json",
+        "find": "        {\n          \"src\": \"media/profile-6695-fans.jpg\",\n          \"caption\": \"作者主页：6,695 粉\"\n        },\n        {\n          \"src\": \"media/shop-64k-sold.jpg\",\n          \"caption\": \"店铺已售 6.4 万\"\n        },\n        {\n          \"src\": \"media/ppt-31k-sold.png\",\n          \"caption\": \"家长会 PPT 已售 3.1 万+\"\n        },\n        {\n          \"src\": \"media/shop-sort-by-sales.jpg\",\n          \"caption\": \"店铺按销量排序\"\n        },\n        {\n          \"src\": \"media/top3-products.jpg\",\n          \"caption\": \"三个主力品：家长会、期末评语、主题班会\"\n        },\n        {\n          \"src\": \"media/timing-node.jpg\",\n          \"caption\": \"一个 9.9 的 PPT 卖到 30 万，靠吃透时间节点\"\n        }",
+        "replace": "        {\n          \"src\": \"media/profile-6695-fans.jpg\",\n          \"alt\": \"作者主页：6,695 粉\",\n          \"caption\": \"作者主页：6,695 粉\"\n        },\n        {\n          \"src\": \"media/shop-64k-sold.jpg\",\n          \"alt\": \"店铺已售 6.4 万\",\n          \"caption\": \"店铺已售 6.4 万\"\n        },\n        {\n          \"src\": \"media/ppt-31k-sold.png\",\n          \"alt\": \"家长会 PPT 已售 3.1 万+\",\n          \"caption\": \"家长会 PPT 已售 3.1 万+\"\n        },\n        {\n          \"src\": \"media/shop-sort-by-sales.jpg\",\n          \"alt\": \"店铺按销量排序\",\n          \"caption\": \"店铺按销量排序\"\n        },\n        {\n          \"src\": \"media/top3-products.jpg\",\n          \"alt\": \"三个主力品：家长会、期末评语、主题班会\",\n          \"caption\": \"三个主力品：家长会、期末评语、主题班会\"\n        },\n        {\n          \"src\": \"media/timing-node.jpg\",\n          \"alt\": \"一个 9.9 的 PPT 卖到 30 万，靠吃透时间节点\",\n          \"caption\": \"一个 9.9 的 PPT 卖到 30 万，靠吃透时间节点\"\n        }"
+      },
+      {
+        "file": "site.json",
+        "find": "\"title\": \"一份 9.9 元的家长会 PPT，卖了 3 万份\"",
+        "replace": "\"title\": \"一份 9.9 元的家长会 PPT，卖了 3.1 万份\""
+      }
+    ],
+    "site_meta": {
+      "title": "一份 9.9 元的家长会 PPT，卖了 3.1 万份",
+      "why": "原标题写 3 万份，但正文 hero.title、cards 数据均为 3.1 万份，需统一数字避免内容不一致"
+    }
+  }
+}

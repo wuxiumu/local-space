@@ -1,0 +1,28 @@
+{
+    "id": "riona-post",
+    "title": "Rion Wu：AgentKey 让 Codex 查到闲鱼热门虚拟商品",
+    "desc": "带推广属性的工具推文：称 AgentKey（登顶 Product Hunt 日榜）给 Agent 接上「API 超市」——59 个服务 1000+ 接口一个 key，可查闲鱼/推特/抖音热榜/加密行情。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_note_tweet",
+        "url": "https://x.com/rionaifantasy/status/2078048123423957052",
+        "author": "@rionaifantasy",
+        "published": "2026-07-17 17:24 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

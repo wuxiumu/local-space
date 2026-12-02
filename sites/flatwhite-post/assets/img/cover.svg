@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="把涂鸦变成动画 · 39 元一个：蜡笔涂鸦风格的歪扭小猫与播放键">
+  <defs>
+    <!-- 蜡笔抖动：湍流位移让线条像手绘般不平滑 -->
+    <filter id="crayon" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/>
+    </filter>
+    <filter id="crayon-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="21" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/>
+    </filter>
+  </defs>
+
+  <!-- 纸面底色 -->
+  <rect width="720" height="405" fill="#FBF5EA"/>
+  <!-- 纸面细噪点 -->
+  <g fill="#E4D9C3">
+    <circle cx="86" cy="52" r="1.6"/><circle cx="640" cy="78" r="1.4"/><circle cx="120" cy="352" r="1.5"/>
+    <circle cx="596" cy="336" r="1.3"/><circle cx="330" cy="40" r="1.2"/><circle cx="46" cy="210" r="1.4"/>
+    <circle cx="678" cy="220" r="1.3"/><circle cx="380" cy="372" r="1.4"/>
+  </g>
+
+  <!-- 手绘外框 -->
+  <rect x="18" y="18" width="684" height="369" rx="18" fill="none" stroke="#2B2B2B" stroke-width="2.4" stroke-dasharray="10 7" opacity="0.5" filter="url(#crayon-soft)"/>
+
+  <!-- 歪扭蜡笔小猫（左侧） -->
+  <g filter="url(#crayon)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- 身体：歪椭圆 -->
+    <path d="M118 262 C96 214 128 172 178 168 C232 164 262 202 256 248 C251 288 210 306 168 302 C142 300 128 284 118 262 Z"
+          stroke="#E05A47" stroke-width="5.5" fill="#F6C7BC" fill-opacity="0.45"/>
+    <!-- 尾巴：一撮翘起的波浪 -->
+    <path d="M254 268 C286 262 300 236 288 210 C284 200 274 198 270 206"
+          stroke="#E05A47" stroke-width="5"/>
+    <!-- 耳朵：两只不对称的三角 -->
+    <path d="M142 178 L128 132 L172 160 Z" stroke="#E05A47" stroke-width="5" fill="#F6C7BC" fill-opacity="0.6"/>
+    <path d="M216 164 L238 122 L248 168 Z" stroke="#E05A47" stroke-width="5" fill="#F6C7BC" fill-opacity="0.6"/>
+    <!-- 眼睛：一大一小、没对齐 -->
+    <circle cx="166" cy="212" r="6.5" fill="#2B2B2B" stroke="none"/>
+    <circle cx="212" cy="206" r="4.5" fill="#2B2B2B" stroke="none"/>
+    <!-- 鼻子与歪嘴 -->
+    <path d="M186 228 L194 228 L190 235 Z" fill="#E05A47" stroke="none"/>
+    <path d="M190 236 C184 248 172 246 166 240 M190 236 C198 250 212 248 218 240" stroke="#2B2B2B" stroke-width="3.4"/>
+    <!-- 胡须：长短不一 -->
+    <path d="M138 224 L108 218 M140 236 L110 240 M240 220 L270 212 M242 232 L272 236" stroke="#2B2B2B" stroke-width="3"/>
+    <!-- 身上的歪条纹 -->
+    <path d="M156 180 C160 190 154 196 150 202 M196 176 C200 186 196 194 190 200" stroke="#F0A93B" stroke-width="4.5"/>
+    <!-- 短腿 -->
+    <path d="M140 300 L138 316 M178 306 L180 320 M218 300 L224 314" stroke="#E05A47" stroke-width="5"/>
+  </g>
+
+  <!-- 播放键（右侧，手绘圆圈 + 三角） -->
+  <g filter="url(#crayon)">
+    <circle cx="472" cy="188" r="70" fill="#DDE9F6" fill-opacity="0.6" stroke="#3B77B8" stroke-width="5.5"/>
+    <path d="M450 150 L450 226 L512 188 Z" fill="#3B77B8" stroke="#3B77B8" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <!-- 从猫到播放键的虚线箭头：涂鸦“动”起来了 -->
+  <path d="M296 246 C336 226 360 212 392 200" fill="none" stroke="#2B2B2B" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity="0.65" filter="url(#crayon-soft)"/>
+  <path d="M386 190 L404 198 L388 212" fill="none" stroke="#2B2B2B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" filter="url(#crayon-soft)"/>
+
+  <!-- 零星空点与太阳，童趣但克制 -->
+  <g filter="url(#crayon-soft)" stroke-linecap="round" fill="none">
+    <path d="M592 96 L592 116 M582 106 L602 106" stroke="#F0A93B" stroke-width="4"/>
+    <path d="M628 152 L628 166 M621 159 L635 159" stroke="#7BAE7F" stroke-width="3.4"/>
+    <path d="M560 268 L560 282 M553 275 L567 275" stroke="#E05A47" stroke-width="3.4"/>
+    <circle cx="612" cy="230" r="4" fill="none" stroke="#3B77B8" stroke-width="3"/>
+  </g>
+
+  <!-- 标题区 -->
+  <g filter="url(#crayon-soft)">
+    <path d="M84 336 C220 328 480 330 640 334" fill="none" stroke="#F0A93B" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <text x="360" y="322" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="34" font-weight="700" fill="#2B2B2B" letter-spacing="2" transform="rotate(-0.6 360 322)">把涂鸦变成动画 · 39 元一个</text>
+  <text x="360" y="362" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="15" fill="#8A7F6C" letter-spacing="4">故事为作者自述 · 未核实 · 仅留档</text>
+</svg>

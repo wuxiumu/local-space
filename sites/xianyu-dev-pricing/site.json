@@ -1,0 +1,28 @@
+{
+    "id": "xianyu-dev-pricing",
+    "title": "闲鱼AI开发接单三档报价",
+    "desc": "Christal.Z 的 AI 开发接单 SOP：需求沟通→cursor拉框架→Claude Code跑核心→自审→出README+部署视频→定金尾款；老客户转按月维护。",
+    "type": "repost",
+    "version": "0.4.1",
+    "status": "draft",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_note_tweet",
+        "url": "https://x.com/better_christal/status/2070398151824134368",
+        "author": "@better_christal",
+        "published": "2026-06-26 14:46 (UTC+8)",
+        "fetched": "2026-12-02"
+    }
+}

@@ -1,0 +1,47 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 title 长达 40 字，浏览器标签和搜索结果会被截断",
+        "evidence": "site.json \"title\": \"闲鱼 AI 服务首单：门店海报拆成 39 元体验单、99 元套图、299 元月包\"",
+        "fix": "将 title 精简至 28 字以内，保留核心定价信息"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 及 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 会 404",
+        "evidence": "views/layout.php <head> 内仅有 charset、viewport、title、description 和 css link",
+        "fix": "在 <head> 中补充 Open Graph 标签、favicon 链接（指向已有 CSS 同目录或站点资源）和 theme-color"
+      },
+      {
+        "problem": "site.js 同步加载阻塞页面渲染",
+        "evidence": "views/layout.php <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "\"title\": \"闲鱼 AI 服务首单：门店海报拆成 39 元体验单、99 元套图、299 元月包\"",
+        "replace": "\"title\": \"闲鱼AI海报首单：39/99/299三档定价拆解\""
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#f5a623\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\" type=\"text/css\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\" defer></script>"
+      }
+    ],
+    "site_meta": {
+      "title": "闲鱼AI海报首单：39/99/299三档定价拆解",
+      "desc": "Christal.Z 的 0-1 拆解：只卖一个结果（3张24小时交付的门店海报）、写死交付规格、商品页提前回答犹豫、39元换完整案例、人工触达10家门店。",
+      "why": "原标题40字过长会被截断，新标题22字保留核心信息；原desc含内部术语但信息密度高，微调标点使其更紧凑"
+    }
+  }
+}

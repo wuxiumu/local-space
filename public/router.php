@@ -2,6 +2,7 @@
 /**
  * PHP 内置服务器路由：
  *  - "/"            -> 首页 index.html（纯 HTML）
+ *  - "/p/..."       -> 原型站点，全部转发 backend/proto/dispatch.php（站点包在 Web 根之外）
  *  - 真实存在的文件  -> 按原样处理（HTML/CSS/JS、/api/*.php 等）
  *  - 其余路径        -> 404（避免内置服务器把未知路径兜底成首页）
  */
@@ -18,6 +19,12 @@ if ($uri === '/router.php') {
     http_response_code(404);
     header('Content-Type: text/plain; charset=utf-8');
     echo '404 Not Found';
+    return true;
+}
+
+// 原型站点：/p/ 前缀整体交给框架入口
+if ($uri === '/p' || strpos($uri, '/p/') === 0) {
+    require dirname(__DIR__) . '/backend/proto/dispatch.php';
     return true;
 }
 

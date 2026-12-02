@@ -1,0 +1,44 @@
+{
+    "id": "ai-qihao",
+    "title": "AI 起号 7 步路线",
+    "desc": "AI 时代起号不封号 —— 路飞 @0xluffy_eth X 长文解读：平台 AI 红线、7 步路线（每步一段可复制提示词）、5 条禁区与 4 平台声明入口。",
+    "type": "explainer",
+    "version": "0.1.3",
+    "status": "live",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "首页",
+            "to": "home"
+        },
+        {
+            "label": "平台红线",
+            "to": "#bg"
+        },
+        {
+            "label": "7 步路线",
+            "to": "#steps"
+        },
+        {
+            "label": "禁区",
+            "to": "#redlines"
+        },
+        {
+            "label": "今日清单",
+            "to": "#today"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x-article",
+        "url": "https://x.com/0xluffy_eth/status/2127598867390898468",
+        "author": "路飞 @0xluffy_eth",
+        "published": "2026-12-01",
+        "fetched": "2026-12-02"
+    }
+}

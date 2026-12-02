@@ -1,0 +1,26 @@
+{
+  "kind": "x_article",
+  "url": "https://x.com/cnyzgkc/status/2127947015338467511",
+  "title": "那套用AI做哄睡视频 年入70万美元的流程，被我用Seed Audio 1.5 完美复刻了！",
+  "article_url": "https://x.com/i/article/2127935010095403008",
+  "published": "2026-12-02 10:04 (UTC+8)",
+  "fetched": "2026-12-02",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "木马人",
+    "handle": "cnyzgkc",
+    "url": "https://x.com/cnyzgkc",
+    "bio": "大厂工程师，实测各种 AI 模型 / 工具 / 工作流；副业 AI 自媒体",
+    "followers": 19654
+  },
+  "stats": {
+    "views": 7509,
+    "likes": 103,
+    "retweets": 16,
+    "replies": 31,
+    "quotes": 4,
+    "bookmarks": 142
+  },
+  "stats_note": "截至抓取时",
+  "license_note": "本站为原长文的结构化整理原型：正文口径、数字与案例均以原文为准；声音提示词模板按原文六项要求整理成可复制版本，原文完整快照留存 data/raw/（X 图片 CDN 本机不可达，故未镜像原图）。"
+}

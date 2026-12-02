@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">
+  <defs>
+    <pattern id="ledger" width="72" height="36" patternUnits="userSpaceOnUse">
+      <path d="M72 0H0V36" fill="none" stroke="#232c3a" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5b04a"/>
+      <stop offset="1" stop-color="#e8604c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 深色账本底 -->
+  <rect width="720" height="405" fill="#151a22"/>
+  <rect width="720" height="405" fill="url(#ledger)"/>
+  <line x1="56" y1="0" x2="56" y2="405" stroke="#8a3b3b" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- 顶部标签 -->
+  <text x="80" y="56" fill="#8fa0b8" font-size="17" letter-spacing="4">AI 视频实测 · 第 1 期 · 可灵 / 即梦</text>
+  <text x="80" y="90" fill="#e8edf5" font-size="26" font-weight="700">一条 30 秒成片，成本怎么算</text>
+
+  <!-- 账面价 -->
+  <g>
+    <rect x="56" y="126" width="188" height="120" rx="10" fill="#1b2330" stroke="#31405a" stroke-width="1.5"/>
+    <text x="150" y="164" fill="#8fa0b8" font-size="16" text-anchor="middle">账面成本</text>
+    <text x="150" y="214" fill="#dfe7f2" font-size="42" font-weight="700" text-anchor="middle">$2–5</text>
+    <text x="150" y="264" fill="#6d7e96" font-size="13" text-anchor="middle">约 360 积分 / 条</text>
+  </g>
+
+  <text x="270" y="198" fill="#f5b04a" font-size="40" font-weight="700" text-anchor="middle">×</text>
+
+  <!-- 抽卡倍数 -->
+  <g>
+    <rect x="296" y="126" width="188" height="120" rx="10" fill="#1b2330" stroke="#31405a" stroke-width="1.5"/>
+    <text x="390" y="164" fill="#8fa0b8" font-size="16" text-anchor="middle">抽卡倍数</text>
+    <text x="390" y="214" fill="#dfe7f2" font-size="42" font-weight="700" text-anchor="middle">3–5 倍</text>
+    <text x="390" y="264" fill="#6d7e96" font-size="13" text-anchor="middle">一条能用的平均抽 3–4 次</text>
+  </g>
+
+  <text x="508" y="198" fill="#f5b04a" font-size="40" font-weight="700" text-anchor="middle">=</text>
+
+  <!-- 真实成本 -->
+  <g>
+    <rect x="530" y="118" width="164" height="136" rx="10" fill="#11161d" stroke="url(#glow)" stroke-width="2.5"/>
+    <text x="612" y="158" fill="#f5b04a" font-size="17" font-weight="700" text-anchor="middle">真实成本</text>
+    <text x="612" y="218" fill="url(#glow)" font-size="48" font-weight="800" text-anchor="middle">$6–25</text>
+    <text x="612" y="276" fill="#6d7e96" font-size="13" text-anchor="middle">按原文数字换算</text>
+  </g>
+
+  <!-- 底部结论 -->
+  <line x1="56" y1="318" x2="694" y2="318" stroke="#31405a" stroke-width="1"/>
+  <text x="80" y="352" fill="#e8edf5" font-size="20" font-weight="700">一致性才是商品，随手抽的好看片段一文不值。</text>
+  <text x="80" y="382" fill="#6d7e96" font-size="14">成本结构捏在平台手里 · 原推 @md852463 · 实测整理</text>
+</svg>

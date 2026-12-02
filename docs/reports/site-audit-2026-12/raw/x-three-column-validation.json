@@ -1,0 +1,47 @@
+{
+  "request_signals": [
+    "data/content.json 引用了 1 个不存在的站内资源路径",
+    "site.json status=draft（若已上线应改 live，前端可能按此降权/隐藏）"
+  ],
+  "response": {
+    "issues": [
+      {
+        "problem": "site.json 的 title 长达36字且含写死的「5条」数量，浏览器标签会被截断且内容增长后失真",
+        "evidence": "site.json \"title\": \"信息差时代结束了：三个列表 + AI 分析 + 7 天验证付费的完整流程\"",
+        "fix": "缩短 title 至28字以内并去掉具体数字，desc 同步去掉「每天 5 条需求线索」的硬编码"
+      },
+      {
+        "problem": "layout.php 缺少 og:title、og:description、og:type、favicon 和 theme-color，社交分享无卡片且浏览器请求 /favicon.ico 404",
+        "evidence": "views/layout.php <meta name=\"description\"...> 之后直接是 <link rel=\"stylesheet\"...>",
+        "fix": "在 description 后补全 Open Graph 标签、theme-color 及指向站内已有 CSS 目录同级 favicon 的 link"
+      },
+      {
+        "problem": "site.js 同步加载阻塞页面渲染",
+        "evidence": "views/layout.php <script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "fix": "给 script 标签添加 defer 属性"
+      }
+    ],
+    "patches": [
+      {
+        "file": "site.json",
+        "find": "    \"title\": \"信息差时代结束了：三个列表 + AI 分析 + 7 天验证付费的完整流程\",\n    \"desc\": \"周止戈的可复制流程：把 X 当趋势雷达/需求库/验证渠道；每天 5 条需求线索；AI 提示词做结构化分析；五维打分筛选；先接触客户再动手；7 天跑一轮付费验证。\",",
+        "replace": "    \"title\": \"信息差结束：三列表+AI分析+7天验证付费流程\",\n    \"desc\": \"周止戈的可复制流程：把 X 当趋势雷达/需求库/验证渠道；每日采集需求线索；AI 提示词做结构化分析；五维打分筛选；先接触客户再动手；7 天跑一轮付费验证。\","
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">",
+        "replace": "<meta name=\"description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"<?= h(proto_title() ?: (string)$site['title']) ?>\">\n<meta property=\"og:description\" content=\"<?= h((string)($site['desc'] ?? '')) ?>\">\n<meta name=\"theme-color\" content=\"#ffffff\">\n<link rel=\"icon\" href=\"<?= proto_url($site, 'assets/favicon.ico') ?>\">\n<link rel=\"stylesheet\" href=\"<?= proto_url($site, 'assets/css/site.css') ?>\">"
+      },
+      {
+        "file": "views/layout.php",
+        "find": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\"></script>",
+        "replace": "<script src=\"<?= proto_url($site, 'assets/js/site.js') ?>\" defer></script>"
+      }
+    ],
+    "site_meta": {
+      "title": "信息差结束：三列表+AI分析+7天验证付费流程",
+      "desc": "周止戈的可复制流程：把 X 当趋势雷达/需求库/验证渠道；每日采集需求线索；AI 提示词做结构化分析；五维打分筛选；先接触客户再动手；7 天跑一轮付费验证。",
+      "why": "原标题36字过长且含易失真的硬编码数字，缩短至25字并移除写死数量，确保浏览器标签与搜索结果不被截断"
+    }
+  }
+}

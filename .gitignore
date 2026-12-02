@@ -9,6 +9,20 @@ logs/
 storage/*
 !storage/.gitkeep
 
+# 原型站运行时状态（点赞 / 留言等，保留目录）
+sites/*/state/*
+!sites/*/state/.gitkeep
+
+# 导出的独立部署包（scripts/export_site.sh 产物）
+dist/
+
+# Python 字节码缓存
+__pycache__/
+*.pyc
+
+# ZCode 本地会话数据（plans 等，非项目源码）
+.zcode/
+
 # 真实认证配置（含密码哈希）
 config/auth.php
 
