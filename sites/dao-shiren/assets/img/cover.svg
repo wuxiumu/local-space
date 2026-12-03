@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" width="720" height="405" role="img" aria-label="道家识人术：反观显相，观人观心">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f3eb"/>
+      <stop offset="55%" stop-color="#efe8da"/>
+      <stop offset="100%" stop-color="#e7decb"/>
+    </linearGradient>
+    <radialGradient id="inkWash" cx="76%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#1f1d1a" stop-opacity="0.11"/>
+      <stop offset="60%" stop-color="#1f1d1a" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#1f1d1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e2a2b"/>
+      <stop offset="100%" stop-color="#9e2a2b" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 宣纸底色 -->
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <rect width="720" height="405" fill="url(#inkWash)"/>
+
+  <!-- 细框线 -->
+  <rect x="20" y="20" width="680" height="365" rx="12" fill="none" stroke="#1f1d1a" stroke-opacity="0.1" stroke-width="1"/>
+
+  <!-- 右侧太极/反观几何意象 -->
+  <g transform="translate(545, 202)">
+    <circle r="118" fill="none" stroke="#1f1d1a" stroke-opacity="0.14" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <circle r="92" fill="none" stroke="#1f1d1a" stroke-opacity="0.22" stroke-width="1.5"/>
+    <path d="M 0 -92 A 92 92 0 0 1 0 92 A 46 46 0 0 1 0 0 A 46 46 0 0 0 0 -92 Z" fill="#1f1d1a" fill-opacity="0.08"/>
+    <circle cx="0" cy="-46" r="10" fill="#1f1d1a" fill-opacity="0.18"/>
+    <circle cx="0" cy="46" r="10" fill="#f7f3eb" stroke="#1f1d1a" stroke-opacity="0.25" stroke-width="1.2"/>
+    <text x="0" y="-128" text-anchor="middle" font-family="'Songti SC','STSong','Noto Serif SC',serif" font-size="13" fill="#665f56" letter-spacing="4">反观显相</text>
+    <text x="0" y="142" text-anchor="middle" font-family="'Songti SC','STSong','Noto Serif SC',serif" font-size="13" fill="#665f56" letter-spacing="4">大象无形</text>
+  </g>
+
+  <!-- 左侧主文案 -->
+  <g transform="translate(56, 76)">
+    <!-- 分类标签 -->
+    <text x="0" y="0" font-family="-apple-system,'PingFang SC',sans-serif" font-size="13" font-weight="600" fill="#9e2a2b" letter-spacing="3">道家智慧 · 识人观心</text>
+    <rect x="0" y="14" width="140" height="2" fill="url(#accentLine)"/>
+
+    <!-- 主标题 -->
+    <text x="0" y="76" font-family="'Songti SC','STSong','Noto Serif SC',serif" font-size="44" font-weight="700" fill="#1f1d1a" letter-spacing="3">道家识人术</text>
+
+    <!-- 副标题 -->
+    <text x="0" y="122" font-family="-apple-system,'PingFang SC',sans-serif" font-size="18" fill="#46403a" letter-spacing="1">不要看他少什么，要看他多什么</text>
+
+    <!-- 核心句 -->
+    <text x="0" y="162" font-family="-apple-system,'PingFang SC',sans-serif" font-size="14" fill="#665f56">你驾驭不住的东西，才会大肆显化于外</text>
+
+    <!-- 七字胶囊 -->
+    <g transform="translate(0, 198)" font-family="'Songti SC','STSong',serif" font-size="13" fill="#3a352f">
+      <rect x="0" y="0" width="42" height="28" rx="6" fill="#ffffff" fill-opacity="0.72" stroke="#1f1d1a" stroke-opacity="0.14"/>
+      <text x="21" y="19" text-anchor="middle">道</text>
+      <rect x="50" y="0" width="42" height="28" rx="6" fill="#ffffff" fill-opacity="0.72" stroke="#1f1d1a" stroke-opacity="0.14"/>
+      <text x="71" y="19" text-anchor="middle">德</text>
+      <rect x="100" y="0" width="42" height="28" rx="6" fill="#ffffff" fill-opacity="0.72" stroke="#1f1d1a" stroke-opacity="0.14"/>
+      <text x="121" y="19" text-anchor="middle">气</text>
+      <rect x="150" y="0" width="42" height="28" rx="6" fill="#ffffff" fill-opacity="0.72" stroke="#1f1d1a" stroke-opacity="0.14"/>
+      <text x="171" y="19" text-anchor="middle">神</text>
+      <rect x="200" y="0" width="42" height="28" rx="6" fill="#ffffff" fill-opacity="0.72" stroke="#1f1d1a" stroke-opacity="0.14"/>
+      <text x="221" y="19" text-anchor="middle">信</text>
+      <rect x="250" y="0" width="42" height="28" rx="6" fill="#ffffff" fill-opacity="0.72" stroke="#1f1d1a" stroke-opacity="0.14"/>
+      <text x="271" y="19" text-anchor="middle">威</text>
+      <rect x="300" y="0" width="42" height="28" rx="6" fill="#ffffff" fill-opacity="0.72" stroke="#1f1d1a" stroke-opacity="0.14"/>
+      <text x="321" y="19" text-anchor="middle">爱</text>
+    </g>
+
+    <!-- 底部引文 -->
+    <text x="0" y="268" font-family="'Songti SC','STSong',serif" font-size="13" fill="#7a7166" letter-spacing="1.5">知人者智，自知者明 · 年少不听道，听懂已是道中人</text>
+  </g>
+
+  <!-- 朱砂印章 -->
+  <g transform="translate(626, 44)">
+    <rect x="0" y="0" width="38" height="38" rx="5" fill="#9e2a2b"/>
+    <rect x="3" y="3" width="32" height="32" rx="3" fill="none" stroke="#f7f3eb" stroke-opacity="0.75" stroke-width="1"/>
+    <text x="19" y="17" text-anchor="middle" font-family="'Songti SC','STSong',serif" font-size="12" font-weight="700" fill="#f7f3eb">观</text>
+    <text x="19" y="31" text-anchor="middle" font-family="'Songti SC','STSong',serif" font-size="12" font-weight="700" fill="#f7f3eb">心</text>
+  </g>
+</svg>

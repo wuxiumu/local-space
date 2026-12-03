@@ -20,7 +20,7 @@ $home = proto_url($site);
 <meta property="og:title" content="<?= h(proto_title() ?: (string)$site['title']) ?>">
 <meta property="og:description" content="<?= h((string)($site['desc'] ?? '')) ?>">
 <meta name="theme-color" content="#0f172a">
-<link rel="icon" type="image/svg+xml" href="<?= proto_url($site, 'data/img/cover.svg') ?>">
+<link rel="icon" type="image/svg+xml" href="<?= proto_url($site, 'assets/img/cover.svg') ?>">
 <link rel="stylesheet" href="<?= proto_url($site, 'assets/css/site.css') ?>">
 <?= proto_head_tags($view) ?>
 </head>

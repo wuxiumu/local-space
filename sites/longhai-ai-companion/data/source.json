@@ -1,0 +1,28 @@
+{
+  "kind": "x_article",
+  "url": "https://x.com/longhaiqwe123/status/2128091278269452561",
+  "title": "AI 辅助高质量陪伴：从玩偶双语动画到让手绘画动起来，我的高质量陪伴实战（附成片、工具与 Agent 提示词）",
+  "published": "2026-12-02 19:37 (UTC+8)",
+  "published_at": "2026-12-02 19:37 (UTC+8)",
+  "fetched": "2026-12-03",
+  "fetched_via": "api.fxtwitter.com（scripts/fetch_link.sh 标准通道）",
+  "author": {
+    "name": "龙海",
+    "handle": "longhaiqwe123",
+    "url": "https://x.com/longhaiqwe123",
+    "avatar": "media/author-avatar.jpg",
+    "verified": true,
+    "bio": "👨‍🎓 AI 生活家 ｜ 用 AI 解决生活中的痛点 | 产品：拾音 FM ｜ 中国故事 ｜ OhMyX ｜ PinSnip",
+    "followers": 8201
+  },
+  "stats": {
+    "views": 7388,
+    "likes": 102,
+    "retweets": 25,
+    "replies": 41,
+    "bookmarks": 117,
+    "quotes": 7
+  },
+  "stats_note": "截至 2026-12-03 抓取时快照",
+  "license_note": "本站为原推的结构化深度解读原型：左侧「本站解读层」包含机制拆解、516 周末交互点阵、独立审视与行动清单；右侧「原推留档层」完整保留原文分节、7 张原图、2 段原片 MP4 视频与两套 Agent 提示词（全部本地留档于 data/media/，原始 JSON 存于 data/raw/tweet.json，提取稿存于 data/raw/article.md）。"
+}

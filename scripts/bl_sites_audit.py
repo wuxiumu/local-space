@@ -131,8 +131,12 @@ def collect_signals(site: Path) -> list:
             broken_assets = 0
             http_links = 0
             for p, v in leaves:
-                if re.search(r'^assets/|^img/|\.(svg|png|jpe?g|webp|gif)$', v):
-                    if v.startswith(('assets/', 'img/')) and not (site / v).is_file():
+                # 按 proto_res 语义解析：media/ → data/media/；其余站内引用按 assets/ 根
+                if v.startswith(('assets/', 'img/', 'fonts/')) and re.search(r'\.(svg|png|jpe?g|webp|gif)$', v):
+                    if not (site / 'assets' / v.removeprefix('assets/')).is_file():
+                        broken_assets += 1
+                elif v.startswith('media/') and re.search(r'\.(svg|png|jpe?g|webp|gif)$', v):
+                    if not (site / 'data' / v).is_file():
                         broken_assets += 1
                 if p.endswith('.img') or p.endswith('.src') or p.endswith('.cover'):
                     parent_path = p.rsplit('.', 1)[0]

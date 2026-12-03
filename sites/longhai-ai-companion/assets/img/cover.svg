@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" width="720" height="405" role="img" aria-label="AI 辅助高质量陪伴实战深度解读封面图">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9EF"/>
+      <stop offset="55%" stop-color="#FDEFD9"/>
+      <stop offset="100%" stop-color="#F7E4CE"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF5EA"/>
+    </linearGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAF7F5"/>
+    </linearGradient>
+    <linearGradient id="card3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF3EE"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#8B5E3C" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="405" fill="url(#bgGrad)"/>
+
+  <!-- 柔和背景装饰气泡 -->
+  <circle cx="660" cy="56" r="72" fill="#F5C07A" opacity="0.22"/>
+  <circle cx="62" cy="368" r="88" fill="#63B8A8" opacity="0.15"/>
+  <circle cx="585" cy="355" r="54" fill="#E67A56" opacity="0.14"/>
+
+  <!-- 顶部标签 -->
+  <rect x="36" y="28" width="246" height="28" rx="14" fill="#D95D39"/>
+  <text x="159" y="47" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.5">案例拆解 · 龙海 @longhaiqwe123</text>
+
+  <rect x="524" y="28" width="160" height="28" rx="14" fill="#FFFFFF" stroke="#E8D5BC" stroke-width="1"/>
+  <text x="604" y="47" text-anchor="middle" fill="#8C5B32" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="600">育儿第一性原理 × AI</text>
+
+  <!-- 主标题 -->
+  <text x="36" y="100" fill="#2A211B" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="800">AI 辅助高质量陪伴实战</text>
+  <text x="36" y="130" fill="#6D5849" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="500">注意力全在孩子身上 + 双方真实互动 · 用 AI 拉近距离，而不是推开孩子</text>
+
+  <!-- 三张核心卡片 -->
+  <!-- 卡 1: 玩偶双语动画 -->
+  <g filter="url(#softShadow)">
+    <rect x="36" y="156" width="206" height="188" rx="18" fill="url(#card1)" stroke="#F0D8B8" stroke-width="1.2"/>
+  </g>
+  <!-- 小黄虎简笔图标 -->
+  <circle cx="74" cy="196" r="22" fill="#F8C65B"/>
+  <circle cx="58" cy="178" r="7" fill="#F8C65B"/>
+  <circle cx="90" cy="178" r="7" fill="#F8C65B"/>
+  <circle cx="58" cy="178" r="3.5" fill="#FFF0C2"/>
+  <circle cx="90" cy="178" r="3.5" fill="#FFF0C2"/>
+  <path d="M68 179 L74 185 L80 179" stroke="#C7731D" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <circle cx="67" cy="194" r="2.6" fill="#2A211B"/>
+  <circle cx="81" cy="194" r="2.6" fill="#2A211B"/>
+  <ellipse cx="74" cy="201" rx="4" ry="2.6" fill="#D95D39"/>
+  <path d="M70 206 Q74 210 78 206" stroke="#2A211B" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <rect x="108" y="182" width="118" height="22" rx="11" fill="#FEF1D3"/>
+  <text x="167" y="197" text-anchor="middle" fill="#A86016" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5" font-weight="700">场景一 · 双语动画</text>
+  <text x="52" y="242" fill="#2A211B" font-family="-apple-system,PingFang SC,sans-serif" font-size="16" font-weight="700">玩偶+女儿认动物</text>
+  <text x="52" y="264" fill="#6D5849" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.5">MAGI-2 原生音画同步</text>
+  <text x="52" y="284" fill="#6D5849" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.5">7 镜拼接 · 36.4 秒竖屏</text>
+  <rect x="52" y="302" width="174" height="26" rx="8" fill="#FFF2E0"/>
+  <text x="139" y="319" text-anchor="middle" fill="#B55422" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5" font-weight="600">Agent 4 步自动化 + 抽帧质检</text>
+
+  <!-- 卡 2: 手绘画变动画 -->
+  <g filter="url(#softShadow)">
+    <rect x="257" y="156" width="206" height="188" rx="18" fill="url(#card2)" stroke="#BFE2DB" stroke-width="1.2"/>
+  </g>
+  <!-- 彩虹海马与泡泡图标 -->
+  <circle cx="295" cy="196" r="22" fill="#3B9B8E"/>
+  <path d="M292 182 C304 182 306 194 297 199 C290 203 292 212 300 212" stroke="#FFD670" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+  <circle cx="296" cy="187" r="2" fill="#2A211B"/>
+  <circle cx="308" cy="184" r="3.2" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="313" cy="176" r="2.2" fill="#A6F0E4" opacity="0.9"/>
+  <rect x="329" y="182" width="118" height="22" rx="11" fill="#D8F3EE"/>
+  <text x="388" y="197" text-anchor="middle" fill="#217266" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5" font-weight="700">场景二 · 手绘复活</text>
+  <text x="273" y="242" fill="#2A211B" font-family="-apple-system,PingFang SC,sans-serif" font-size="16" font-weight="700">彩虹海马 10 秒短片</text>
+  <text x="273" y="264" fill="#4C6964" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.5">首帧约束 + 抽尾帧续写</text>
+  <text x="273" y="284" fill="#4C6964" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.5">裁掉镜 2 第 1 帧 · 10.36 秒</text>
+  <rect x="273" y="302" width="174" height="26" rx="8" fill="#E0F4F0"/>
+  <text x="360" y="319" text-anchor="middle" fill="#1F6F63" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5" font-weight="600">3D 彩泥质感 + 马林巴琴音效</text>
+
+  <!-- 卡 3: 516 周末点阵 -->
+  <g filter="url(#softShadow)">
+    <rect x="478" y="156" width="206" height="188" rx="18" fill="url(#card3)" stroke="#F2C8BA" stroke-width="1.2"/>
+  </g>
+  <rect x="494" y="174" width="132" height="22" rx="11" fill="#FDE5DC"/>
+  <text x="560" y="189" text-anchor="middle" fill="#B84323" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5" font-weight="700">时间真相 · 516 周末</text>
+  <!-- 迷你点阵示意 (10x4 = 40点: 19实心已用 + 21彩色剩余) -->
+  <g transform="translate(496,208)">
+    <circle cx="6" cy="6" r="4.2" fill="#D4C2B4"/><circle cx="22" cy="6" r="4.2" fill="#D4C2B4"/><circle cx="38" cy="6" r="4.2" fill="#D4C2B4"/><circle cx="54" cy="6" r="4.2" fill="#D4C2B4"/><circle cx="70" cy="6" r="4.2" fill="#D4C2B4"/><circle cx="86" cy="6" r="4.2" fill="#D4C2B4"/><circle cx="102" cy="6" r="4.2" fill="#D4C2B4"/><circle cx="118" cy="6" r="4.2" fill="#D4C2B4"/><circle cx="134" cy="6" r="4.2" fill="#D4C2B4"/><circle cx="150" cy="6" r="4.2" fill="#D4C2B4"/>
+    <circle cx="6" cy="20" r="4.2" fill="#D4C2B4"/><circle cx="22" cy="20" r="4.2" fill="#D4C2B4"/><circle cx="38" cy="20" r="4.2" fill="#D4C2B4"/><circle cx="54" cy="20" r="4.2" fill="#D4C2B4"/><circle cx="70" cy="20" r="4.2" fill="#D4C2B4"/><circle cx="86" cy="20" r="4.2" fill="#D4C2B4"/><circle cx="102" cy="20" r="4.2" fill="#D4C2B4"/><circle cx="118" cy="20" r="4.2" fill="#D4C2B4"/><circle cx="134" cy="20" r="4.2" fill="#D4C2B4"/><circle cx="150" cy="20" r="4.2" fill="#E09F3E"/>
+    <circle cx="6" cy="34" r="4.2" fill="#E09F3E"/><circle cx="22" cy="34" r="4.2" fill="#E09F3E"/><circle cx="38" cy="34" r="4.2" fill="#D95D39"/><circle cx="54" cy="34" r="4.2" fill="#D95D39"/><circle cx="70" cy="34" r="4.2" fill="#D95D39"/><circle cx="86" cy="34" r="4.2" fill="#D95D39"/><circle cx="102" cy="34" r="4.2" fill="#D95D39"/><circle cx="118" cy="34" r="4.2" fill="#D95D39"/><circle cx="134" cy="34" r="4.2" fill="#D95D39"/><circle cx="150" cy="34" r="4.2" fill="#D95D39"/>
+    <circle cx="6" cy="48" r="4.2" fill="#D95D39"/><circle cx="22" cy="48" r="4.2" fill="#D95D39"/><circle cx="38" cy="48" r="4.2" fill="#D95D39"/><circle cx="54" cy="48" r="4.2" fill="#D95D39"/><circle cx="70" cy="48" r="4.2" fill="#3B9B8E"/><circle cx="86" cy="48" r="4.2" fill="#3B9B8E"/><circle cx="102" cy="48" r="4.2" fill="#3B9B8E"/><circle cx="118" cy="48" r="4.2" fill="#5A6FA8"/><circle cx="134" cy="48" r="4.2" fill="#5A6FA8"/><circle cx="150" cy="48" r="4.2" fill="#5A6FA8"/>
+  </g>
+  <text x="494" y="284" fill="#2A211B" font-family="-apple-system,PingFang SC,sans-serif" font-size="14.5" font-weight="700">5 岁已用 244 周（47%）</text>
+  <rect x="494" y="302" width="174" height="26" rx="8" fill="#FDECE6"/>
+  <text x="581" y="319" text-anchor="middle" fill="#B84323" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5" font-weight="600">初高中合计仅剩 48 个周末</text>
+
+  <!-- 底部栏 -->
+  <text x="36" y="378" fill="#8C7362" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">含完整原文对照 · 可复制 2 套 Agent 提示词 · 交互式 516 周末点阵 · 配套陪伴小游戏站</text>
+  <text x="684" y="378" text-anchor="end" fill="#B84323" font-family="-apple-system,PingFang SC,sans-serif" font-size="12" font-weight="700">2026-12-03</text>
+</svg>

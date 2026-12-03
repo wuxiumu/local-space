@@ -1,0 +1,40 @@
+{
+    "id": "top-10-influence",
+    "title": "10条顶级天花板驭人术",
+    "desc": "完整保留「10条顶级天花板驭人术」纯 Markdown 原文并支持一键复制，附沟通心理学机制拆解与使用边界分析。",
+    "type": "explainer",
+    "version": "0.2.0",
+    "status": "live",
+    "created": "2026-12-03",
+    "updated": "2026-12-03",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "原文对照",
+            "to": "#original"
+        },
+        {
+            "label": "本站解读",
+            "to": "#map"
+        },
+        {
+            "label": "使用边界",
+            "to": "#boundary"
+        },
+        {
+            "label": "自查清单",
+            "to": "#practice"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "original",
+        "url": "",
+        "author": "",
+        "published": "",
+        "fetched": "2026-12-03"
+    }
+}

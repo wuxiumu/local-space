@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" width="720" height="405" role="img" aria-label="孙子兵法：对策 15 条人际与职场博弈深度解读封面">
+  <defs>
+    <linearGradient id="szBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF5EA"/>
+      <stop offset="55%" stop-color="#F2E7D3"/>
+      <stop offset="100%" stop-color="#E7D8BE"/>
+    </linearGradient>
+    <filter id="szSh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#3E2B19" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="405" fill="url(#szBg)"/>
+
+  <!-- 竹简竖纹装饰 -->
+  <g stroke="#D9C8AA" stroke-width="1" opacity="0.55">
+    <line x1="560" y1="0" x2="560" y2="405"/>
+    <line x1="600" y1="0" x2="600" y2="405"/>
+    <line x1="640" y1="0" x2="640" y2="405"/>
+    <line x1="680" y1="0" x2="680" y2="405"/>
+  </g>
+  <!-- 编绳横线 -->
+  <line x1="538" y1="78" x2="720" y2="78" stroke="#B89B72" stroke-width="2" opacity="0.45"/>
+  <line x1="538" y1="326" x2="720" y2="326" stroke="#B89B72" stroke-width="2" opacity="0.45"/>
+
+  <!-- 右侧朱砂印章 -->
+  <g transform="translate(612, 34)">
+    <rect width="68" height="68" rx="10" fill="#B23A2C"/>
+    <rect x="5" y="5" width="58" height="58" rx="6" fill="none" stroke="#F8E9D6" stroke-width="1.8"/>
+    <text x="34" y="45" text-anchor="middle" fill="#FFF7EB" font-family="Songti SC,STSong,PingFang SC,serif" font-size="32" font-weight="800">策</text>
+  </g>
+
+  <!-- 顶部标签 -->
+  <rect x="38" y="34" width="196" height="28" rx="14" fill="#2A231E"/>
+  <text x="136" y="52.5" text-anchor="middle" fill="#F6E8CE" font-family="-apple-system,PingFang SC,sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">博弈策论 · 边界与反制</text>
+
+  <!-- 主标题 -->
+  <text x="38" y="114" fill="#231F1C" font-family="Songti SC,STSong,-apple-system,PingFang SC,serif" font-size="38" font-weight="800">孙子兵法：对策</text>
+  <text x="38" y="148" fill="#645344" font-family="-apple-system,PingFang SC,sans-serif" font-size="15.5">十五条人际与职场破局策 · 把「不好意思」换回「主动权」</text>
+
+  <!-- 四维破局卡 -->
+  <g filter="url(#szSh)">
+    <rect x="38" y="178" width="154" height="156" rx="14" fill="#FFFDF9" stroke="#E4D4BA"/>
+    <rect x="206" y="178" width="154" height="156" rx="14" fill="#FFFDF9" stroke="#E4D4BA"/>
+    <rect x="374" y="178" width="154" height="156" rx="14" fill="#FFFDF9" stroke="#E4D4BA"/>
+    <rect x="542" y="178" width="142" height="156" rx="14" fill="#FFFDF9" stroke="#E4D4BA"/>
+  </g>
+
+  <rect x="54" y="194" width="84" height="22" rx="11" fill="#FBE8E4"/>
+  <text x="96" y="209" text-anchor="middle" fill="#A63224" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5" font-weight="700">公开破暗算</text>
+  <text x="54" y="242" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="14" font-weight="700">一 · 当众讨</text>
+  <text x="54" y="268" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="14" font-weight="700">三 · 当面揭</text>
+  <text x="54" y="294" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="14" font-weight="700">五 · 两头对</text>
+  <text x="54" y="320" fill="#7D6A59" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5">拆信息差与暗箱</text>
+
+  <rect x="222" y="194" width="84" height="22" rx="11" fill="#F8EED8"/>
+  <text x="264" y="209" text-anchor="middle" fill="#92621A" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5" font-weight="700">立规明边界</text>
+  <text x="222" y="238" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="13.5" font-weight="700">四 · 定死日子</text>
+  <text x="222" y="261" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="13.5" font-weight="700">九 · 先算账</text>
+  <text x="222" y="284" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="13.5" font-weight="700">十 · 划线止</text>
+  <text x="222" y="307" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="13.5" font-weight="700">十一/十三 · 论理眼下</text>
+
+  <rect x="390" y="194" width="84" height="22" rx="11" fill="#E8F1EE"/>
+  <text x="432" y="209" text-anchor="middle" fill="#246B5C" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5" font-weight="700">借力反制</text>
+  <text x="390" y="242" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="14" font-weight="700">二 · 不接话</text>
+  <text x="390" y="268" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="14" font-weight="700">六 · 反手绑</text>
+  <text x="390" y="294" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="14" font-weight="700">八 · 反问回去</text>
+  <text x="390" y="320" fill="#7D6A59" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5">不进对方设的局</text>
+
+  <rect x="556" y="194" width="84" height="22" rx="11" fill="#EAECEF"/>
+  <text x="598" y="209" text-anchor="middle" fill="#445263" font-family="-apple-system,PingFang SC,sans-serif" font-size="11.5" font-weight="700">冷处止损</text>
+  <text x="556" y="238" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="13.5" font-weight="700">七 · 慢慢凉</text>
+  <text x="556" y="261" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="13.5" font-weight="700">十二 · 冷处理</text>
+  <text x="556" y="284" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="13.5" font-weight="700">十四 · 停一回</text>
+  <text x="556" y="307" fill="#231F1C" font-family="-apple-system,PingFang SC,sans-serif" font-size="13.5" font-weight="700">十五 · 不借二回</text>
+
+  <!-- 底部注解 -->
+  <text x="38" y="374" fill="#786655" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.5">纯 Markdown 原文对照 · 15 条场景话术一键复制 · 慎用红线与关系分层指南</text>
+  <text x="684" y="374" text-anchor="end" fill="#B23A2C" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.5" font-weight="700">致人而不致于人</text>
+</svg>

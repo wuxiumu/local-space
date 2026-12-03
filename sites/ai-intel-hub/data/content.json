@@ -3,7 +3,7 @@
     "kicker": "站点导航 · 2026-12-02 采集",
     "title": "AI 情报站 · {N} 站合集",
     "subtitle": "全部 X 来源站点实时统计、自动收录：卡片来自各站的自我介绍（site.json + data/source.json + hero），新站上线即出现在这里，本页标题数字也是当时的真实值。",
-    "cover": "assets/img/hub-cover.svg",
+    "cover": "img/hub-cover.svg",
     "cover_alt": "AI 情报站 X 站合集封面：分类导航与自动收录标识"
   },
   "blocks": [

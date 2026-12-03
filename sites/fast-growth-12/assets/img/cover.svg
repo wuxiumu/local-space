@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" width="720" height="405" role="img" aria-label="提升自己最快的12个方式">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2f7f5"/>
+      <stop offset="60%" stop-color="#e6f2ee"/>
+      <stop offset="100%" stop-color="#d8ebe5"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <rect x="20" y="20" width="680" height="365" rx="16" fill="none" stroke="#0f766e" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- 右侧上升阶梯图形 -->
+  <g transform="translate(470, 92)">
+    <rect x="0" y="180" width="38" height="48" rx="8" fill="#0f766e" fill-opacity="0.16"/>
+    <rect x="52" y="138" width="38" height="90" rx="8" fill="#0f766e" fill-opacity="0.28"/>
+    <rect x="104" y="88" width="38" height="140" rx="8" fill="#0f766e" fill-opacity="0.45"/>
+    <rect x="156" y="30" width="38" height="198" rx="8" fill="#0f766e" fill-opacity="0.78"/>
+    <path d="M 19 164 L 71 122 L 123 72 L 175 14" fill="none" stroke="#d97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="175" cy="14" r="6" fill="#d97706"/>
+    <text x="97" y="256" text-anchor="middle" font-family="-apple-system,'PingFang SC',sans-serif" font-size="12" fill="#475569" letter-spacing="2">输入 · 专注 · 输出 · 复盘</text>
+  </g>
+
+  <!-- 左侧文案 -->
+  <g transform="translate(54, 78)">
+    <rect x="0" y="-14" width="136" height="26" rx="13" fill="#0f766e" fill-opacity="0.12"/>
+    <text x="68" y="4" text-anchor="middle" font-family="-apple-system,'PingFang SC',sans-serif" font-size="12" font-weight="600" fill="#0f766e" letter-spacing="1.5">个人成长 · 行动指南</text>
+
+    <text x="0" y="68" font-family="-apple-system,'PingFang SC',sans-serif" font-size="38" font-weight="800" fill="#0f172a">提升自己最快的</text>
+    <text x="0" y="118" font-family="-apple-system,'PingFang SC',sans-serif" font-size="38" font-weight="800" fill="#0f766e">12 个方式</text>
+
+    <rect x="0" y="140" width="160" height="4" rx="2" fill="url(#bar)"/>
+
+    <text x="0" y="178" font-family="-apple-system,'PingFang SC',sans-serif" font-size="15" fill="#475569">模仿高手 · 早起提效 · 48小时行动 · 疯狂输出</text>
+
+    <g transform="translate(0, 210)" font-family="-apple-system,'PingFang SC',sans-serif" font-size="12" font-weight="600" fill="#0f766e">
+      <rect x="0" y="0" width="76" height="28" rx="8" fill="#ffffff" fill-opacity="0.85" stroke="#0f766e" stroke-opacity="0.2"/>
+      <text x="38" y="18" text-anchor="middle">模仿捷径</text>
+      <rect x="86" y="0" width="76" height="28" rx="8" fill="#ffffff" fill-opacity="0.85" stroke="#0f766e" stroke-opacity="0.2"/>
+      <text x="124" y="18" text-anchor="middle">信息减负</text>
+      <rect x="172" y="0" width="88" height="28" rx="8" fill="#ffffff" fill-opacity="0.85" stroke="#0f766e" stroke-opacity="0.2"/>
+      <text x="216" y="18" text-anchor="middle">48小时定律</text>
+      <rect x="270" y="0" width="76" height="28" rx="8" fill="#ffffff" fill-opacity="0.85" stroke="#0f766e" stroke-opacity="0.2"/>
+      <text x="308" y="18" text-anchor="middle">环境复盘</text>
+    </g>
+
+    <text x="0" y="276" font-family="-apple-system,'PingFang SC',sans-serif" font-size="13" fill="#64748b">前行中寻求方法，永远优于被未知吓退</text>
+  </g>
+</svg>

@@ -48,3 +48,6 @@
 - 新建一个原型站，用来验证一个想法
 ### 下一步
 - 把 data/content.json 的占位文案换成真实内容
+
+### 回滚修正
+- 回滚：hero.cover 路径补丁系审计误报（proto_res 对「img/…」自动拼 assets/，原引用本就有效），已恢复 img/hub-cover.svg

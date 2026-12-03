@@ -17,7 +17,7 @@ $v = '?v=' . rawurlencode((string)($site['version'] ?? '0')); // 静态资源有
 <title><?= h(proto_title() ?: (string)$site['title']) ?></title>
 <meta name="description" content="<?= h((string)($site['desc'] ?? '')) ?>">
 <link rel="stylesheet" href="<?= proto_url($site, 'assets/css/site.css') ?><?= $v ?>">
-<link rel="icon" href="<?= proto_url($site, 'assets/img/favicon.svg') ?>">
+<link rel="icon" href="<?= proto_url($site, 'assets/img/infographic.svg') ?>">
 <meta name="theme-color" content="#f5f0e8">
 <meta property="og:type" content="article">
 <meta property="og:title" content="<?= h(proto_title() ?: (string)$site['title']) ?>">

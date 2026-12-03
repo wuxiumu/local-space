@@ -1,0 +1,36 @@
+{
+    "id": "fast-growth-12",
+    "title": "提升自己最快的12个方式",
+    "desc": "完整保留「提升自己最快的12个方式」纯 Markdown 原文，支持阅读排版与一键复制。",
+    "type": "explainer",
+    "version": "0.3.1",
+    "status": "live",
+    "created": "2026-12-03",
+    "updated": "2026-12-03",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "原文对照",
+            "to": "#original"
+        },
+        {
+            "label": "本站解读",
+            "to": "#loop"
+        },
+        {
+            "label": "今日打卡",
+            "to": "#practice"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "original",
+        "url": "",
+        "author": "",
+        "published": "",
+        "fetched": "2026-12-03"
+    }
+}

@@ -52,3 +52,6 @@
 - 新建一个原型站，用来验证一个想法
 ### 下一步
 - 把 data/content.json 的占位文案换成真实内容
+
+### 回滚修正
+- 回滚：删除 hero.cover 的补丁系误判（assets/img/cover.svg 实际存在），已恢复原引用

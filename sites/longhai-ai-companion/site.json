@@ -1,0 +1,47 @@
+{
+    "id": "longhai-ai-companion",
+    "title": "AI 高质量陪伴实战深度解读",
+    "desc": "拆解龙海用 Agent 与 MAGI-2 把女儿玩偶与手绘画做成双语动画的实战流程，附 516 周末点阵、批判边界与配套陪伴小游戏。",
+    "type": "explainer",
+    "version": "0.2.2",
+    "status": "live",
+    "created": "2026-12-03",
+    "updated": "2026-12-03",
+    "entry": "home",
+    "hub": {
+        "category": "案例拆解"
+    },
+    "nav": [
+        {
+            "label": "核心",
+            "to": "#takeaways"
+        },
+        {
+            "label": "516周末",
+            "to": "#weekends"
+        },
+        {
+            "label": "深评",
+            "to": "#deep-critique"
+        },
+        {
+            "label": "清单",
+            "to": "#checklist"
+        },
+        {
+            "label": "陪伴小游戏",
+            "to": "/p/companion-games/"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "x_article",
+        "url": "https://x.com/longhaiqwe123/status/2128091278269452561",
+        "author": "@longhaiqwe123",
+        "published": "2026-12-02 19:37 (UTC+8)",
+        "fetched": "2026-12-03"
+    }
+}

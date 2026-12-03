@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" width="720" height="405" role="img" aria-label="10条顶级天花板驭人术">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4a359"/>
+      <stop offset="100%" stop-color="#f3d5a5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <rect x="20" y="20" width="680" height="365" rx="14" fill="none" stroke="#d4a359" stroke-opacity="0.24" stroke-width="1"/>
+
+  <!-- 右侧策略棋盘/同心圆意象 -->
+  <g transform="translate(550, 202)">
+    <circle r="112" fill="none" stroke="#d4a359" stroke-opacity="0.16" stroke-width="1"/>
+    <circle r="76" fill="none" stroke="#d4a359" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <circle r="38" fill="#d4a359" fill-opacity="0.12" stroke="#d4a359" stroke-opacity="0.55" stroke-width="1.2"/>
+    <line x1="-124" y1="0" x2="124" y2="0" stroke="#d4a359" stroke-opacity="0.15" stroke-width="1"/>
+    <line x1="0" y1="-124" x2="0" y2="124" stroke="#d4a359" stroke-opacity="0.15" stroke-width="1"/>
+    <text x="0" y="6" text-anchor="middle" font-family="-apple-system,'PingFang SC',sans-serif" font-size="16" font-weight="700" fill="#f3d5a5">10</text>
+    <text x="0" y="138" text-anchor="middle" font-family="-apple-system,'PingFang SC',sans-serif" font-size="12" fill="#94a3b8" letter-spacing="2">沟通 · 边界 · 影响力</text>
+  </g>
+
+  <!-- 左侧文案 -->
+  <g transform="translate(54, 76)">
+    <rect x="0" y="-14" width="144" height="26" rx="13" fill="#d4a359" fill-opacity="0.16"/>
+    <text x="72" y="4" text-anchor="middle" font-family="-apple-system,'PingFang SC',sans-serif" font-size="12" font-weight="600" fill="#f3d5a5" letter-spacing="1.5">职场博弈 · 沟通心理学</text>
+
+    <text x="0" y="68" font-family="-apple-system,'PingFang SC',sans-serif" font-size="36" font-weight="800" fill="#f8fafc">10条顶级天花板</text>
+    <text x="0" y="116" font-family="-apple-system,'PingFang SC',sans-serif" font-size="38" font-weight="800" fill="url(#gold)">驭人术</text>
+
+    <rect x="0" y="138" width="150" height="3" rx="1.5" fill="url(#gold)"/>
+
+    <text x="0" y="174" font-family="-apple-system,'PingFang SC',sans-serif" font-size="14" fill="#cbd5e1">沉默33秒 · 镜像定律 · 边界守护 · 逆向权威 · 反馈环</text>
+
+    <g transform="translate(0, 206)" font-family="-apple-system,'PingFang SC',sans-serif" font-size="12" fill="#e2e8f0">
+      <rect x="0" y="0" width="76" height="28" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#d4a359" stroke-opacity="0.32"/>
+      <text x="38" y="18" text-anchor="middle">破冰共情</text>
+      <rect x="86" y="0" width="76" height="28" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#d4a359" stroke-opacity="0.32"/>
+      <text x="124" y="18" text-anchor="middle">谈判控场</text>
+      <rect x="172" y="0" width="76" height="28" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#d4a359" stroke-opacity="0.32"/>
+      <text x="210" y="18" text-anchor="middle">信任建立</text>
+      <rect x="258" y="0" width="76" height="28" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#d4a359" stroke-opacity="0.32"/>
+      <text x="296" y="18" text-anchor="middle">边界保护</text>
+    </g>
+
+    <text x="0" y="274" font-family="-apple-system,'PingFang SC',sans-serif" font-size="13" fill="#94a3b8">了解人性，不是为了伤害别人，而是为了避免被伤害</text>
+  </g>
+</svg>

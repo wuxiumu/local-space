@@ -1,0 +1,32 @@
+{
+    "id": "companion-games",
+    "title": "高质量陪伴小游戏合集",
+    "desc": "陪伴系列 HTML5 亲子互动小游戏页：玩偶双语动物园、会动的小画板魔法复活、睡前急转弯故事骰与彩虹马林巴合奏，打开即玩。",
+    "type": "interactive",
+    "version": "0.2.0",
+    "status": "live",
+    "created": "2026-12-03",
+    "updated": "2026-12-03",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "小游戏乐园",
+            "to": "home"
+        },
+        {
+            "label": "深度解读",
+            "to": "/p/longhai-ai-companion/"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "original",
+        "url": "",
+        "author": "本站自研（灵感源自 @longhaiqwe123）",
+        "published": "2026-12-03",
+        "fetched": "2026-12-03"
+    }
+}

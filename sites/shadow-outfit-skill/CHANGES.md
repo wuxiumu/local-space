@@ -21,6 +21,10 @@
 - 新增 assets/img/infographic.svg（分类 + 标题 + 核心要点 + 平台数据快照），回填 hero.cover
 ### 为什么
 - 合集导航与信息流需要每站有图文封面；X 图片 CDN 不可达，用站内信息图替代
+- 修正：favicon 引用改为 proto_url+assets/img 实际文件（原补丁路径 404）
+
+- 附带修复：data/source.json 的 author.avatar 指向从未抓取的 media/avatar.jpg（404），已删除引用
+
 ### 下一步
 - 需要更精致的视觉时可人工重绘本图
 

@@ -1,0 +1,44 @@
+{
+    "id": "sunzi-duice",
+    "title": "孙子兵法：对策",
+    "desc": "十五条人际与职场破局策的深度解读：拆透博弈机制、附平静可直接复制的实战话术与慎用边界，把「不好意思」换回主动权。",
+    "type": "explainer",
+    "version": "0.2.0",
+    "status": "live",
+    "created": "2026-12-03",
+    "updated": "2026-12-03",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "总纲",
+            "to": "#intro"
+        },
+        {
+            "label": "十五策速查",
+            "to": "#tactics"
+        },
+        {
+            "label": "慎用红线",
+            "to": "#redline"
+        },
+        {
+            "label": "自检清单",
+            "to": "#practice"
+        },
+        {
+            "label": "原文对照",
+            "to": "#original"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "original",
+        "url": "",
+        "author": "",
+        "published": "",
+        "fetched": "2026-12-03"
+    }
+}

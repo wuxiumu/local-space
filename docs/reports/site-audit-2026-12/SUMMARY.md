@@ -46,3 +46,12 @@
 | xianyu-sell-results | ok | site.json title 长达41字，浏览器标签与搜索结果会被截断；layout.php 缺少 favicon、og:title、og:desc；site.js 同步加载阻塞页面渲染 | 3/0 | ✔ |
 | xianyu-system | ok | layout.php 缺少 og:title、og:description、；site.js 同步加载阻塞首屏渲染；source.php 中作者头像 img 的 alt 为空字符串，无障碍审计 | 3/0 | ✔ |
 | zhihu-gua | ok | layout.php 缺少 Open Graph 标签，社交分享无卡片；layout.php 无 favicon 导致浏览器请求 /favicon.；site.js 同步加载阻塞首屏渲染 | 2/0 | ✔ |
+
+## 复检与人工修正（批后审计）
+
+- 全量 `php -l`：0 失败；全部 site.json / content.json：JSON 有效；`status: draft` 无一被改
+- 回滚 2 处 content.json 回归（`proto_res` 自动拼 assets/ 的语义被误判，含审计脚本同源 bug 已修）：
+  ai-intel-hub hero.cover、sell-services-not-skills hero.cover
+- 修正 10 处 favicon 路径（补丁写了 `proto_url('img/…')`/约定文件名但不存在，统一改为实际存在的 assets/img 文件）
+- 附带修复历史断链：shadow-outfit-skill data/source.json 引用从未抓取的 media/avatar.jpg，已删除引用
+- 最终线上全量冒烟：39 个可路由页面 200，og 标签齐、site.js 全 defer、页面引用的站内资源 0 个 404

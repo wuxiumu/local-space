@@ -25,13 +25,53 @@ function proto_mime(string $ext): ?string {
     };
 }
 
-/** 输出静态文件（原型阶段只有图片 / css / js，不做 Range） */
+/** 输出静态文件（支持标准 HTTP Range 206，确保 Safari / WKWebView 正常播放 mp4/mp3） */
 function proto_serve_static(string $file, int $maxAge = 3600): void {
     $mime = proto_mime(strtolower(pathinfo($file, PATHINFO_EXTENSION))) ?? throw new ProtoError('不支持的文件类型', 404);
+    $size = filesize($file);
+    if ($size === false) throw new ProtoError('文件不可读', 404);
+
     header('Content-Type: ' . $mime);
-    header('Content-Length: ' . (string)filesize($file));
+    header('Accept-Ranges: bytes');
     header('Cache-Control: public, max-age=' . $maxAge);
     header('X-Content-Type-Options: nosniff');
+
+    $range = $_SERVER['HTTP_RANGE'] ?? '';
+    if ($range !== '' && preg_match('/^bytes=(\d*)-(\d*)$/', $range, $m) && $size > 0) {
+        $start = $m[1] === '' ? 0 : (int)$m[1];
+        $end = $m[2] === '' ? $size - 1 : min((int)$m[2], $size - 1);
+        if ($m[1] === '' && $m[2] !== '') {
+            $suffix = (int)$m[2];
+            $start = max(0, $size - $suffix);
+            $end = $size - 1;
+        }
+        if ($start > $end || $start >= $size) {
+            http_response_code(416);
+            header("Content-Range: bytes */$size");
+            exit;
+        }
+        $len = $end - $start + 1;
+        http_response_code(206);
+        header("Content-Range: bytes $start-$end/$size");
+        header('Content-Length: ' . (string)$len);
+        if (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'HEAD') {
+            $fp = fopen($file, 'rb');
+            if ($fp !== false) {
+                fseek($fp, $start);
+                $left = $len;
+                while ($left > 0 && !feof($fp)) {
+                    $chunk = fread($fp, min(65536, $left));
+                    if ($chunk === false || $chunk === '') break;
+                    echo $chunk;
+                    $left -= strlen($chunk);
+                }
+                fclose($fp);
+            }
+        }
+        exit;
+    }
+
+    header('Content-Length: ' . (string)$size);
     if (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'HEAD') readfile($file);
     exit;
 }

@@ -1,0 +1,359 @@
+/* 陪伴系列 HTML5 亲子小游戏 · 暖色绘本玩具盒主题 + 睡前护眼夜灯模式 */
+:root {
+  --bg: #fffbf2;
+  --paper: #ffffff;
+  --soft: #fff4e0;
+  --ink: #2d241e;
+  --muted: #705d4e;
+  --line: #eedec8;
+  --coral: #ee6c4d;
+  --coral-d: #c95134;
+  --teal: #2a9d8f;
+  --teal-d: #1f7d72;
+  --amber: #f4a261;
+  --amber-d: #d47f3b;
+  --purple: #7c6ae6;
+  --purple-d: #5c4bc4;
+  --accent: #ee6c4d;
+  --accent-dark: #c95134;
+  --radius: 22px;
+  --shadow: 0 12px 32px rgba(122, 77, 36, .09);
+  --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+body.is-night {
+  --bg: #171b2e;
+  --paper: #222742;
+  --soft: #2b3152;
+  --ink: #f6efe2;
+  --muted: #b8bdd6;
+  --line: #394066;
+  --shadow: 0 12px 34px rgba(5, 8, 22, .45);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased;
+  transition: background .25s, color .25s;
+}
+a { color: var(--coral); }
+code { padding: 1px 6px; border-radius: 6px; background: rgba(128, 96, 64, .12); font-family: var(--mono); font-size: .9em; }
+
+/* ---------- 顶部导航 ---------- */
+.topbar {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-inner { max-width: 1080px; margin: 0 auto; padding: 0 18px; height: 56px; display: flex; align-items: center; gap: 14px; }
+.brand { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font-weight: 800; font-size: 16px; white-space: nowrap; }
+.brand-badge { width: 30px; height: 30px; border-radius: 10px; background: linear-gradient(135deg, #ffd166, #ff8a4c); display: grid; place-items: center; font-size: 16px; }
+.nav { margin-left: auto; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+.nav a { padding: 6px 12px; border-radius: 999px; color: var(--muted); text-decoration: none; font-size: 13.5px; font-weight: 600; white-space: nowrap; }
+.nav a:hover { background: var(--soft); color: var(--ink); }
+.nav a.is-active { background: var(--ink); color: var(--paper); }
+
+/* ---------- 主容器 ---------- */
+.page { max-width: 1080px; margin: 0 auto; padding: 18px 18px 40px; }
+.arcade { display: grid; gap: 18px; }
+
+/* ---------- 亲子定制头 ---------- */
+.family-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 20px 22px; border-radius: var(--radius); background: var(--paper); border: 1.5px solid var(--line); box-shadow: var(--shadow);
+}
+.family-left { display: grid; gap: 12px; flex: 1 1 480px; }
+.kicker-pill {
+  display: inline-block; padding: 3px 11px; border-radius: 999px;
+  background: linear-gradient(90deg, #ffe7be, #d7f5ef); color: #5b3b1e; font-size: 12px; font-weight: 800;
+}
+.family-title-wrap h1 { margin: 6px 0 0; font-size: clamp(22px, 3.2vw, 29px); line-height: 1.25; }
+.family-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.kid-input-wrap {
+  display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px;
+  border-radius: 14px; background: var(--soft); border: 1.5px solid var(--line); font-size: 13px; font-weight: 700; color: var(--muted);
+}
+.kid-input-wrap input {
+  width: 78px; border: 0; background: transparent; color: var(--ink);
+  font: inherit; font-size: 15px; font-weight: 800; outline: none;
+}
+.plushie-pick { display: flex; flex-wrap: wrap; gap: 6px; }
+.plushie-btn {
+  display: inline-flex; align-items: center; gap: 5px; padding: 6px 11px; border-radius: 999px;
+  border: 1.5px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer;
+  font: inherit; font-size: 13px; font-weight: 700; transition: transform .1s, border-color .15s, background .15s;
+}
+.plushie-btn:hover { transform: translateY(-1px); border-color: var(--amber); }
+.plushie-btn.is-on { background: #fff0d4; border-color: var(--amber-d); color: #7a410d; }
+body.is-night .plushie-btn.is-on { background: #413866; border-color: #ffd166; color: #ffe7a8; }
+
+.family-right { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.star-counter {
+  display: flex; align-items: center; gap: 8px; padding: 9px 15px; border-radius: 16px;
+  background: linear-gradient(135deg, #fff2c6, #ffe0a3); color: #6e3d0a; font-size: 13px; font-weight: 700;
+}
+.star-counter strong { font-size: 22px; font-variant-numeric: tabular-nums; }
+.util-btns { display: flex; gap: 8px; }
+.pill-toggle {
+  padding: 9px 13px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--paper); color: var(--ink);
+  font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.pill-toggle.is-on { background: var(--teal); border-color: var(--teal-d); color: #fff; }
+
+/* ---------- 5 游戏标签 ---------- */
+.game-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.gtab {
+  display: flex; align-items: center; gap: 10px; padding: 12px 14px; text-align: left;
+  border-radius: 18px; border: 2px solid var(--line); background: var(--paper); color: var(--ink);
+  font: inherit; cursor: pointer; box-shadow: 0 4px 0 var(--line); transition: transform .08s, box-shadow .08s, border-color .15s;
+}
+.gtab:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--line); }
+.gtab i { font-style: normal; font-size: 26px; line-height: 1; flex: none; }
+.gtab span { display: grid; line-height: 1.25; min-width: 0; }
+.gtab b { font-size: 14.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gtab small { font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gtab.is-on {
+  border-color: var(--coral); background: linear-gradient(180deg, #fff6f2, #ffeae2);
+  box-shadow: 0 4px 0 #e6a997;
+}
+body.is-night .gtab.is-on { background: #362e57; border-color: #ff9c7a; box-shadow: 0 4px 0 #1b1730; }
+
+/* ---------- 游戏面板容器 ---------- */
+.panel {
+  display: none; padding: 24px; border-radius: var(--radius); background: var(--paper);
+  border: 1.5px solid var(--line); box-shadow: var(--shadow);
+}
+.panel.is-show { display: grid; gap: 18px; }
+.is-hidden { display: none !important; }
+.panel-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.panel-head h2 { margin: 0 0 4px; font-size: 22px; line-height: 1.3; }
+.panel-head p { margin: 0; font-size: 14.5px; color: var(--muted); max-width: 640px; }
+.mode-switch { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* ---------- 玩具感 3D 按钮 ---------- */
+.toy-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  padding: 11px 18px; border-radius: 15px; border: 0; cursor: pointer; text-decoration: none;
+  font: inherit; font-size: 14.5px; font-weight: 800; line-height: 1.2;
+  transition: transform .07s, box-shadow .07s, filter .15s;
+}
+.toy-btn:active { transform: translateY(3px); }
+.toy-coral { background: var(--coral); color: #fff; box-shadow: 0 4px 0 var(--coral-d); }
+.toy-coral:active { box-shadow: 0 1px 0 var(--coral-d); }
+.toy-teal { background: var(--teal); color: #fff; box-shadow: 0 4px 0 var(--teal-d); }
+.toy-teal:active { box-shadow: 0 1px 0 var(--teal-d); }
+.toy-amber { background: var(--amber); color: #fff; box-shadow: 0 4px 0 var(--amber-d); }
+.toy-amber:active { box-shadow: 0 1px 0 var(--amber-d); }
+.toy-purple { background: var(--purple); color: #fff; box-shadow: 0 4px 0 var(--purple-d); }
+.toy-purple:active { box-shadow: 0 1px 0 var(--purple-d); }
+.toy-cream { background: var(--soft); color: var(--ink); border: 1.5px solid var(--line); box-shadow: 0 3px 0 var(--line); }
+.toy-cream:active { box-shadow: 0 1px 0 var(--line); }
+.toy-btn.is-on { outline: 3px solid rgba(45, 36, 30, .18); }
+
+.tool-chip {
+  padding: 7px 12px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--paper); color: var(--ink);
+  font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.tool-chip.is-on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+
+/* ---------- 游戏 1：动物园 ---------- */
+.stage-wrap { position: relative; border-radius: 20px; overflow: hidden; border: 2px solid var(--line); background: #eaf7f0; }
+.stage-canvas { display: block; width: 100%; height: auto; cursor: pointer; touch-action: manipulation; }
+.subtitle-bar {
+  position: absolute; left: 14px; right: 14px; bottom: 14px; padding: 11px 16px; border-radius: 14px;
+  background: rgba(24, 20, 18, .76); backdrop-filter: blur(6px); color: #fff; text-align: center;
+  pointer-events: none;
+}
+.sub-en { margin: 0; font-size: clamp(15px, 2.3vw, 20px); font-weight: 800; letter-spacing: .01em; color: #ffe799; }
+.sub-zh { margin: 2px 0 0; font-size: clamp(13px, 1.8vw, 15px); color: #f6f1ea; }
+
+.zoo-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.animal-strip { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; }
+.animal-tile {
+  display: grid; justify-items: center; gap: 2px; padding: 10px 6px; border-radius: 15px;
+  border: 2px solid var(--line); background: var(--soft); color: var(--ink); cursor: pointer; font: inherit;
+  transition: transform .1s, border-color .15s;
+}
+.animal-tile span { font-size: 26px; line-height: 1.1; }
+.animal-tile b { font-size: 12.5px; }
+.animal-tile small { font-size: 11px; color: var(--muted); }
+.animal-tile.is-on { border-color: var(--coral); background: #fff0e8; transform: translateY(-2px); }
+body.is-night .animal-tile.is-on { background: #3f3159; }
+
+.parent-prompt {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+  padding: 14px 18px; border-radius: 16px; background: linear-gradient(135deg, #fff5e3, #e8f8f5);
+  border: 1.5px dashed #e2b887;
+}
+body.is-night .parent-prompt { background: #2d3252; border-color: #5b6399; }
+.pp-badge { padding: 4px 10px; border-radius: 999px; background: var(--coral); color: #fff; font-size: 12px; font-weight: 800; white-space: nowrap; }
+.parent-prompt p { margin: 0; font-size: 15px; font-weight: 600; color: var(--ink); flex: 1 1 280px; }
+
+.quiz-banner {
+  text-align: center; padding: 22px; border-radius: 18px; background: var(--soft); border: 1.5px solid var(--line);
+  display: grid; gap: 10px; justify-items: center;
+}
+.quiz-kicker { margin: 0; font-size: 13px; color: var(--muted); font-weight: 700; }
+.quiz-banner h3 { margin: 0; font-size: clamp(22px, 3.2vw, 30px); color: var(--coral-d); }
+.quiz-btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.quiz-score { margin: 0; font-size: 14px; color: var(--muted); }
+.quiz-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+.quiz-card {
+  display: grid; justify-items: center; gap: 6px; padding: 22px 14px; border-radius: 20px;
+  border: 2.5px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; font: inherit;
+  box-shadow: 0 5px 0 var(--line); transition: transform .1s, border-color .15s;
+}
+.quiz-card:hover { transform: translateY(-2px); border-color: var(--teal); }
+.quiz-card span { font-size: 52px; line-height: 1.1; }
+.quiz-card b { font-size: 18px; }
+.quiz-card.is-right { border-color: #2a9d8f; background: #e2f7f3; color: #165e55; }
+.quiz-card.is-wrong { border-color: #e76f51; background: #fdeae5; }
+
+/* ---------- 游戏 2：会动的小画板 ---------- */
+.codraw-banner {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+  padding: 12px 16px; border-radius: 14px; background: var(--soft); border: 1.5px solid var(--line); font-size: 14px;
+}
+.mini-link { margin-left: auto; border: 0; background: none; color: var(--coral); font: inherit; font-weight: 700; cursor: pointer; }
+.doodle-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.tool-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.color-dot {
+  width: 30px; height: 30px; border-radius: 50%; border: 3px solid #fff; cursor: pointer;
+  box-shadow: 0 0 0 1.5px rgba(45, 36, 30, .2); transition: transform .1s;
+}
+.color-dot.is-on { transform: scale(1.22); box-shadow: 0 0 0 3px var(--ink); }
+.doodle-canvas-box {
+  border-radius: 20px; overflow: hidden; border: 2.5px dashed #e2c5a1; background: #fffdf7;
+  box-shadow: inset 0 2px 10px rgba(139, 94, 60, .06);
+}
+.draw-canvas { display: block; width: 100%; height: auto; touch-action: none; cursor: crosshair; }
+.doodle-bottom-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.stencil-group, .doodle-edit-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.bar-label { font-size: 13px; color: var(--muted); font-weight: 700; }
+.live-hint-pill {
+  position: absolute; left: 50%; top: 12px; transform: translateX(-50%);
+  padding: 6px 14px; border-radius: 999px; background: rgba(20, 26, 44, .72); color: #fff;
+  font-size: 12.5px; font-weight: 700; white-space: nowrap; max-width: calc(100% - 24px); overflow: hidden; text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+/* ---------- 游戏 3：睡前急转弯 + 故事骰 ---------- */
+.bedtime-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 18px; align-items: start; }
+.riddle-box, .dice-box { display: grid; gap: 14px; }
+.riddle-cats { display: flex; flex-wrap: wrap; gap: 6px; }
+.riddle-card {
+  padding: 24px; border-radius: 20px; min-height: 230px; display: grid; gap: 14px; align-content: start;
+  background: linear-gradient(155deg, #252b4a, #373164); color: #fffaf0; box-shadow: 0 10px 26px rgba(32, 30, 68, .22);
+}
+.riddle-meta { display: flex; justify-content: space-between; font-size: 12.5px; color: #c7cbeb; }
+.riddle-tag { padding: 2px 10px; border-radius: 999px; background: rgba(255, 214, 112, .18); color: #ffe082; font-weight: 700; }
+.riddle-q { margin: 0; font-size: clamp(20px, 2.5vw, 25px); line-height: 1.45; }
+.riddle-hint { margin: 0; padding: 10px 14px; border-radius: 12px; background: rgba(255, 255, 255, .1); font-size: 14.5px; color: #ffe6a7; }
+.riddle-answer { padding: 14px 16px; border-radius: 14px; background: rgba(42, 157, 143, .24); border: 1px solid rgba(125, 226, 209, .45); display: grid; gap: 6px; }
+.riddle-ans-title { font-size: 12px; font-weight: 800; color: #90f1df; letter-spacing: .06em; }
+.riddle-ans-text { margin: 0; font-size: 19px; font-weight: 800; color: #fff; }
+.riddle-chat { font-size: 13.5px; color: #e2f7f4; line-height: 1.6; }
+.riddle-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.dice-box { padding: 20px; border-radius: 20px; background: var(--soft); border: 1.5px solid var(--line); }
+.dice-box h3 { margin: 0; font-size: 19px; }
+.dice-sub { margin: 0; font-size: 13.5px; color: var(--muted); }
+.dice-slots { display: grid; gap: 10px; }
+.dice-slot {
+  padding: 12px 14px; border-radius: 14px; background: var(--paper); border: 1.5px solid var(--line);
+  display: grid; gap: 3px;
+}
+.dice-slot small { font-size: 11.5px; color: var(--muted); font-weight: 700; }
+.dice-slot strong { font-size: 15.5px; color: var(--ink); }
+.dice-slot.is-rolling { border-color: var(--purple); transform: scale(1.02); }
+.dice-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.story-steps { margin: 0; padding-left: 18px; display: grid; gap: 5px; font-size: 13px; color: var(--muted); }
+.story-steps em { font-style: normal; color: var(--coral-d); font-weight: 700; }
+
+/* ---------- 游戏 4：彩虹马林巴节奏 ---------- */
+.rhythm-status { padding: 14px 16px; border-radius: 16px; background: var(--soft); border: 1.5px solid var(--line); }
+.song-bar, .echo-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; font-size: 14px; font-weight: 700; }
+.echo-msg { flex: 1 1 260px; color: var(--ink); }
+.echo-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.rhythm-stage-wrap { background: #1e243e; }
+.marimba-keys { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+.mkey {
+  position: relative; display: grid; justify-items: center; align-content: center; gap: 4px;
+  min-height: 118px; border-radius: 20px; border: 0; cursor: pointer; color: #fff; font: inherit;
+  transition: transform .07s, filter .1s, box-shadow .07s; user-select: none; -webkit-user-select: none;
+  touch-action: manipulation;
+}
+.mkey b { font-size: 22px; font-weight: 900; }
+.mkey span { font-size: 12px; opacity: .85; font-weight: 700; }
+.mkey i { font-style: normal; font-size: 18px; }
+.mkey.k0 { background: #ef5b5b; box-shadow: 0 7px 0 #c53b3b; }
+.mkey.k1 { background: #f48c36; box-shadow: 0 7px 0 #c86a1c; }
+.mkey.k2 { background: #f2c138; color: #3e2b04; box-shadow: 0 7px 0 #c7981b; }
+.mkey.k3 { background: #36b37e; box-shadow: 0 7px 0 #21875c; }
+.mkey.k4 { background: #3b9ae1; box-shadow: 0 7px 0 #2374b3; }
+.mkey.k5 { background: #8c6be6; box-shadow: 0 7px 0 #6445bd; }
+.mkey.is-hit, .mkey:active { transform: translateY(5px); filter: brightness(1.12); box-shadow: 0 2px 0 rgba(0, 0, 0, .22); }
+.mkey.is-guide { animation: pulseKey 1s infinite; outline: 4px solid #fff; }
+@keyframes pulseKey {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+.rhythm-tip { margin: 0; font-size: 13px; color: var(--muted); text-align: center; }
+
+/* ---------- 面板 5：陪伴日记 ---------- */
+.diary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+.diary-form, .diary-wall { padding: 20px; border-radius: 18px; background: var(--soft); border: 1.5px solid var(--line); display: grid; gap: 14px; }
+.diary-form h3, .diary-wall h3 { margin: 0; font-size: 18px; }
+.form-row { display: grid; gap: 6px; }
+.form-row label { font-size: 13.5px; font-weight: 700; color: var(--muted); }
+.form-row select, .form-row textarea {
+  width: 100%; padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--line);
+  background: var(--paper); color: var(--ink); font: inherit; font-size: 14.5px;
+}
+.mood-picks { display: flex; flex-wrap: wrap; gap: 6px; }
+.form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.diary-msg { font-size: 13px; font-weight: 700; color: var(--teal-d); }
+.diary-wall-head { display: flex; align-items: baseline; justify-content: space-between; }
+.diary-count { font-size: 12.5px; color: var(--muted); font-weight: 700; }
+.diary-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; max-height: 340px; overflow: auto; }
+.diary-item { padding: 12px 14px; border-radius: 14px; background: var(--paper); border: 1px solid var(--line); display: grid; gap: 5px; }
+.diary-item-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 12.5px; color: var(--muted); }
+.diary-item-top strong { color: var(--coral-d); }
+.diary-item p { margin: 0; font-size: 14.5px; color: var(--ink); }
+.diary-empty { padding: 18px; text-align: center; font-size: 14px; color: var(--muted); }
+.diary-bridge {
+  padding: 14px; border-radius: 14px; background: var(--paper); border: 1.5px dashed var(--teal);
+  display: grid; gap: 10px; justify-items: start; font-size: 13.5px;
+}
+.diary-bridge p { margin: 0; }
+
+/* ---------- 页脚 & Toast ---------- */
+.foot { max-width: 1080px; margin: 20px auto 50px; padding: 20px 18px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+.foot-note { margin: 0 0 6px; font-weight: 700; color: var(--ink); }
+.foot-meta { margin: 0; }
+.toast {
+  position: fixed; left: 50%; bottom: 26px; z-index: 100; padding: 10px 18px; border-radius: 999px;
+  background: #2d241e; color: #fff; font-size: 13.5px; font-weight: 700;
+  opacity: 0; pointer-events: none; transform: translateX(-50%) translateY(10px); transition: opacity .2s, transform .2s;
+}
+.toast.is-show { opacity: .96; transform: translateX(-50%) translateY(0); }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 900px) {
+  .game-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .animal-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .bedtime-grid, .diary-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .page { padding: 12px 12px 32px; }
+  .family-bar, .panel { padding: 16px; border-radius: 18px; }
+  .game-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gtab small { display: none; }
+  .marimba-keys { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .mkey { min-height: 86px; }
+  .quiz-grid { grid-template-columns: 1fr; }
+}

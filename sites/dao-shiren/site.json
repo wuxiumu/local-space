@@ -1,0 +1,36 @@
+{
+    "id": "dao-shiren",
+    "title": "道家识人术",
+    "desc": "从道家角度看，你驾驭不住的东西才会显相：看一个人不要看他少什么，要看他多什么。",
+    "type": "explainer",
+    "version": "0.3.1",
+    "status": "live",
+    "created": "2026-12-03",
+    "updated": "2026-12-03",
+    "entry": "home",
+    "nav": [
+        {
+            "label": "原文对照",
+            "to": "#original"
+        },
+        {
+            "label": "本站解读",
+            "to": "#logic"
+        },
+        {
+            "label": "自省清单",
+            "to": "#practice"
+        },
+        {
+            "label": "迭代记录",
+            "to": "changelog"
+        }
+    ],
+    "source": {
+        "kind": "original",
+        "url": "",
+        "author": "",
+        "published": "",
+        "fetched": "2026-12-03"
+    }
+}

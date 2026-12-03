@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350" role="img" aria-label="人机分工与两套 MAGI-2 视频生成流水线架构图">
+  <rect width="720" height="350" rx="18" fill="#FFFDF9" stroke="#EADBC8" stroke-width="1.5"/>
+
+  <text x="28" y="36" fill="#2A211B" font-family="-apple-system,PingFang SC,sans-serif" font-size="16" font-weight="800">工程化流水线总览：人做「审美与陪伴」，Agent 扛「重复执行」</text>
+  <text x="28" y="56" fill="#7A6557" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">基于 OpenDesign Go 云端 API（MAGI-2 原生音画同步 + First-Frame 首帧约束）</text>
+
+  <!-- 人类输入层 -->
+  <rect x="28" y="74" width="664" height="44" rx="12" fill="#FFF3E4" stroke="#EBC99E"/>
+  <text x="44" y="101" fill="#A85616" font-family="-apple-system,PingFang SC,sans-serif" font-size="13" font-weight="700">人类家长只做 3 件事</text>
+  <rect x="192" y="83" width="145" height="26" rx="8" fill="#FFFFFF"/><text x="264" y="100" text-anchor="middle" fill="#2A211B" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">① .env 存 API Key</text>
+  <rect x="348" y="83" width="166" height="26" rx="8" fill="#FFFFFF"/><text x="431" y="100" text-anchor="middle" fill="#2A211B" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">② 传参考图 + API 文档</text>
+  <rect x="525" y="83" width="154" height="26" rx="8" fill="#FFFFFF"/><text x="602" y="100" text-anchor="middle" fill="#2A211B" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">③ 看三联帧把关像不像</text>
+
+  <!-- 场景一 -->
+  <text x="28" y="144" fill="#B84323" font-family="-apple-system,PingFang SC,sans-serif" font-size="13" font-weight="700">流水线 A · 玩偶双语动画（9:16 竖屏 · 7 镜 · 36.4 秒）</text>
+  <g transform="translate(28,154)">
+    <rect x="0" y="0" width="146" height="66" rx="12" fill="#FFF7F0" stroke="#E9C2A6"/>
+    <text x="73" y="24" text-anchor="middle" fill="#B84323" font-family="-apple-system,PingFang SC,sans-serif" font-size="12" font-weight="700">1. 上传并缓存资产</text>
+    <text x="73" y="43" text-anchor="middle" fill="#6D5849" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">Elsa + Sunny 参考图</text>
+    <text x="73" y="57" text-anchor="middle" fill="#6D5849" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">资产 ID 本地复用</text>
+
+    <text x="159" y="37" text-anchor="middle" fill="#D95D39" font-size="16" font-weight="700">→</text>
+
+    <rect x="172" y="0" width="154" height="66" rx="12" fill="#FFF7F0" stroke="#E9C2A6"/>
+    <text x="249" y="24" text-anchor="middle" fill="#B84323" font-family="-apple-system,PingFang SC,sans-serif" font-size="12" font-weight="700">2. 7 镜排队 + 续传</text>
+    <text x="249" y="43" text-anchor="middle" fill="#6D5849" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">MAGI-2 双人英文对话</text>
+    <text x="249" y="57" text-anchor="middle" fill="#6D5849" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">原生口型 + 环境音效</text>
+
+    <text x="339" y="37" text-anchor="middle" fill="#D95D39" font-size="16" font-weight="700">→</text>
+
+    <rect x="352" y="0" width="146" height="66" rx="12" fill="#FFF7F0" stroke="#E9C2A6"/>
+    <text x="425" y="24" text-anchor="middle" fill="#B84323" font-family="-apple-system,PingFang SC,sans-serif" font-size="12" font-weight="700">3. ffmpeg 抽帧质检</text>
+    <text x="425" y="43" text-anchor="middle" fill="#6D5849" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">抽第 12 / 60 / 108 帧</text>
+    <text x="425" y="57" text-anchor="middle" fill="#6D5849" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">拼三联图防画崩</text>
+
+    <text x="511" y="37" text-anchor="middle" fill="#D95D39" font-size="16" font-weight="700">→</text>
+
+    <rect x="524" y="0" width="140" height="66" rx="12" fill="#D95D39"/>
+    <text x="594" y="24" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system,PingFang SC,sans-serif" font-size="12" font-weight="700">4. 母带 + 双语字幕</text>
+    <text x="594" y="43" text-anchor="middle" fill="#FFE8DC" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">25fps · 44100Hz 统一</text>
+    <text x="594" y="57" text-anchor="middle" fill="#FFE8DC" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">半透明深色底条压字</text>
+  </g>
+
+  <!-- 场景二 -->
+  <text x="28" y="248" fill="#1F6F63" font-family="-apple-system,PingFang SC,sans-serif" font-size="13" font-weight="700">流水线 B · 手绘画 10 秒无缝续写（1:1 方形 · 2 镜 · 10.36 秒）</text>
+  <g transform="translate(28,258)">
+    <rect x="0" y="0" width="204" height="66" rx="12" fill="#EEF8F6" stroke="#B6DFD7"/>
+    <text x="102" y="24" text-anchor="middle" fill="#1F6F63" font-family="-apple-system,PingFang SC,sans-serif" font-size="12" font-weight="700">1. 首帧约束生成镜 1（5s）</text>
+    <text x="102" y="43" text-anchor="middle" fill="#46655F" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">3D 彩泥海马 → 蓝绿海底</text>
+    <text x="102" y="57" text-anchor="middle" fill="#46655F" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">水泡声 + 马林巴琴旋律</text>
+
+    <text x="218" y="37" text-anchor="middle" fill="#2A8A7B" font-size="16" font-weight="700">→</text>
+
+    <rect x="232" y="0" width="204" height="66" rx="12" fill="#EEF8F6" stroke="#B6DFD7"/>
+    <text x="334" y="24" text-anchor="middle" fill="#1F6F63" font-family="-apple-system,PingFang SC,sans-serif" font-size="12" font-weight="700">2. ffmpeg 抽尾帧续写镜 2</text>
+    <text x="334" y="43" text-anchor="middle" fill="#46655F" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">上传镜 1 最后一帧作首帧</text>
+    <text x="334" y="57" text-anchor="middle" fill="#46655F" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">绕海草转圈 + 碰头吐泡泡</text>
+
+    <text x="450" y="37" text-anchor="middle" fill="#2A8A7B" font-size="16" font-weight="700">→</text>
+
+    <rect x="464" y="0" width="200" height="66" rx="12" fill="#2A8A7B"/>
+    <text x="564" y="24" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system,PingFang SC,sans-serif" font-size="12" font-weight="700">3. 裁 1 帧防停顿无缝拼接</text>
+    <text x="564" y="43" text-anchor="middle" fill="#DCF6F1" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">合并时裁掉镜 2 第 1 帧</text>
+    <text x="564" y="57" text-anchor="middle" fill="#DCF6F1" font-family="-apple-system,PingFang SC,sans-serif" font-size="11">丝滑输出 10.36 秒成片</text>
+  </g>
+</svg>

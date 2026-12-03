@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" width="720" height="405" role="img" aria-label="高质量陪伴小游戏合集封面图">
+  <defs>
+    <linearGradient id="gBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="50%" stop-color="#FFF2DC"/>
+      <stop offset="100%" stop-color="#E6F7F4"/>
+    </linearGradient>
+    <filter id="gSh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#8B5E3C" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="720" height="405" fill="url(#gBg)"/>
+  <circle cx="660" cy="60" r="85" fill="#FFD166" opacity="0.28"/>
+  <circle cx="65" cy="360" r="95" fill="#4DB6AC" opacity="0.2"/>
+
+  <rect x="36" y="28" width="218" height="28" rx="14" fill="#2A8A7B"/>
+  <text x="145" y="47" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.5" font-weight="700">陪伴系列 · HTML5 亲子小游戏</text>
+
+  <text x="36" y="102" fill="#2D241E" font-family="-apple-system,PingFang SC,sans-serif" font-size="33" font-weight="800">高质量陪伴小游戏合集</text>
+  <text x="36" y="132" fill="#6F5D4F" font-family="-apple-system,PingFang SC,sans-serif" font-size="15">打开即玩 · 零广告零依赖 · 专为父母和孩子面对面互动设计</text>
+
+  <g filter="url(#gSh)">
+    <rect x="36" y="160" width="152" height="176" rx="18" fill="#FFFFFF" stroke="#F6D8B4"/>
+    <rect x="202" y="160" width="152" height="176" rx="18" fill="#FFFFFF" stroke="#BBE2DB"/>
+    <rect x="368" y="160" width="152" height="176" rx="18" fill="#FFFFFF" stroke="#D3C9EC"/>
+    <rect x="534" y="160" width="152" height="176" rx="18" fill="#FFFFFF" stroke="#F7C5B8"/>
+  </g>
+
+  <circle cx="112" cy="212" r="28" fill="#FFF1D0"/>
+  <text x="112" y="222" text-anchor="middle" font-size="30">🐯</text>
+  <text x="112" y="268" text-anchor="middle" fill="#2D241E" font-family="-apple-system,PingFang SC,sans-serif" font-size="15" font-weight="800">玩偶动物园</text>
+  <text x="112" y="292" text-anchor="middle" fill="#7A6557" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">双语语音跟读</text>
+  <text x="112" y="311" text-anchor="middle" fill="#7A6557" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">听音找动物挑战</text>
+
+  <circle cx="278" cy="212" r="28" fill="#DCF4F0"/>
+  <text x="278" y="222" text-anchor="middle" font-size="30">🎨</text>
+  <text x="278" y="268" text-anchor="middle" fill="#2D241E" font-family="-apple-system,PingFang SC,sans-serif" font-size="15" font-weight="800">会动的小画板</text>
+  <text x="278" y="292" text-anchor="middle" fill="#7A6557" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">3D 彩泥魔法笔</text>
+  <text x="278" y="311" text-anchor="middle" fill="#7A6557" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">一键复活游海底</text>
+
+  <circle cx="444" cy="212" r="28" fill="#ECE7FA"/>
+  <text x="444" y="222" text-anchor="middle" font-size="30">🌙</text>
+  <text x="444" y="268" text-anchor="middle" fill="#2D241E" font-family="-apple-system,PingFang SC,sans-serif" font-size="15" font-weight="800">睡前急转弯</text>
+  <text x="444" y="292" text-anchor="middle" fill="#7A6557" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">24 道童趣谜题</text>
+  <text x="444" y="311" text-anchor="middle" fill="#7A6557" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">亲子故事接龙骰</text>
+
+  <circle cx="610" cy="212" r="28" fill="#FDE7DF"/>
+  <text x="610" y="222" text-anchor="middle" font-size="30">🎵</text>
+  <text x="610" y="268" text-anchor="middle" fill="#2D241E" font-family="-apple-system,PingFang SC,sans-serif" font-size="15" font-weight="800">彩虹节奏合奏</text>
+  <text x="610" y="292" text-anchor="middle" fill="#7A6557" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">马林巴你敲我学</text>
+  <text x="610" y="311" text-anchor="middle" fill="#7A6557" font-family="-apple-system,PingFang SC,sans-serif" font-size="12">双人同屏弹儿歌</text>
+
+  <text x="36" y="378" fill="#7A6557" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.5">灵感源自龙海《AI 辅助高质量陪伴》：注意力聚焦 + 双方真实来回互动</text>
+</svg>

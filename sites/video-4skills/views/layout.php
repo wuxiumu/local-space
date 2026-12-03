@@ -16,7 +16,7 @@ $home = proto_url($site);
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= h(proto_title() ?: (string)$site['title']) ?></title>
 <meta name="description" content="<?= h((string)($site['desc'] ?? '')) ?>">
-<link rel="icon" href="<?= proto_url($site, 'assets/css/favicon.svg') ?>" type="image/svg+xml">
+<link rel="icon" href="<?= proto_url($site, 'assets/img/infographic.svg') ?>" type="image/svg+xml">
 <meta name="theme-color" content="#f26d21">
 <meta property="og:type" content="article">
 <meta property="og:title" content="<?= h(proto_title() ?: (string)$site['title']) ?>">
