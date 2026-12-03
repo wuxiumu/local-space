@@ -1,0 +1,34 @@
+<section class="sc-section" id="contentFeed" aria-label="原型站图文卡片">
+  <div class="sc-head">
+    <div class="sc-title-group">
+      <h2 data-sc="sectionTitle">原型站与专题图文库</h2>
+      <p class="sc-summary" data-sc="feedSummary">正在加载内容卡片…</p>
+    </div>
+    <div class="sc-tools">
+      <button class="sc-tool-btn" data-sc="btnResetFilters" type="button" hidden>重置筛选</button>
+      <div class="sc-density" role="group" aria-label="卡片密度">
+        <button class="sc-density-btn is-active" type="button" data-sc-cols="4" title="4 列大屏视图">4列</button>
+        <button class="sc-density-btn" type="button" data-sc-cols="3" title="3 列大图视图">3列</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="sc-grid" data-sc="cardsGrid" data-cols="4"></div>
+
+  <div class="sc-empty" data-sc="emptyState" hidden>
+    <div class="sc-empty-icon" aria-hidden="true">🔎</div>
+    <h3>没有找到匹配的站点</h3>
+    <p>试试更换搜索关键词，或切换到「全部」分类浏览所有内容。</p>
+    <button class="sc-btn-reset" data-sc="btnEmptyReset" type="button">查看全部站点</button>
+  </div>
+
+  <div class="sc-footer" data-sc="feedFooter">
+    <div class="sc-loading" data-sc="loadingMore" hidden>
+      <span class="sc-spinner" aria-hidden="true"></span>
+      <span>正在加载更多图文卡片…</span>
+    </div>
+    <button class="sc-load-more" data-sc="btnLoadMore" type="button" hidden>加载更多内容</button>
+    <div class="sc-end" data-sc="feedEnd" hidden></div>
+    <div class="sc-sentinel" data-sc="sentinel" aria-hidden="true"></div>
+  </div>
+</section>

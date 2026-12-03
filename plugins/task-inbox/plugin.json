@@ -1,0 +1,23 @@
+{
+  "id": "task-inbox",
+  "name": "任务与灵感收集箱（CRUD）",
+  "version": "1.0.0",
+  "slot": "dashboard",
+  "order": 15,
+  "enabled": true,
+  "author": "Local Space",
+  "description": "首页快速收集待研究链接（如 X 推文、文章、GitHub）与文字描述，支持列表查看、状态流转、编辑、删除、按关键词筛选及导出 Markdown。",
+  "ai_hint": "位置：plugins/task-inbox/。数据持久化在 data/task-inbox.json；修改收集表单与列表样式改 view.html / style.css / script.js；扩展 CRUD 接口或字段改 api.php。",
+  "files": {
+    "view": "view.html",
+    "style": "style.css",
+    "script": "script.js",
+    "api": "api.php",
+    "readme": "README.md"
+  },
+  "config": {
+    "heading": "任务与灵感收集箱",
+    "default_expanded": true,
+    "preview_limit": 8
+  }
+}

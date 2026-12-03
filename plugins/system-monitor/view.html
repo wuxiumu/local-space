@@ -1,0 +1,184 @@
+<section class="sm-board" aria-label="电脑运行现状">
+  <div class="sm-head">
+    <div class="sm-identity">
+      <div class="sm-kicker">
+        <span class="sm-pulse-badge">LIVE TELEMETRY</span>
+        <span class="sm-os" data-sm="hostOs">正在采集系统状态…</span>
+      </div>
+      <h1 class="sm-title" data-sm="hostName">工作站控制台</h1>
+      <p class="sm-meta" data-sm="hostMeta">硬件 / 架构 / 内核信息加载中…</p>
+    </div>
+
+    <div class="sm-right">
+      <div class="sm-clock-block">
+        <div class="sm-clock-time" data-sm="serverClock">--:--:--</div>
+        <div class="sm-clock-sub">
+          <span>连续运行 <strong data-sm="hostUptime">--</strong></span>
+          <span class="sm-dot-sep">·</span>
+          <span>开机于 <span data-sm="hostBoot">--</span></span>
+        </div>
+      </div>
+      <div class="sm-refresh-controls">
+        <button class="sm-btn" data-sm="btnRefresh" type="button">↻ 立即刷新</button>
+        <button class="sm-btn is-active" data-sm="btnAutoRefresh" type="button" aria-pressed="true">● 10s 自动刷新</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="sm-grid">
+    <!-- 1. CPU 与系统负载（含 Chart.js 实时曲线） -->
+    <article class="sm-card">
+      <div class="sm-card-top">
+        <span class="sm-label">CPU 与系统负载</span>
+        <span class="sm-pill" data-sm="cpuLevel">--</span>
+      </div>
+      <div class="sm-val-row">
+        <strong class="sm-big" data-sm="cpuLoad1">--</strong>
+        <span class="sm-unit" data-sm="cpuCores">-- 核</span>
+      </div>
+      <div class="sm-progress">
+        <div class="sm-progress-fill is-cpu" data-sm="cpuBar"></div>
+      </div>
+      <div class="sm-chart-wrap" data-sm="chartWrap">
+        <canvas data-sm="cpuChart"></canvas>
+      </div>
+      <div class="sm-foot">
+        <span data-sm="cpuBrand">--</span>
+        <span data-sm="cpuLoadAll">5m -- · 15m --</span>
+      </div>
+    </article>
+
+    <!-- 2. 物理内存 -->
+    <article class="sm-card">
+      <div class="sm-card-top">
+        <span class="sm-label">物理内存使用</span>
+        <span class="sm-pill" data-sm="memPctPill">--%</span>
+      </div>
+      <div class="sm-val-row">
+        <strong class="sm-big" data-sm="memUsed">--</strong>
+        <span class="sm-unit" data-sm="memTotal">/ --</span>
+      </div>
+      <div class="sm-progress is-stacked">
+        <div class="sm-seg is-app" data-sm="memBarApp"></div>
+        <div class="sm-seg is-wired" data-sm="memBarWired"></div>
+        <div class="sm-seg is-comp" data-sm="memBarComp"></div>
+      </div>
+      <div class="sm-legend">
+        <span><i class="sm-dot is-app"></i><em data-sm="memLbl0">应用</em> <b data-sm="memApp">--</b></span>
+        <span><i class="sm-dot is-wired"></i><em data-sm="memLbl1">联动</em> <b data-sm="memWired">--</b></span>
+        <span><i class="sm-dot is-comp"></i><em data-sm="memLbl2">压缩</em> <b data-sm="memComp">--</b></span>
+      </div>
+      <div class="sm-foot">
+        <span>可用内存 <strong data-sm="memFree">--</strong></span>
+        <span data-sm="memNote">实时内存监测</span>
+      </div>
+    </article>
+
+    <!-- 3. 磁盘空间 -->
+    <article class="sm-card">
+      <div class="sm-card-top">
+        <span class="sm-label">磁盘与存储卷</span>
+        <span class="sm-pill" data-sm="diskPctPill">--%</span>
+      </div>
+      <div class="sm-val-row">
+        <strong class="sm-big" data-sm="diskUsed">--</strong>
+        <span class="sm-unit" data-sm="diskTotal">/ --</span>
+      </div>
+      <div class="sm-progress">
+        <div class="sm-progress-fill is-disk" data-sm="diskBar"></div>
+      </div>
+      <div class="sm-kv">
+        <div><span>可用空间</span><strong data-sm="diskFree">--</strong></div>
+        <div><span>文件共享区</span><strong data-sm="storageSize">--</strong></div>
+      </div>
+      <div class="sm-foot">
+        <span data-sm="diskMount">/</span>
+        <span data-sm="storageCount">-- 个文件</span>
+      </div>
+    </article>
+
+    <!-- 4. 电源与电池 -->
+    <article class="sm-card" data-sm="cardBattery">
+      <div class="sm-card-top">
+        <span class="sm-label">电源与续航状态</span>
+        <span class="sm-pill" data-sm="battSource">--</span>
+      </div>
+      <div class="sm-val-row">
+        <strong class="sm-big" data-sm="battPct">--</strong>
+        <span class="sm-unit" data-sm="battState">--</span>
+      </div>
+      <div class="sm-progress">
+        <div class="sm-progress-fill is-batt" data-sm="battBar"></div>
+      </div>
+      <div class="sm-kv">
+        <div><span>供电方式</span><strong data-sm="battMode">--</strong></div>
+        <div><span>预计时间</span><strong data-sm="battRem">--</strong></div>
+      </div>
+      <div class="sm-foot">
+        <span>实时电源监测</span>
+        <span data-sm="battHint">在线运行</span>
+      </div>
+    </article>
+
+    <!-- 5. 网络接入与共享 -->
+    <article class="sm-card" data-sm="cardNetwork">
+      <div class="sm-card-top">
+        <span class="sm-label">网络接入与共享</span>
+        <span class="sm-pill" data-sm="netIface">--</span>
+      </div>
+      <div class="sm-net-links">
+        <div class="sm-net-row">
+          <span class="sm-net-tag">HTTP</span>
+          <a class="sm-net-url" data-sm="siteUrl" href="#">加载中…</a>
+        </div>
+        <div class="sm-net-row" data-sm="smbRow">
+          <span class="sm-net-tag">SMB</span>
+          <code class="sm-net-code" data-sm="smbUrl">smb://…</code>
+          <button class="sm-tiny-copy" data-sm="btnCopySmb" type="button">复制</button>
+        </div>
+      </div>
+      <div class="sm-foot">
+        <span data-sm="phpInfo">PHP --</span>
+        <span data-sm="platformInfo">跨平台运行</span>
+      </div>
+    </article>
+
+    <!-- 6. 空间内容概览（含原型站总大小 + 图片/视频/文档分布） -->
+    <article class="sm-card is-accent">
+      <div class="sm-card-top">
+        <span class="sm-label">空间内容概览</span>
+        <span class="sm-pill is-ok" data-sm="sitesSizePill">--</span>
+      </div>
+      <div class="sm-val-row">
+        <strong class="sm-big" data-sm="sitesTotalBig">--</strong>
+        <span class="sm-unit" data-sm="sitesMetaUnit">个站点 · -- 文件</span>
+      </div>
+      <div class="sm-progress is-stacked" title="天蓝：图片 / 紫红：视频 / 蓝灰：代码与文档">
+        <div class="sm-seg is-img" data-sm="sitesBarImg"></div>
+        <div class="sm-seg is-vid" data-sm="sitesBarVid"></div>
+        <div class="sm-seg is-doc" data-sm="sitesBarOther"></div>
+      </div>
+      <div class="sm-media-grid">
+        <div class="sm-media-item">
+          <span class="sm-media-label"><i class="sm-dot is-img"></i>图片</span>
+          <strong data-sm="sitesImgSize">--</strong>
+          <small data-sm="sitesImgCount">-- 个</small>
+        </div>
+        <div class="sm-media-item">
+          <span class="sm-media-label"><i class="sm-dot is-vid"></i>视频</span>
+          <strong data-sm="sitesVidSize">--</strong>
+          <small data-sm="sitesVidCount">-- 个</small>
+        </div>
+        <div class="sm-media-item">
+          <span class="sm-media-label"><i class="sm-dot is-doc"></i>文档/代码</span>
+          <strong data-sm="sitesOtherSize">--</strong>
+          <small data-sm="sitesOtherCount">-- 个</small>
+        </div>
+      </div>
+      <div class="sm-foot">
+        <span data-sm="sitesSubMeta">分类 <strong data-sm="catsTotal">--</strong> · 更新 <strong data-sm="latestUpdated">--</strong></span>
+        <a class="sm-inline-cta" href="/admin.html">插件后台 →</a>
+      </div>
+    </article>
+  </div>
+</section>

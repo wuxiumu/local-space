@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>统一管理后台 · Local Space</title>
+<!-- 本地化开源后台 UI 框架：Tabler (MIT) -->
+<link rel="stylesheet" href="/assets/vendor/tabler/tabler.min.css">
+<!-- 本地化代码编辑器：CodeMirror 5 (MIT) -->
+<link rel="stylesheet" href="/assets/vendor/codemirror/codemirror.min.css">
+<link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body class="layout-fluid">
+  <div class="page">
+    <!-- Tabler 统一侧边栏 -->
+    <aside class="navbar navbar-vertical navbar-expand-lg" data-bs-theme="dark">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sidebar-menu" aria-label="展开菜单">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <h1 class="navbar-brand navbar-brand-autodark">
+          <a href="/admin.html" class="d-flex align-items-center gap-2 text-decoration-none">
+            <span class="admin-logo" id="adminBrandMark">LS</span>
+            <span class="d-flex flex-column lh-sm">
+              <span id="adminBrandTitle" class="fs-4 fw-bold">Local Space</span>
+              <span class="text-secondary fs-6 fw-normal">Tabler 开源管理后台</span>
+            </span>
+          </a>
+        </h1>
+
+        <div class="collapse navbar-collapse" id="sidebar-menu">
+          <ul class="navbar-nav pt-lg-3" id="adminNav">
+            <li class="nav-item">
+              <a class="nav-link active" href="#overview" data-view="overview">
+                <span class="nav-link-title">📊 总览与插槽地图</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#plugins" data-view="plugins">
+                <span class="nav-link-title">🧩 首页插件管理</span>
+                <span class="badge bg-blue-lt ms-auto" id="navPluginBadge">0</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#settings" data-view="settings">
+                <span class="nav-link-title">⚙️ 通用站点配置</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#guide" data-view="guide">
+                <span class="nav-link-title">🤖 开源与 AI 扩展指南</span>
+              </a>
+            </li>
+            <li class="nav-item mt-3 pt-3 border-top border-secondary-subtle">
+              <a class="nav-link" href="/">
+                <span class="nav-link-title">🖥️ 返回首页大屏</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/finder.html">
+                <span class="nav-link-title">🗂️ Finder 文件管理</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 主内容区 -->
+    <div class="page-wrapper">
+      <div class="page-header d-print-none border-bottom bg-white">
+        <div class="container-xl">
+          <div class="row g-2 align-items-center py-2">
+            <div class="col">
+              <div class="page-pretitle" id="pagePretitle">OPEN SOURCE ADMIN · TABLER</div>
+              <h2 class="page-title" id="pageTitle">总览与插槽地图</h2>
+            </div>
+            <div class="col-auto ms-auto d-flex align-items-center gap-2">
+              <span class="badge bg-azure-lt font-monospace" id="loadBadge">⚡ …</span>
+              <a class="btn btn-outline-secondary btn-sm" href="/finder.html">🗂️ 文件管理</a>
+              <a class="btn btn-primary btn-sm" href="/">🖥️ 查看首页大屏</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-body">
+        <div class="container-xl">
+
+          <!-- 视图 1：总览与插槽地图 -->
+          <section class="admin-view" data-view-panel="overview">
+            <div class="row row-deck row-cards mb-4">
+              <div class="col-sm-6 col-lg-3">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="subheader">已安装首页插件</div>
+                    <div class="h1 mb-2" id="statPlugins">--</div>
+                    <div class="text-secondary small" id="statPluginsSub">加载中…</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-3">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="subheader">原型站与专题</div>
+                    <div class="h1 mb-2" id="statSites">--</div>
+                    <div class="text-secondary small" id="statSitesSub">目录包：sites/</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-3">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="subheader">主机运行环境</div>
+                    <div class="h2 mb-2 text-truncate" id="statHost">--</div>
+                    <div class="text-secondary small" id="statHostSub">--</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-3">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="subheader">资源占用</div>
+                    <div class="h2 mb-2" id="statRes">--</div>
+                    <div class="text-secondary small" id="statResSub">--</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card mb-4">
+              <div class="card-header">
+                <h3 class="card-title">首页标准插件插槽地图（Slot Map）</h3>
+                <div class="card-actions">
+                  <button class="btn btn-sm btn-outline-primary" id="btnGoPlugins" type="button">管理所有插件 →</button>
+                </div>
+              </div>
+              <div class="table-responsive">
+                <table class="table table-vcenter card-table">
+                  <thead>
+                    <tr>
+                      <th>插槽 ID</th>
+                      <th>位置名称</th>
+                      <th>DOM 标注选择器</th>
+                      <th>已挂载插件（按权重排序）</th>
+                      <th>说明</th>
+                    </tr>
+                  </thead>
+                  <tbody id="slotMapBody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">已本地复用的开源框架与前端插件（零 CDN 离线可用）</h3>
+              </div>
+              <div class="card-body">
+                <div class="row g-3">
+                  <div class="col-md-4">
+                    <div class="vendor-item">
+                      <strong>Tabler Core (MIT)</strong>
+                      <div class="text-secondary small">统一开源后台 UI 框架 · <code>public/assets/vendor/tabler/</code></div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="vendor-item">
+                      <strong>Chart.js 4 (MIT)</strong>
+                      <div class="text-secondary small">实时监控图表库 · <code>public/assets/vendor/chartjs/</code></div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="vendor-item">
+                      <strong>Marked 12 (MIT)</strong>
+                      <div class="text-secondary small">Markdown 文档渲染 · <code>public/assets/vendor/marked/</code></div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="vendor-item">
+                      <strong>CodeMirror 5 (MIT)</strong>
+                      <div class="text-secondary small">代码语法高亮编辑器 · <code>public/assets/vendor/codemirror/</code></div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="vendor-item">
+                      <strong>QRCode.js (MIT)</strong>
+                      <div class="text-secondary small">本地二维码生成 · <code>public/assets/vendor/qrcode.min.js</code></div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="vendor-item">
+                      <strong>Resumable.js (MIT)</strong>
+                      <div class="text-secondary small">大文件分块断点续传 · <code>public/assets/vendor/resumable.min.js</code></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 视图 2：首页插件管理 -->
+          <section class="admin-view" data-view-panel="plugins" hidden>
+            <div class="alert alert-info d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+              <div>
+                <strong>AI 协作提示：</strong>每个插件都是 <code>plugins/&lt;id&gt;/</code> 下的独立目录包（含 <code>plugin.json</code> / <code>README.md</code> / <code>view.html</code> / <code>style.css</code> / <code>script.js</code> / <code>api.php</code>）。点击「复制路径给 AI」即可精准指定修改位置，点击「下载 ZIP」可打包分发到任何服务器。
+              </div>
+              <button class="btn btn-sm btn-primary" id="btnRefreshPlugins" type="button">↻ 刷新插件列表</button>
+            </div>
+            <div class="row row-cards" id="pluginsGrid"></div>
+          </section>
+
+          <!-- 视图 3：通用站点配置 -->
+          <section class="admin-view" data-view-panel="settings" hidden>
+            <form class="card" id="settingsForm">
+              <div class="card-header">
+                <h3 class="card-title">通用站点与部署配置（跨机器 / 跨服务器零改代码）</h3>
+              </div>
+              <div class="card-body">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label required" for="cfgSiteTitle">站点标题</label>
+                    <input class="form-control" id="cfgSiteTitle" name="site_title" type="text" required>
+                    <small class="form-hint">显示在首页顶栏与浏览器标签页</small>
+                  </div>
+                  <div class="col-md-3">
+                    <label class="form-label" for="cfgBrandMark">Logo 简标（1-4字）</label>
+                    <input class="form-control" id="cfgBrandMark" name="brand_mark" type="text" maxlength="4">
+                  </div>
+                  <div class="col-md-3">
+                    <label class="form-label" for="cfgDefaultCols">大屏默认卡片列数</label>
+                    <select class="form-select" id="cfgDefaultCols" name="default_grid_cols">
+                      <option value="4">4 列（大屏推荐）</option>
+                      <option value="3">3 列（大图宽松）</option>
+                    </select>
+                  </div>
+                  <div class="col-md-12">
+                    <label class="form-label" for="cfgSubtitle">站点简介</label>
+                    <input class="form-control" id="cfgSubtitle" name="site_subtitle" type="text">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="cfgPublicUrl">固定访问 URL（可选）</label>
+                    <input class="form-control" id="cfgPublicUrl" name="public_url" type="url" placeholder="留空则自动探测局域网 IP，如 https://space.example.com/">
+                    <small class="form-hint">部署在云服务器或 Nginx 反向代理下时建议填写</small>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="cfgFooterNote">页脚文案</label>
+                    <input class="form-control" id="cfgFooterNote" name="footer_note" type="text">
+                  </div>
+                  <div class="col-md-4">
+                    <label class="form-label" for="cfgPageSize">无限下拉每页加载条数</label>
+                    <input class="form-control" id="cfgPageSize" name="page_size" type="number" min="4" max="60">
+                  </div>
+                  <div class="col-md-4">
+                    <label class="form-label" for="cfgRefresh">监控自动刷新间隔（秒）</label>
+                    <input class="form-control" id="cfgRefresh" name="refresh_interval" type="number" min="0" max="300">
+                    <small class="form-hint">设为 0 则默认关闭定时轮询</small>
+                  </div>
+                  <div class="col-md-4">
+                    <label class="form-label" for="cfgSmbShare">SMB 共享目录名</label>
+                    <input class="form-control" id="cfgSmbShare" name="smb_share" type="text" placeholder="Sites">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-check form-switch mt-2">
+                      <input class="form-check-input" id="cfgSmbEnabled" name="smb_enabled" type="checkbox">
+                      <span class="form-check-label">在首页状态面板显示 SMB 局域网共享路径</span>
+                    </label>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-check form-switch mt-2">
+                      <input class="form-check-input" id="cfgShowMarkers" name="show_slot_markers" type="checkbox">
+                      <span class="form-check-label">首页默认开启「插件位标注」模式（开发/AI协作推荐）</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span class="text-secondary small">配置保存在 <code>data/site-settings.json</code>（已加入 <code>.gitignore</code>，不污染开源仓库）</span>
+                <button class="btn btn-primary" type="submit">保存通用配置</button>
+              </div>
+            </form>
+          </section>
+
+          <!-- 视图 4：开源与 AI 扩展指南 -->
+          <section class="admin-view" data-view-panel="guide" hidden>
+            <div class="row row-cards">
+              <div class="col-lg-6">
+                <div class="card h-100">
+                  <div class="card-header"><h3 class="card-title">一键新建插件脚手架</h3></div>
+                  <div class="card-body">
+                    <p class="text-secondary">在项目根目录执行脚本，即可自动生成包含 <code>plugin.json</code>、<code>README.md</code>、<code>view.html</code>、<code>style.css</code>、<code>script.js</code>、<code>api.php</code> 的标准插件包：</p>
+                    <pre class="code-box" id="newPluginSnippet">bash scripts/new_plugin.sh my-widget "我的首页小组件" main</pre>
+                    <button class="btn btn-outline-primary btn-sm" id="btnCopyNewPlugin" type="button">📋 复制命令</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="card h-100">
+                  <div class="card-header"><h3 class="card-title">给 AI 下指令修改插件的标准模板</h3></div>
+                  <div class="card-body">
+                    <p class="text-secondary">在首页点击顶栏「📍 插件位」即可看到所有插槽和物理路径，复制如下指令给 AI 即可安全改动局部模块：</p>
+                    <pre class="code-box" id="aiPromptSnippet">请只修改 plugins/system-monitor/ 插件包：
+1. 在 view.html 和 style.css 新增一张“服务端口探测”小卡；
+2. 在 api.php 新增检查逻辑；
+3. 同步更新 README.md 与 plugin.json 版本号。</pre>
+                    <button class="btn btn-outline-primary btn-sm" id="btnCopyAiPrompt" type="button">📋 复制 AI 模板</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="card">
+                  <div class="card-header"><h3 class="card-title">任意电脑 / Linux 服务器通用启动方式</h3></div>
+                  <div class="card-body">
+                    <div class="row g-3">
+                      <div class="col-md-4">
+                        <h4>方式 A：PHP 内置服务器（最快）</h4>
+                        <pre class="code-box">php -S 0.0.0.0:8080 -t public public/router.php</pre>
+                      </div>
+                      <div class="col-md-4">
+                        <h4>方式 B：环境变量自定义配置</h4>
+                        <pre class="code-box">SPACE_TITLE="团队工作台" SPACE_SMB_ENABLED=0 \
+php -S 0.0.0.0:8080 -t public public/router.php</pre>
+                      </div>
+                      <div class="col-md-4">
+                        <h4>方式 C：Nginx + PHP-FPM</h4>
+                        <div class="text-secondary small">将网站根目录指向 <code>public/</code>，将 <code>/p/</code> 重写到 <code>router.php</code>。详细配置见仓库 <code>docs/CONFIG.md</code> 与 <code>docs/PLUGINS.md</code>。</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 弹窗 1：Markdown 文档预览（Marked.js） -->
+  <div class="modal modal-blur fade" id="readmeModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="readmeModalTitle">插件说明文档</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="关闭"></button>
+        </div>
+        <div class="modal-body">
+          <div class="markdown-body" id="readmeModalBody"></div>
+        </div>
+        <div class="modal-footer">
+          <a class="btn btn-outline-primary" id="readmeDownloadBtn" href="#">⬇️ 下载插件 ZIP</a>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">关闭</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 弹窗 2：插件源码在线编辑器（CodeMirror 5） -->
+  <div class="modal modal-blur fade" id="editorModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <h5 class="modal-title" id="editorModalTitle">编辑插件文件</h5>
+            <div class="text-secondary small font-monospace" id="editorFilePath"></div>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="关闭"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div class="editor-tabs px-3 pt-2 border-bottom bg-light d-flex flex-wrap gap-1" id="editorFileTabs"></div>
+          <div class="editor-host">
+            <textarea id="codeEditorArea"></textarea>
+          </div>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <span class="text-secondary small">快捷键 <code>Ctrl/Cmd + S</code> 保存 · 保存后刷新首页即刻生效</span>
+          <div class="d-flex gap-2">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">取消</button>
+            <button type="button" class="btn btn-primary" id="btnSaveCode">💾 保存文件</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-toast" id="adminToast" role="status" aria-live="polite"></div>
+
+  <!-- 本地开源库 -->
+  <script src="/assets/vendor/tabler/tabler.min.js"></script>
+  <script src="/assets/vendor/marked/marked.min.js"></script>
+  <script src="/assets/vendor/codemirror/codemirror.min.js"></script>
+  <script src="/assets/vendor/codemirror/mode-xml.min.js"></script>
+  <script src="/assets/vendor/codemirror/mode-javascript.min.js"></script>
+  <script src="/assets/vendor/codemirror/mode-css.min.js"></script>
+  <script src="/assets/vendor/codemirror/mode-htmlmixed.min.js"></script>
+  <script src="/assets/vendor/codemirror/mode-clike.min.js"></script>
+  <script src="/assets/vendor/codemirror/mode-php.min.js"></script>
+  <script src="/assets/vendor/codemirror/mode-markdown.min.js"></script>
+  <script src="/assets/vendor/codemirror/addon-matchbrackets.min.js"></script>
+  <script src="/assets/vendor/codemirror/addon-closebrackets.min.js"></script>
+  <script src="/assets/vendor/codemirror/addon-activeline.min.js"></script>
+  <!-- 后台脚本 -->
+  <script src="/assets/js/api.js"></script>
+  <script src="/assets/js/admin.js"></script>
+</body>
+</html>

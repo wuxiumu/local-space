@@ -3,54 +3,132 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>艾瑞克·吴的麦克电脑空间</title>
+<title>Local Space · 个人工作站与原型空间</title>
 <link rel="stylesheet" href="/assets/css/common.css">
 <link rel="stylesheet" href="/assets/css/home.css">
 </head>
-<body class="home-body">
-  <div class="card">
-    <span class="badge">局域网服务 · 端口 80</span>
-    <h1>这是艾瑞克·吴的麦克电脑空间</h1>
-    <p class="sub">
-      支持内部网络网站浏览，支持文件的 CRUD（创建、读取、更新、删除）。<br>
-      同一个 Wi-Fi / 局域网内的 Mac 和 Windows 设备都可以直接访问。
-    </p>
+<body class="home-screen">
+  <!-- 顶部固定搜索导航栏 -->
+  <header class="sticky-nav" id="stickyNav">
+    <div class="nav-main">
+      <div class="nav-brand">
+        <a class="brand-link" href="/" aria-label="返回首页">
+          <span class="brand-logo" id="brandMark" aria-hidden="true">LS</span>
+          <span class="brand-text">
+            <strong id="brandTitle">Local Space</strong>
+            <small>
+              <span class="live-dot" aria-hidden="true"></span>
+              <span id="navStatusText">正在连接服务…</span>
+            </small>
+          </span>
+        </a>
+      </div>
 
-    <div class="info">
-      <div class="url-line">
-        <span>当前访问地址：</span>
-        <a class="url" id="siteUrl" href="#">加载中…</a>
+      <div class="nav-search" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+        <input id="searchInput" type="search" placeholder="搜索站点标题、内容、分类、作者、创建日期…（按 / 聚焦）" autocomplete="off" spellcheck="false">
+        <span class="search-count" id="searchCount" hidden></span>
+        <button class="search-clear" id="btnClearSearch" type="button" title="清空搜索" hidden>×</button>
       </div>
-      <div class="url-line">
-        <button class="mini" id="btnCopy" type="button">📋 复制</button>
-        <button class="mini" id="btnShare" type="button">📤 分享</button>
-        <button class="mini" id="btnQr" type="button">🔳 二维码</button>
-      </div>
-      <div class="qr-box" id="qrBox">
-        <div id="qrcode"></div>
-        <div class="cap" id="qrCap"></div>
+
+      <div class="nav-actions">
+        <div class="plugin-slot plugin-slot-inline" data-plugin-slot="nav-extra" data-slot-label="顶部导航扩展位 (nav-extra)"></div>
+        <a class="nav-btn nav-btn-primary" href="/finder.html">
+          <span aria-hidden="true">🗂️</span>
+          <span>文件管理</span>
+        </a>
+        <a class="nav-btn" href="/admin.html" title="统一开源后台（插件管理与系统配置）">
+          <span aria-hidden="true">🧩</span>
+          <span class="nav-btn-label">后台管理</span>
+        </a>
+        <button class="nav-btn" id="btnSlotMarkers" type="button" title="显示页面插件插槽与物理目录路径，方便直接发给 AI 修改">
+          <span aria-hidden="true">📍</span>
+          <span class="nav-btn-label">插件位</span>
+        </button>
+        <button class="nav-btn" id="btnCopy" type="button" title="复制访问地址">
+          <span aria-hidden="true">📋</span>
+          <span class="nav-btn-label">复制</span>
+        </button>
+        <button class="nav-btn" id="btnQr" type="button" title="显示访问二维码">
+          <span aria-hidden="true">🔳</span>
+          <span class="nav-btn-label">二维码</span>
+        </button>
+        <span class="nav-perf" id="loadBadge" title="最近一次接口耗时">⚡ …</span>
       </div>
     </div>
 
-    <a class="btn-primary" href="/finder.html">点击进入文件管理（Finder 风格） →</a>
+    <div class="nav-filters">
+      <div class="cat-tabs" id="categoryTabs" role="tablist" aria-label="内容分类">
+        <button class="cat-tab is-active" type="button" data-category="all">全部</button>
+      </div>
+      <div class="filter-controls">
+        <label class="select-wrap" aria-label="按类型筛选">
+          <select id="typeSelect">
+            <option value="all">全部类型</option>
+          </select>
+        </label>
+        <label class="select-wrap" aria-label="排序方式">
+          <select id="sortSelect">
+            <option value="created">按创建时间</option>
+            <option value="updated">按最近更新</option>
+            <option value="title">按标题 A-Z</option>
+            <option value="version">按版本号</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </header>
 
-    <section class="protos" id="protoList" hidden>
-      <h2>原型站</h2>
-      <p class="protos-sub">想法 → 可交互原型：每个站点是 <code>sites/</code> 下的一个目录包</p>
-      <ul class="proto-items" id="protoItems"></ul>
-    </section>
+  <!-- 首页主容器：全部由标准插件插槽驱动 -->
+  <main class="screen-main" id="screenMain">
+    <!-- 插槽 1：首屏大屏监控区（默认挂载 plugins/system-monitor） -->
+    <div class="plugin-slot" data-plugin-slot="dashboard" data-slot-label="首屏大屏监控区 (dashboard)"></div>
 
-    <footer>
-      SMB 文件共享：<code id="smbUrl">smb://…/Sites</code> · 配置说明见 <a href="https://github.com/" target="_blank" rel="noopener" style="display:none"></a>README.md
+    <!-- 插槽 2：主内容展示区（默认挂载 plugins/site-catalog） -->
+    <div class="plugin-slot" data-plugin-slot="main" data-slot-label="主内容展示区 (main)"></div>
+
+    <!-- 插槽 3：底部扩展工作区（默认挂载 plugins/quick-workspace） -->
+    <div class="plugin-slot" data-plugin-slot="footer-top" data-slot-label="底部扩展工作区 (footer-top)"></div>
+
+    <footer class="screen-footer">
+      <span id="footerNote">Open Source Local Space · Pure HTML/JS/CSS + PHP · Plugin Powered</span>
+      <span>按 <code>/</code> 搜索 · <a href="/admin.html">插件管理后台</a> · <a href="/finder.html">Finder 文件管理</a></span>
     </footer>
+  </main>
+
+  <!-- 二维码弹窗 -->
+  <div class="modal-backdrop" id="qrModal" hidden>
+    <div class="modal qr-modal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+      <div class="qr-modal-head">
+        <h3 id="qrModalTitle">手机扫码访问空间</h3>
+        <button class="modal-close" id="btnCloseQr" type="button" aria-label="关闭">×</button>
+      </div>
+      <div class="qr-canvas-wrap">
+        <div id="qrcode"></div>
+      </div>
+      <p class="qr-cap" id="qrCap"></p>
+      <div class="actions">
+        <button class="ghost" id="btnQrShare" type="button">📤 系统分享</button>
+        <button class="ghost" id="btnQrCopy" type="button">📋 复制地址</button>
+        <button id="btnQrDone" type="button">完成</button>
+      </div>
+    </div>
   </div>
 
-  <div class="toast" id="toast"></div>
+  <!-- 返回顶部悬浮按钮 -->
+  <button class="back-top" id="btnBackTop" type="button" title="返回顶部" aria-label="返回顶部" hidden>↑</button>
 
-  <div class="load-badge" id="loadBadge">⚡ …</div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <!-- 本地开源前端插件库（零 CDN 依赖） -->
+  <script src="/assets/vendor/chartjs/chart.umd.min.js"></script>
   <script src="/assets/vendor/qrcode.min.js"></script>
+  <!-- 核心宿主与首页脚本 -->
   <script src="/assets/js/api.js"></script>
+  <script src="/assets/js/plugin-host.js"></script>
   <script src="/assets/js/home.js"></script>
 </body>
 </html>

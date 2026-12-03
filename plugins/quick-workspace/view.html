@@ -1,0 +1,36 @@
+<section class="qw-wrap" aria-label="快捷工作区与扩展中心">
+  <div class="qw-head">
+    <h3 data-qw="heading">快捷工作区与扩展中心</h3>
+    <span class="qw-sub">首页所有模块均由 <code>plugins/&lt;id&gt;/</code> 驱动，支持在后台启停、在线编辑与 ZIP 打包下载</span>
+  </div>
+  <div class="qw-grid">
+    <a class="qw-card" href="/finder.html">
+      <div class="qw-icon">🗂️</div>
+      <div class="qw-info">
+        <strong>Finder 文件管理</strong>
+        <span>局域网文件浏览、CodeMirror 在线编辑、大文件断点续传</span>
+      </div>
+    </a>
+    <a class="qw-card" href="/admin.html">
+      <div class="qw-icon">🧩</div>
+      <div class="qw-info">
+        <strong>插件与系统后台（Tabler）</strong>
+        <span>管理首页插件启停/插槽、查看 Markdown 说明、在线改代码与下载 ZIP</span>
+      </div>
+    </a>
+    <button class="qw-card qw-card-btn" type="button" data-qw="btnToggleMarkers">
+      <div class="qw-icon">📍</div>
+      <div class="qw-info">
+        <strong>切换「插件位标注」模式</strong>
+        <span>高亮显示每个插槽与插件物理路径，方便直接发给 AI 精准修改</span>
+      </div>
+    </button>
+    <button class="qw-card qw-card-btn" type="button" data-qw="btnCopyCmd">
+      <div class="qw-icon">⚡</div>
+      <div class="qw-info">
+        <strong>新建一个首页插件包</strong>
+        <code class="qw-cmd" data-qw="cmdText">bash scripts/new_plugin.sh my-widget "我的组件" main</code>
+      </div>
+    </button>
+  </div>
+</section>

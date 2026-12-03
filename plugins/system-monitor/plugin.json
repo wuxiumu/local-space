@@ -1,0 +1,25 @@
+{
+  "id": "system-monitor",
+  "name": "主机运行状态大屏",
+  "version": "1.2.0",
+  "slot": "dashboard",
+  "order": 10,
+  "enabled": true,
+  "author": "Local Space",
+  "description": "跨平台（macOS / Linux / Windows）展示主机硬件、CPU 负载与 Chart.js 趋势曲线、内存分布、磁盘容量、电源电池及局域网接入状态。",
+  "ai_hint": "位置：plugins/system-monitor/。修改监控卡片布局改 view.html 与 style.css；修改轮询与图表逻辑改 script.js；扩展后端采集指标改 api.php 或 backend/lib/system.php。",
+  "files": {
+    "view": "view.html",
+    "style": "style.css",
+    "script": "script.js",
+    "api": "api.php",
+    "readme": "README.md"
+  },
+  "config": {
+    "refresh_seconds": 10,
+    "show_chart": true,
+    "show_battery": true,
+    "show_network": true,
+    "max_history_points": 20
+  }
+}

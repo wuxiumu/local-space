@@ -23,8 +23,13 @@ __pycache__/
 # ZCode 本地会话数据（plans 等，非项目源码）
 .zcode/
 
-# 真实认证配置（含密码哈希）
+# 真实认证与本地站点配置（不入开源仓库）
 config/auth.php
+config/site.php
+data/site-settings.json
+data/plugins-state.json
+data/sites-stats-cache.json
+data/task-inbox.json
 
 # 系统服务实际安装位置不在仓库
 /Library/LaunchDaemons/

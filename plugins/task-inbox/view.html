@@ -1,0 +1,105 @@
+<section class="ti-panel" aria-label="任务与灵感收集箱">
+  <div class="ti-head">
+    <div class="ti-title-wrap">
+      <span class="ti-icon" aria-hidden="true">📥</span>
+      <div>
+        <h2 data-ti="heading">任务与灵感收集箱</h2>
+        <p class="ti-sub">随手记录有用链接（X / 文章 / GitHub）+ 文字描述，支持状态流转、编辑删除与一键发给 AI</p>
+      </div>
+    </div>
+
+    <div class="ti-head-actions">
+      <div class="ti-stats" data-ti="statusTabs" role="tablist">
+        <button class="ti-stat is-active" type="button" data-ti-status="all">全部 <em data-ti="cntAll">0</em></button>
+        <button class="ti-stat" type="button" data-ti-status="todo">待处理 <em data-ti="cntTodo">0</em></button>
+        <button class="ti-stat" type="button" data-ti-status="doing">进行中 <em data-ti="cntDoing">0</em></button>
+        <button class="ti-stat" type="button" data-ti-status="done">已完成 <em data-ti="cntDone">0</em></button>
+      </div>
+      <div class="ti-btns">
+        <button class="ti-btn" data-ti="btnOpenCreate" type="button">＋ 详细添加</button>
+        <button class="ti-btn" data-ti="btnExportMd" type="button" title="复制全部任务为 Markdown">📋 导出MD</button>
+        <button class="ti-btn" data-ti="btnToggleList" type="button">▾ 收起列表</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1 秒极速收集栏：支持直接粘贴「链接 + 文字描述」自动识别 -->
+  <form class="ti-quick-form" data-ti="quickForm">
+    <input class="ti-input ti-input-url" data-ti="quickRaw" type="text"
+      placeholder="粘贴链接 + 描述（例：https://x.com/majiabin/status/2128303482482692548 这篇拆解很有用，后面做专题站）"
+      autocomplete="off">
+    <input class="ti-input ti-input-tags" data-ti="quickTags" type="text"
+      placeholder="标签（可选，空格/逗号分隔）" autocomplete="off">
+    <select class="ti-select" data-ti="quickPriority" aria-label="优先级">
+      <option value="normal">普通</option>
+      <option value="high">高优先</option>
+      <option value="low">低优先</option>
+    </select>
+    <button class="ti-submit" type="submit">＋ 收集</button>
+  </form>
+
+  <!-- 列表体（可展开/收起） -->
+  <div class="ti-body" data-ti="listBody">
+    <div class="ti-toolbar">
+      <input class="ti-filter-input" data-ti="filterInput" type="search" placeholder="在收集箱中搜索链接、描述、来源、标签…" autocomplete="off">
+      <span class="ti-filter-hint" data-ti="filterHint">共 0 条记录</span>
+    </div>
+
+    <div class="ti-list" data-ti="taskList"></div>
+
+    <div class="ti-empty" data-ti="emptyBox" hidden>
+      <span>还没有收集记录 —— 在上方粘贴一条 X 链接 + 你的想法，回车即可存下来。</span>
+    </div>
+
+    <div class="ti-more-wrap" data-ti="moreWrap" hidden>
+      <button class="ti-btn" data-ti="btnShowAll" type="button">展开全部记录</button>
+    </div>
+  </div>
+
+  <!-- 新增 / 编辑任务弹窗 -->
+  <div class="ti-modal-backdrop" data-ti="modalBackdrop" hidden>
+    <div class="ti-modal" role="dialog" aria-modal="true" aria-labelledby="tiModalTitle">
+      <div class="ti-modal-head">
+        <h3 id="tiModalTitle" data-ti="modalTitle">编辑收集任务</h3>
+        <button class="ti-modal-close" data-ti="btnCloseModal" type="button" aria-label="关闭">×</button>
+      </div>
+      <form class="ti-modal-form" data-ti="modalForm">
+        <input type="hidden" data-ti="editId">
+        <label class="ti-field">
+          <span>参考链接（可选，支持 X / GitHub / 任意网页）</span>
+          <input class="ti-input" data-ti="editUrl" type="text" placeholder="https://x.com/...">
+        </label>
+        <label class="ti-field">
+          <span>文字描述 / 为什么有用 / 下一步想做什么</span>
+          <textarea class="ti-textarea" data-ti="editNote" rows="4" placeholder="记录核心亮点、想法或待办说明…"></textarea>
+        </label>
+        <div class="ti-field-row">
+          <label class="ti-field">
+            <span>标签（空格或逗号分隔）</span>
+            <input class="ti-input" data-ti="editTags" type="text" placeholder="X链接 AI工作流 待做站">
+          </label>
+          <label class="ti-field">
+            <span>优先级</span>
+            <select class="ti-select" data-ti="editPriority">
+              <option value="high">高优先</option>
+              <option value="normal">普通</option>
+              <option value="low">低优先</option>
+            </select>
+          </label>
+          <label class="ti-field">
+            <span>状态</span>
+            <select class="ti-select" data-ti="editStatus">
+              <option value="todo">待处理</option>
+              <option value="doing">进行中</option>
+              <option value="done">已完成</option>
+            </select>
+          </label>
+        </div>
+        <div class="ti-modal-actions">
+          <button class="ti-btn" data-ti="btnCancelModal" type="button">取消</button>
+          <button class="ti-submit" type="submit">💾 保存记录</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

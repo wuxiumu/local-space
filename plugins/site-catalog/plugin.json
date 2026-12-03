@@ -1,0 +1,25 @@
+{
+  "id": "site-catalog",
+  "name": "图文内容卡片库（无限下拉）",
+  "version": "1.1.0",
+  "slot": "main",
+  "order": 20,
+  "enabled": true,
+  "author": "Local Space",
+  "description": "将 sites/ 下的原型站与专题以 16:9 图文卡片网格展示，每张卡片带创建时间与更新时间，支持顶部固定搜索导航联动、多维筛选与 IntersectionObserver 无限下拉加载。",
+  "ai_hint": "位置：plugins/site-catalog/。修改卡片结构和时间字段请编辑 script.js（createCardElement）与 style.css；扩展检索/排序字段请编辑 api.php 或 backend/proto/catalog.php。",
+  "files": {
+    "view": "view.html",
+    "style": "style.css",
+    "script": "script.js",
+    "api": "api.php",
+    "readme": "README.md"
+  },
+  "config": {
+    "title": "原型站与专题图文库",
+    "page_size": 12,
+    "default_cols": 4,
+    "default_sort": "created",
+    "show_updated_badge": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "quick-workspace",
+  "name": "快捷工作区与插件扩展卡",
+  "version": "1.0.0",
+  "slot": "footer-top",
+  "order": 30,
+  "enabled": true,
+  "author": "Local Space",
+  "description": "首页底部快捷入口区：直达 Finder 文件管理、统一插件后台、开启页面插件位标注以及一键复制新建插件脚本命令。",
+  "ai_hint": "位置：plugins/quick-workspace/。可直接修改 view.html 和 plugin.json.config.links 来增减快捷入口卡片。",
+  "files": {
+    "view": "view.html",
+    "style": "style.css",
+    "script": "script.js",
+    "readme": "README.md"
+  },
+  "config": {
+    "heading": "快捷工作区与扩展中心",
+    "new_plugin_cmd": "bash scripts/new_plugin.sh my-widget \"我的首页小组件\" main"
+  }
+}

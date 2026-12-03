@@ -1,0 +1,86 @@
+/* 插件：quick-workspace（快捷工作区与扩展中心） */
+.qw-wrap {
+  margin-top: 30px;
+  padding: 20px 22px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+}
+.qw-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.qw-head h3 { margin: 0; font-size: 16px; font-weight: 800; color: #0f172a; }
+.qw-sub { font-size: 12px; color: #64748b; }
+.qw-sub code {
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: #f1f5f9;
+  color: #1d6fc4;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.qw-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.qw-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 15px;
+  border-radius: 13px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #0f172a;
+  text-decoration: none;
+  text-align: left;
+  transition: border-color .16s, background .16s, transform .16s;
+}
+.qw-card:hover {
+  border-color: var(--c-primary);
+  background: #fff;
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.qw-card-btn { cursor: pointer; font-family: inherit; }
+
+.qw-icon {
+  font-size: 22px;
+  line-height: 1;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.qw-info { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.qw-info strong { font-size: 14px; font-weight: 700; color: #0f172a; }
+.qw-info span { font-size: 12px; color: #64748b; line-height: 1.45; }
+.qw-cmd {
+  font-size: 11px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: #1d6fc4;
+  background: #eff6ff;
+  padding: 3px 6px;
+  border-radius: 6px;
+  word-break: break-all;
+}
+
+@media (max-width: 1200px) {
+  .qw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .qw-grid { grid-template-columns: 1fr; }
+}

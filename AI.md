@@ -12,16 +12,21 @@ Mac 局域网文件服务 + 原型站框架：纯 HTML 前端 + PHP JSON 接口 
 Sites/
 ├── AI.md / README.md / LICENSE / .gitignore   # 根目录：说明与配置
 ├── public/          # 唯一 Web 根（浏览器只能看到这里）
-│   ├── index.html   # 纯 HTML 介绍页（无 PHP，数据通过 API 拉取；含「原型站」列表）
+│   ├── index.html   # 插件化大屏首页（固定搜索导航 + 标准插槽，无 PHP）
+│   ├── admin.html   # 统一开源管理后台（基于本地 Tabler + Marked + CodeMirror 5）
 │   ├── finder.html  # Finder 风格文件管理页
-│   ├── api/         # 薄接口层：file.php / ip.php / upload.php / proto.php，只做转发，不写业务
-│   ├── assets/      # 前端静态资源：css / js / vendor（qrcodejs、resumablejs、CodeMirror 均本地化，不用 CDN）
+│   ├── api/         # 薄接口层：file / ip / upload / proto / system / config / plugin，只做转发
+│   ├── assets/      # 前端静态资源：css / js / vendor（Tabler、Chart.js、Marked、CodeMirror、QRCode、Resumable 均本地化，不用 CDN）
 │   └── router.php   # PHP 内置服务器路由：/p/ 前缀交给原型框架，其余未知路径一律 404
+├── plugins/         # 首页插件包（Web 根之外）：一个目录 = 一个独立可改、可下载 ZIP 的插件
+│   ├── system-monitor/   #   slot: dashboard，跨平台运行状态大屏 + Chart.js 曲线
+│   ├── site-catalog/     #   slot: main，图文卡片流 + 创建时间 + 无限下拉
+│   └── quick-workspace/  #   slot: footer-top，快捷工作区与扩展提示
 ├── backend/         # 业务逻辑（Web 根之外，HTTP 不可直达）
 │   ├── bootstrap.php        # 常量 + json_out + 模块加载
 │   ├── controllers/api.php  # action -> 模块分发
-│   ├── lib/                 # ip.php / auth.php / files.php / upload.php
-│   └── proto/               # 原型站框架内核
+│   ├── lib/                 # config / plugins / system / ip / auth / files / upload
+│   └── proto/               # 原型站框架内核 + catalog.php（图文卡片与创建时间采集）
 │       ├── dispatch.php     #   入口：解析 /p/{site}/{route}
 │       ├── lib.php          #   站点加载 / 数据 / 渲染 / 接口 / 状态存储 / 迭代记录
 │       ├── static.php       #   静态资源输出（白名单 + realpath 校验）
@@ -46,6 +51,11 @@ Sites/
 5. **改后端不需要重启服务**（PHP 每请求加载）；改 `plist` 参数才需要重跑 `scripts/install_httpd.sh`。
 6. **不要把真实密钥/密码提交进仓库**：`config/auth.php` 已被 `.gitignore` 忽略。
 7. **不要把端口 80 服务暴露到公网**：本项目无 CSRF / 上传白名单 / 限流，仅限可信内网（详见 docs/SECURITY.md）。
+
+## 首页插件体系（`plugins/<id>/`）与开源通用化规则
+
+7a. **首页所有新功能一律以插件包形式追加在 `plugins/<id>/`**，不要把新业务硬塞进 `public/index.html` 或 `home.js`；每个插件必须包含 `plugin.json`（含 `slot`/`order`/`ai_hint`/`config`）、`README.md`，按需包含 `view.html`、`style.css`、`script.js`、`api.php`（`api.php` 必须 `return` 数组或闭包，禁止直接 `echo`）。可用 `bash scripts/new_plugin.sh <id> "<名称>" [slot]` 一键建包，规范见 `docs/PLUGINS.md`。
+7b. **保持开源可移植性**：不要在源码中硬编码个人姓名、固定盘符或单平台专属命令；站点标题、SMB、分页数等走 `backend/lib/config.php`（`config/site.example.php` + 本地 `config/site.php` + 环境变量 + `data/site-settings.json`），新后端后台页面统一复用本地化 `public/assets/vendor/tabler/` 开源框架与已有 vendor 插件。
 
 ## 原型站框架（/p/）—— 站点包怎么改
 
